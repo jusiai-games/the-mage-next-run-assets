@@ -2,53 +2,92 @@
   "pixelsPerUnit": 32,
   "filter": "Point",
   "barSizePx": [
-    20,
-    4
+    24,
+    6
   ],
   "files": {
     "frame": "hp-frame.png",
     "fill": "hp-fill.png",
     "chip": "hp-chip.png"
   },
+  "variants": {
+    "monster": {
+      "frame": "hp-frame.png",
+      "fill": "hp-fill.png",
+      "chip": "hp-chip.png"
+    },
+    "wizard": {
+      "frame": "hp-frame.png",
+      "fill": "wizard-fill.png",
+      "chip": "hp-chip.png"
+    },
+    "shield": {
+      "frame": "hp-frame.png",
+      "fill": "shield-fill.png",
+      "chip": "shield-chip.png"
+    }
+  },
   "fillOriginPx": [
     1,
-    1
-  ],
-  "fillSizePx": [
-    18,
     2
   ],
-  "fillRule": "채움 너비 = round(18 × 현재체력/최대체력). 체력이 0보다 크면 최소 1px.",
+  "fillSizePx": [
+    22,
+    2
+  ],
+  "fillRule": "채움 너비 = round(22 × 현재량/최대량). 현재량이 0보다 크면 최소 1px.",
+  "headGapPx": 2,
   "barTopLeftFromFeetPx": {
     "wizard": [
-      -10,
-      -32
+      -12,
+      -34
     ],
     "slime": [
-      -10,
-      -27
+      -12,
+      -29
     ],
-    "note": "원본 32px 셀 기준. 표시 배율이 있는 캐릭터는 y 오프셋에만 배율을 곱하고 바는 1배로 그린다."
+    "slimeMobile": [
+      -12,
+      -24
+    ],
+    "note": "대기 첫 프레임과 좌상단 원점 기준. slimeMobile은 75% 표시용. 머리 높이가 달라지는 동작에서는 표시 크기의 머리 꼭대기를 기준으로 바를 놓는다."
   },
+  "shieldTopLeftFromWizardBarPx": [
+    0,
+    -8
+  ],
   "timing": {
     "chipHoldMs": 350,
     "chipDrainMs": 250,
     "hideWhenFullForEnemies": true,
+    "hideWhenShieldDepleted": true,
     "hideAfterDeathMs": 0
   },
   "colors": {
-    "outline": "#222034",
+    "outline": "#211E2F",
     "track": [
-      "#393B5B",
-      "#28283F"
+      "#353245",
+      "#353245"
     ],
     "fill": [
-      "#EC6942",
-      "#A74739"
+      "#FB9781",
+      "#D75A54"
     ],
     "chip": [
-      "#FFD78F",
-      "#FFAD54"
+      "#FFDFB2",
+      "#C78360"
+    ],
+    "wizardFill": [
+      "#94E6BC",
+      "#48BB9A"
+    ],
+    "shieldFill": [
+      "#F2C7F5",
+      "#B88DDF"
+    ],
+    "shieldChip": [
+      "#FFF0DD",
+      "#CC9CBB"
     ]
   }
 }

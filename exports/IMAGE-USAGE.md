@@ -28,7 +28,7 @@
 | wood-spell-cards · [기본 주문 카드 삽화 5종](v1/wood-spell-cards/skill-art/basic/manifest.json) | 기본 전투 주문 다섯 장은 이 매핑의 art와 frame을 합성한다. 매직 볼트는 푸른 잔광 버전, 차지드 볼트는 회전 파편 버전이다. |
 | wood-spell-cards · `sacrifice/embers-{mask,overlay}.png` | 선택한 카드를 희생할 때 카드와 글씨가 타들어 가는 마스크와 불씨 |
 | wood-spell-cards · `number-change/scan-{mask,overlay}.png` | 희생 후 다른 카드의 이전 숫자만 스캔해 지우는 마스크와 불티 |
-| [health-bars](v1/health-bars/README.md) · `hp-frame.png`, `hp-fill.png`, `hp-chip.png` | 마법사와 몬스터 머리 위 20×4px 체력바의 테두리·현재 체력·피해 잔상. 캐릭터별 위치는 매니페스트의 `barTopLeftFromFeetPx` |
+| [health-bars](v1/health-bars/README.md) · `hp-frame.png`, `hp-{fill,chip}.png`, `wizard-fill.png`, `shield-{fill,chip}.png` | 머리 위 24×6px 공용 프레임. 적색 몬스터 체력, 청록색 마법사 체력, 마법사 체력바 2px 위에 표시하는 연보라색 매직 실드 흡수량 |
 | [wave-notices](v1/wave-notices/README.md) · `{victory,defeat}-rule.png` | 결과 요약형 결과창에서 승리/패배에 맞춰 쓰는 장식선 |
 | wave-notices · `{buff,penalty}-card.png`, `erase-mask.png`, `{buff,penalty}-erase.png` | 웨이브 효과 알림 카드와 퇴장용 픽셀 소거 마스크·파티클 |
 
