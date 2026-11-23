@@ -15,8 +15,8 @@
 1. `stage-far-loop.png` (160×352px)를 18.52px/s로 왼쪽으로 반복 스크롤한다. 원경을 따로 조립할 경우 `stage-mountains-loop.png` 위에 `stage-foothills-loop.png`를 같은 위치와 속도로 겹친다.
 2. `stage-ground-loop.png` (320×352px)를 37.04px/s로 왼쪽으로 반복 스크롤한다. 두 레이어는 8.64초에 한 바퀴 돈다. 지면은 길을 포함한다. 별도 합성이 필요한 경우의 길 마스크는 `stage-path-strip.png`에 있다.
 3. 공통 슬라임의 발 좌표는 (76, 232)다. [시트 재생 정보](../tilemap/stage-slime-hop.json)에 따라 32×32px 셀을 75% 표시 배율로 배치한다.
-4. 번호와 이름이 그려진 `stage-start-foreground.png` (160×352px)를 맨 앞에 고정한다. 시작 화면에서 텍스트와 전투 시작 버튼을 개별 UI로 표시하는 경우 매니페스트의 `number`, `name` 값을 해당 UI에 연결한다.
+4. 빈 명판과 버튼이 포함된 `stage-start-foreground.png` (160×352px)를 맨 앞에 고정한다. 게임 UI에서 매니페스트의 `number`, `name`과 `runtime_text_anchors_px`를 사용해 문구를 표시한다.
 
-버튼을 별도 UI로 배치할 때는 번호별 `stage-start-title.png`를 전경으로 쓰고, [공통 전투 시작 버튼](button-battle-start.png)을 (34, 289)에 92×28px 크기로 놓는다. 공통 버튼 이미지에는 문구가 들어 있다.
+버튼을 별도 UI로 배치할 때는 번호별 `stage-start-title.png`를 전경으로 쓰고, [빈 공통 전투 시작 버튼](button-battle-start.png)을 (34, 289)에 92×28px 크기로 놓는다. 버튼 문구도 게임 UI에서 표시한다.
 
 `stage-start.tmj`에서 산·언덕 이미지 레이어와 풀밭·오솔길 타일 레이어를 편집한다. `terrain.tmj`는 지형 레이어만 담는다. 두 맵은 16×16px 타일 20열×22행과 같은 폴더의 `terrain-tiles.png`를 사용한다. 카메라에는 가로 10열이 보인다. 타일 재조립 결과를 풀밭과 길 원본 레이어와 비교했다. Unity 씬 연결과 실제 플레이 검수는 별도다.

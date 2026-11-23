@@ -2,7 +2,6 @@ from pathlib import Path
 from math import sin, tau
 import argparse
 import json
-import os
 import random
 from runpy import run_path
 from PIL import Image, ImageDraw, ImageFont
@@ -226,20 +225,6 @@ def window(layer, x, width=160):
     x %= layer.width
     return repeated.crop((x,0,x+width,H))
 
-def stage_foreground(template, number, name):
-    image = template.copy()
-    draw = ImageDraw.Draw(image)
-    for y in range(45,56):
-        draw.line((59,y,100,y),fill=template.getpixel((57,y)))
-    for y in range(64,89):
-        draw.line((0,y,159,y),fill=template.getpixel((0,y)))
-    font = Path(os.environ["WINDIR"]) / "Fonts/malgunbd.ttf"
-    draw.text((80,45),f"스테이지 {number}",font=ImageFont.truetype(str(font),8),
-              fill="#ade9ff",anchor="mt")
-    draw.text((80,65),name,font=ImageFont.truetype(str(font),17),
-              fill="#f0fcff",anchor="mt",stroke_width=1,stroke_fill="#38454e")
-    return image
-
 def main(stage=False):
     template = Image.open(ORIGINAL/"stage-start-foreground.png").convert("RGBA")
     sheet = Image.open(ORIGINAL/"stage-slime-hop.png").convert("RGBA")
@@ -273,7 +258,7 @@ def main(stage=False):
             scene.alpha_composite(slime.resize((24,24),Image.Resampling.NEAREST),(64,211))
         else:
             scene.alpha_composite(slime,(60,204))
-        foreground = stage_foreground(template,i+1,STAGE_NAMES[name]) if stage else template
+        foreground = template
         if stage:
             foreground.save(out/"stage-start-foreground.png")
             stages.append(dict(number=i+1,name=STAGE_NAMES[name],directory=out.name,
@@ -285,7 +270,9 @@ def main(stage=False):
         caption = f"{i+1}   {STAGE_NAMES[name]}" if stage else ["A   꽃초원","B   청록 산길","C   노을 고개"][i]
         label.text((x,14),caption,font=font,fill="#f2ead7")
     if stage:
-        manifest = dict(viewport_px=[160,352], tile_px=16, loop_ms=8640,
+        manifest_path = STAGE_EXPORT/"manifest.json"
+        existing = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.is_file() else {}
+        manifest = dict(existing, viewport_px=[160,352], tile_px=16, loop_ms=8640,
             layers=[
                 dict(file="stage-far-loop.png", size_px=[160,352], scroll_left_px_per_second=160/8.64),
                 dict(file="stage-ground-loop.png", size_px=[320,352], scroll_left_px_per_second=320/8.64),
@@ -295,7 +282,7 @@ def main(stage=False):
             path_overlay="stage-path-strip.png", tiled_map="terrain.tmj",scene_map="stage-start.tmj",
             slime_sheet="../tilemap/stage-slime-hop.png", slime_timing="../tilemap/stage-slime-hop.json",
             slime_feet_px=[76,232], slime_presentation_scale=0.75, stages=stages)
-        (STAGE_EXPORT/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     board.save((STAGE_EXPORT/"preview.png") if stage else (HERE/"comparison.png"))
 
 if __name__ == "__main__":

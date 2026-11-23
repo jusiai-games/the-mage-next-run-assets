@@ -206,24 +206,19 @@ def stage_hop():
 
 
 def start_foreground(stage):
-    shade, title, button, text = (canvas() for _ in range(4))
+    shade, plates, button = (canvas() for _ in range(3))
     gradient = ImageDraw.Draw(shade)
     for y in range(HEIGHT):
         alpha = max(0, 162-y*2, 148-(HEIGHT-1-y)*2)
         gradient.line((0,y,WIDTH-1,y),fill=(20,19,36,alpha))
 
+    layers = [("화면 가장자리 명암",shade)]
     if stage:
-        stamp(title,"ui/hud.png",(44,40),(72,19))
-        label(text,"스테이지 1",80,45,8,ICE)
-        label(text,"초원",80,65,18,"#F0FCFF")
-        stamp(title,"ui/hud.png",(43,244),(74,17))
-        label(text,"초원 슬라임",80,248,8)
-    else:
-        title.alpha_composite(rgba(ROOT / "sources/title-lockup.png"),(4,38))
-
+        stamp(plates,"ui/hud.png",(44,40),(72,19))
+        stamp(plates,"ui/hud.png",(43,244),(74,17))
+        layers.append(("명판",plates))
     stamp(button,"ui/primary.png",(34,289),(92,28))
-    label(text,"전투 시작" if stage else "게임 시작",80,297,11,"#F0FCFF")
-    return [("화면 가장자리 명암",shade),("제목",title),("시작 버튼",button),("화면 글자",text)]
+    return layers + [("시작 버튼",button)]
 
 
 def scroll_layer(strip, phase):
@@ -287,8 +282,8 @@ def start_animation(landscape, clouds, far, ground, path, sheet, timing, pivot, 
     assert stage_frames[0].tobytes() != stage_frames[6].tobytes()
 
 
-def battle_base(shield_energy=5, shield_capacity=5, combat_power=120):
-    actors, hud, panel, text = (canvas() for _ in range(4))
+def battle_base(shield_energy=5, shield_capacity=5):
+    actors, hud, panel = (canvas() for _ in range(3))
     lower_ground = canvas()
     lower_ground.alpha_composite(ImageOps.flip(LAND[1][1].crop((0,176,160,224))),(0,224))
     shield = rgba(ASSETS / "ui/shield-normal.png").resize((42,32),NEAREST)
@@ -297,17 +292,12 @@ def battle_base(shield_energy=5, shield_capacity=5, combat_power=120):
     for xy in ((113,109),(98,149),(124,177)):
         stamp(actors,"slime32_idle_left_00.png",xy)
     stamp(hud,"ui/hud.png",(5,6),(75,22))
-    label(text,"웨이브 1 / 5",43,13,9)
 
     # Use the title plate and inset-well structure from the spell-window reference.
     stamp(panel,"ui/panel.png",(4,268),(152,77))
     ImageDraw.Draw(panel).rectangle((9,289,150,336),fill=INK)
     stamp(panel,"ui/hud.png",(10,274),(91,27))
     stamp(panel,"ui/hud.png",(105,274),(45,27))
-    label(text,"방어막 에너지",44,279,8,CREAM)
-    label(text,f"{shield_energy} / {shield_capacity}",83,279,8,ICE)
-    label(text,"전투력",127,278,7,CREAM)
-    label(text,str(combat_power),127,288,9,GOLD)
     draw = ImageDraw.Draw(panel)
     for segment in range(shield_capacity):
         left = 17 + 77 * segment // shield_capacity
@@ -317,7 +307,7 @@ def battle_base(shield_energy=5, shield_capacity=5, combat_power=120):
             draw.rectangle((left,290,right-2,292),fill=ICE)
             draw.line((left,293,right-2,293),fill="#589DC8")
     return LAND + [("초원 하단 타일",lower_ground),("마법사와 슬라임",actors),
-                   ("전투 HUD",hud),("스펠 창",panel),("화면 글자",text)]
+                   ("전투 HUD",hud),("스펠 창",panel)]
 
 
 SLOT_FRAME = stretch(rgba(ASSETS / "ui/card.png"),(SLOT_SIZE,SLOT_SIZE))
@@ -420,10 +410,25 @@ def export_maps(screens):
                    columns=columns,tilecount=len(tiles),spacing=0,margin=0,
                    image="meadow-ui-tiles.png",imagewidth=tile_atlas.width,imageheight=tile_atlas.height)
     for key, layers in maps.items():
+        battle_anchors = {
+            "wave": (43,13), "shield-label": (44,279), "shield-value": (83,279),
+            "power-label": (127,278), "power-value": (127,288),
+        }
+        anchors = {
+            "game-title": {"title": (80,40), "subtitle": (80,64), "start-button": (80,297)},
+            "stage-start": {"stage-number": (80,45), "stage-name": (80,65),
+                            "enemy-name": (80,248), "start-button": (80,297)},
+        }.get(key, battle_anchors)
+        objects = [
+            dict(id=i,name=name,point=True,x=x,y=y,width=0,height=0,rotation=0,visible=True)
+            for i,(name,(x,y)) in enumerate(anchors.items(),1)
+        ]
+        text_layout = dict(id=len(layers)+1,type="objectgroup",name="런타임 글자 배치",
+                           x=0,y=0,opacity=1,visible=False,draworder="topdown",objects=objects)
         data = dict(type="map",version="1.10",tiledversion="1.10.2",orientation="orthogonal",
                     renderorder="right-down",infinite=False,tilewidth=TILE,tileheight=TILE,
-                    width=WIDTH//TILE,height=HEIGHT//TILE,layers=layers,
-                    nextlayerid=len(layers)+1,nextobjectid=1,tilesets=[texture])
+                    width=WIDTH//TILE,height=HEIGHT//TILE,layers=layers+[text_layout],
+                    nextlayerid=len(layers)+2,nextobjectid=len(objects)+1,tilesets=[texture])
         (OUTPUT/f"{key}.tmj").write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         reconstructed = []
         for layer in layers:

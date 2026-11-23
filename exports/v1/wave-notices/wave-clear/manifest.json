@@ -13,6 +13,18 @@
     80,
     96
   ],
+  "textOverlay": {
+    "rectPx": [
+      23,
+      86,
+      114,
+      20
+    ],
+    "visibleMs": [
+      800,
+      1600
+    ]
+  },
   "designReference": "../../spells-to-go-ui/package/Assets/SpellsToGo/UI/Sprites/NoticeParchment.png",
   "tilemap": {
     "map": "tilemap/wave-clear.tmj",

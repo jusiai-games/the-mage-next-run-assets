@@ -2,6 +2,8 @@
 
 게임에 적용할 이미지는 `exports/v1/`에서 고른다. 각 패키지의 README, JSON 및 Unity `.meta`에서 배치·분할·피벗·타이밍을 확인한다. 표의 패턴은 해당 패키지 기준이며 같은 종류의 파일 전체에 적용한다.
 
+화면에 표시하는 제목, 버튼 문구와 숫자는 게임 UI가 그린다. 검토용 PNG와 GIF의 예시 문구는 화면 배치 참고용이다.
+
 | 패키지·이미지 | 게임에서 쓰는 경우 |
 | --- | --- |
 | [wizard](v1/wizard/README.md) · `walk/`, `idle/`, `cast/`, `fall/` PNG | 주인공의 짧은 보폭 걷기 10장, 대기 5장, 시전 8장, 손을 짚고 옆으로 엎어지는 쓰러짐 6장 |
@@ -10,8 +12,8 @@
 | [meadow-terrain](v1/meadow-terrain/meadow/layout.json) · `meadow/terrain.png`, `atlas/hood_staff_meadow.png`, `wizard-shadow.png` | 초원 지형 배치용 이미지, 해당 맵용 지형 타일 아틀라스, 마법사 발밑 그림자 |
 | [meadow-tilemap](v1/meadow-tilemap/README.md) · `game-title-*.png` | 타이틀의 원경·구름·전경 레이어 |
 | [챕터 1 홈 화면](v1/meadow-tilemap/chapter-01-home/README.md) · `background.png`, `button-game-start.png` | 마법사가 포함된 홈 배경과 투명 게임 시작 버튼 |
-| [meadow-tilemap/stages](v1/meadow-tilemap/stages/README.md) · `stage-{01,02,03}/stage-*.png`, `stage-start.tmj`, `terrain.tmj` | 들꽃 언덕·솔바람 고개·노을마루 시작 화면의 산·언덕·지면, 번호·이름 전경 및 화면·지형 맵 |
-| meadow-tilemap/stages · `button-battle-start.png`, `stage-*/stage-start-title.png` | 스테이지 공통 전투 시작 버튼과 버튼을 분리한 시작 전경 |
+| [meadow-tilemap/stages](v1/meadow-tilemap/stages/README.md) · `stage-{01,02,03}/stage-*.png`, `stage-start.tmj`, `terrain.tmj` | 스테이지 시작 화면의 산·언덕·지면, 빈 명판 전경과 화면·지형 맵 |
+| meadow-tilemap/stages · `button-battle-start.png`, `stage-*/stage-start-title.png` | 문구 없는 공통 전투 시작 버튼과 버튼을 분리한 빈 명판 전경 |
 | meadow-tilemap · `tilemap/stage-slime-hop.png` | 스테이지 시작 화면 공통 슬라임 점프 |
 | meadow-tilemap · `meadow-ui-tiles.png`, `sprites/*-face.png`, `sprites/*-cooldown-edge.png`, `sprites/ready-rim.png`, `sprites/slot-frame.png` | 타일맵용 UI 시트, 주문별 슬롯 앞면·재사용 대기 테두리, 준비 상태 테두리, 슬롯 프레임 |
 | [meadow-wave-mobile](v1/meadow-wave-mobile/README.md) · `distant-meadow.png`, `meadow-terrain.png`, `meadow-hedge.png`, `atlas/meadow_wave.png`, `wizard-idle.png` | 세로형 초원의 원경·전투 지형·덤불, 타일 조립용 아틀라스, 전투 위치의 마법사 대기 이미지 |
@@ -31,7 +33,7 @@
 | [health-bars](v1/health-bars/README.md) · `hp-frame.png`, `hp-{fill,chip}.png`, `wizard-fill.png`, `shield-{fill,chip}.png` | 머리 위 24×6px 공용 프레임. 적색 몬스터 체력, 청록색 마법사 체력, 마법사 체력바 2px 위에 표시하는 연보라색 매직 실드 흡수량 |
 | [wave-notices](v1/wave-notices/README.md) · `{victory,defeat}-rule.png` | 결과 요약형 결과창에서 승리/패배에 맞춰 쓰는 장식선 |
 | wave-notices · `{buff,penalty}-card.png`, `erase-mask.png`, `{buff,penalty}-erase.png` | 웨이브 효과 알림 카드와 퇴장용 픽셀 소거 마스크·파티클 |
-| [wave-notices/wave-clear](v1/wave-notices/wave-clear/README.md) · `tilemap/wave-clear.tmj`, `sprites/wave-clear-scroll.png` | 웨이브 클리어 시 한 번 재생하는 양피지 두루마리. Tiled 배치와 반복 검토, Unity용 투명 애니메이션 시트 |
+| [wave-notices/wave-clear](v1/wave-notices/wave-clear/README.md) · `tilemap/wave-clear.tmj`, `sprites/wave-clear-scroll.png` | 웨이브 클리어 시 한 번 재생하는 빈 양피지 두루마리. Unity용 투명 시트와 런타임 문구 좌표·타이밍 |
 | [wave-notices/rune-slot](v1/wave-notices/rune-slot/README.md) · `tilemap/rune-slot.tmj`, `sprites/*.png`, `icons/`, `motifs/` | 초원 웨이브 시작 때 효과 하나씩 공개하는 룬 슬롯. Tiled 조립 맵, 상태별 슬롯 스프라이트와 클래스별 24×24px 아이콘 |
 | [wave-notices/burst-platform](v1/wave-notices/burst-platform/README.md) · `tilemap/burst-platform.tmj`, `sprites/*.png` | 웨이브 준비 중 손패 위의 목표 합계 HUD. 합계가 일치하면 칩이 목표선에 맞물리고, 초과하면 발판이 기울며 칩이 내려간다. |
 

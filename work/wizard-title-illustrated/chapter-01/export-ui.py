@@ -1,7 +1,26 @@
 from pathlib import Path
 import json
+import math
 
 from PIL import Image, ImageDraw
+
+
+def restore_button_face(button):
+    # Continue the slate texture from the intact areas on both sides of the label.
+    original = button.copy()
+    left, right, top, bottom = 116, 397, 13, 91
+    for y in range(top, bottom):
+        for x in range(left, right):
+            distance = x - left
+            first = original.getpixel((left - 1 - distance % 95, y))
+            second = original.getpixel((right + (right - 1 - x) % 95, y))
+            mix = (1 - math.cos(math.pi * distance / (right - left - 1))) / 2
+            opacity = min(1, (distance + 1) / 12, (right - x) / 9,
+                          (y - top + 1) / 7, (bottom - y) / 6)
+            underneath = original.getpixel((x, y))
+            button.putpixel((x, y), tuple(round(old * (1 - opacity) +
+                                                (a * (1 - mix) + b * mix) * opacity)
+                                          for old, a, b in zip(underneath, first, second)))
 
 
 package = Path(__file__).resolve().parents[3] / "exports/v1/meadow-tilemap"
@@ -18,6 +37,7 @@ ImageDraw.Draw(mask).polygon(
     fill=255,
 )
 button.putalpha(mask)
+restore_button_face(button)
 button.save(home / "button-game-start.png")
 
 home_manifest = dict(
@@ -41,6 +61,9 @@ manifest["split_ui"] = dict(
     foreground_without_button="stage-start-title.png",
     shared_button="button-battle-start.png",
     button_top_left_px=list(button_rect[:2]), button_size_px=[92,28],
+)
+manifest["runtime_text_anchors_px"] = dict(
+    stage_number=[80, 45], stage_name=[80, 65], enemy_name=[80, 248], start_button=[80, 297],
 )
 for stage in manifest["stages"]:
     directory = stages / stage["directory"]

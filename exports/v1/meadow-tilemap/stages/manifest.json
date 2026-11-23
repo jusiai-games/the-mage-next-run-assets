@@ -75,5 +75,23 @@
       92,
       28
     ]
+  },
+  "runtime_text_anchors_px": {
+    "stage_number": [
+      80,
+      45
+    ],
+    "stage_name": [
+      80,
+      65
+    ],
+    "enemy_name": [
+      80,
+      248
+    ],
+    "start_button": [
+      80,
+      297
+    ]
   }
 }
