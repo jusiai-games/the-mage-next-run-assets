@@ -1,0 +1,15 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "tiledversion": "1.10.2",
+  "name": "burst-platform",
+  "tilewidth": 8,
+  "tileheight": 8,
+  "columns": 8,
+  "tilecount": 67,
+  "spacing": 0,
+  "margin": 0,
+  "image": "burst-platform-tiles.png",
+  "imagewidth": 64,
+  "imageheight": 72
+}
