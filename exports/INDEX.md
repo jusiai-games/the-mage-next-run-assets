@@ -19,6 +19,7 @@
 | [나무 명판 주문 카드](v1/wood-spell-cards/README.md) | v1 초안. 기본 주문 삽화 5종, 빈 슬롯, 발동 테두리, 충전 게이지 |
 | [머리 위 체력바](v1/health-bars/README.md) | 24×6px A안 공용 프레임. 몬스터 체력, 마법사 체력, 매직 실드 흡수량 |
 | [결과와 웨이브 알림](v1/wave-notices/README.md) | 결과 요약형과 버프·패널티 픽셀 소거형 |
+| [웨이브 클리어 두루마리](v1/wave-notices/wave-clear/README.md) | 8×8px Tiled 맵과 160×56px 투명 스프라이트 46프레임. 2.30초 1회 재생 |
 | [웨이브 효과 룬 슬롯](v1/wave-notices/rune-slot/README.md) | 8×8px UI 타일, 추첨·버프·패널티 상태, 초원 효과 클래스 14개의 24×24px 아이콘 |
 | [웨이브 목표 버스트 발판](v1/wave-notices/burst-platform/README.md) | 8×8px Tiled 조립 맵, 칩 썸 3상태, 발판 5프레임과 일치·초과 이펙트 |
 | [기본 주문 이펙트 5종](v1/spell-effects/README.md) | 주문별 투명 시트 6장, 20 FPS(차지드 볼트 회전 파편 25 FPS), Unity 분할 안내 |

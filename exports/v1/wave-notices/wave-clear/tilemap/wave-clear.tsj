@@ -1,0 +1,3109 @@
+{
+  "version": "1.10",
+  "tiledversion": "1.10.2",
+  "type": "tileset",
+  "name": "wave-clear",
+  "tilewidth": 8,
+  "tileheight": 8,
+  "columns": 32,
+  "tilecount": 442,
+  "margin": 0,
+  "spacing": 0,
+  "image": "wave-clear-tiles.png",
+  "imagewidth": 256,
+  "imageheight": 112,
+  "tiles": [
+    {
+      "id": 3,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 100
+        },
+        {
+          "tileid": 1,
+          "duration": 50
+        },
+        {
+          "tileid": 2,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 2100
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 150
+        },
+        {
+          "tileid": 4,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 2100
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 250
+        },
+        {
+          "tileid": 6,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 2000
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 250
+        },
+        {
+          "tileid": 8,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 2000
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 900
+        },
+        {
+          "tileid": 10,
+          "duration": 50
+        },
+        {
+          "tileid": 11,
+          "duration": 50
+        },
+        {
+          "tileid": 12,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 1250
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 2050
+        },
+        {
+          "tileid": 6,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 200
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 2050
+        },
+        {
+          "tileid": 8,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 200
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 100
+        },
+        {
+          "tileid": 16,
+          "duration": 50
+        },
+        {
+          "tileid": 17,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 2100
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 150
+        },
+        {
+          "tileid": 19,
+          "duration": 50
+        },
+        {
+          "tileid": 20,
+          "duration": 50
+        },
+        {
+          "tileid": 21,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 150
+        },
+        {
+          "tileid": 22,
+          "duration": 1150
+        },
+        {
+          "tileid": 0,
+          "duration": 700
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 200
+        },
+        {
+          "tileid": 24,
+          "duration": 50
+        },
+        {
+          "tileid": 25,
+          "duration": 50
+        },
+        {
+          "tileid": 26,
+          "duration": 50
+        },
+        {
+          "tileid": 27,
+          "duration": 50
+        },
+        {
+          "tileid": 28,
+          "duration": 50
+        },
+        {
+          "tileid": 29,
+          "duration": 1150
+        },
+        {
+          "tileid": 30,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 650
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 250
+        },
+        {
+          "tileid": 32,
+          "duration": 50
+        },
+        {
+          "tileid": 33,
+          "duration": 50
+        },
+        {
+          "tileid": 34,
+          "duration": 50
+        },
+        {
+          "tileid": 35,
+          "duration": 50
+        },
+        {
+          "tileid": 36,
+          "duration": 1150
+        },
+        {
+          "tileid": 37,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 650
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 300
+        },
+        {
+          "tileid": 39,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 100
+        },
+        {
+          "tileid": 36,
+          "duration": 1150
+        },
+        {
+          "tileid": 40,
+          "duration": 50
+        },
+        {
+          "tileid": 41,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 600
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 43,
+          "duration": 50
+        },
+        {
+          "tileid": 36,
+          "duration": 1150
+        },
+        {
+          "tileid": 44,
+          "duration": 50
+        },
+        {
+          "tileid": 45,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 550
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 47,
+          "duration": 50
+        },
+        {
+          "tileid": 36,
+          "duration": 1200
+        },
+        {
+          "tileid": 48,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 550
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 50,
+          "duration": 50
+        },
+        {
+          "tileid": 36,
+          "duration": 1200
+        },
+        {
+          "tileid": 51,
+          "duration": 50
+        },
+        {
+          "tileid": 52,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 500
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 36,
+          "duration": 1250
+        },
+        {
+          "tileid": 54,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 500
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 56,
+          "duration": 50
+        },
+        {
+          "tileid": 36,
+          "duration": 1200
+        },
+        {
+          "tileid": 57,
+          "duration": 50
+        },
+        {
+          "tileid": 58,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 450
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 35,
+          "duration": 50
+        },
+        {
+          "tileid": 36,
+          "duration": 1250
+        },
+        {
+          "tileid": 60,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 450
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 62,
+          "duration": 50
+        },
+        {
+          "tileid": 36,
+          "duration": 1200
+        },
+        {
+          "tileid": 63,
+          "duration": 50
+        },
+        {
+          "tileid": 30,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 65,
+          "duration": 50
+        },
+        {
+          "tileid": 36,
+          "duration": 1250
+        },
+        {
+          "tileid": 65,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 67,
+          "duration": 50
+        },
+        {
+          "tileid": 36,
+          "duration": 1250
+        },
+        {
+          "tileid": 68,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 600
+        },
+        {
+          "tileid": 70,
+          "duration": 50
+        },
+        {
+          "tileid": 36,
+          "duration": 1250
+        },
+        {
+          "tileid": 71,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 350
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 600
+        },
+        {
+          "tileid": 73,
+          "duration": 50
+        },
+        {
+          "tileid": 74,
+          "duration": 50
+        },
+        {
+          "tileid": 36,
+          "duration": 1200
+        },
+        {
+          "tileid": 75,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 350
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 650
+        },
+        {
+          "tileid": 77,
+          "duration": 50
+        },
+        {
+          "tileid": 78,
+          "duration": 50
+        },
+        {
+          "tileid": 79,
+          "duration": 50
+        },
+        {
+          "tileid": 36,
+          "duration": 1150
+        },
+        {
+          "tileid": 52,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 300
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 700
+        },
+        {
+          "tileid": 81,
+          "duration": 50
+        },
+        {
+          "tileid": 82,
+          "duration": 50
+        },
+        {
+          "tileid": 83,
+          "duration": 50
+        },
+        {
+          "tileid": 84,
+          "duration": 50
+        },
+        {
+          "tileid": 85,
+          "duration": 50
+        },
+        {
+          "tileid": 86,
+          "duration": 50
+        },
+        {
+          "tileid": 87,
+          "duration": 50
+        },
+        {
+          "tileid": 88,
+          "duration": 900
+        },
+        {
+          "tileid": 60,
+          "duration": 50
+        },
+        {
+          "tileid": 89,
+          "duration": 50
+        },
+        {
+          "tileid": 21,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 200
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 800
+        },
+        {
+          "tileid": 91,
+          "duration": 1150
+        },
+        {
+          "tileid": 92,
+          "duration": 50
+        },
+        {
+          "tileid": 93,
+          "duration": 50
+        },
+        {
+          "tileid": 94,
+          "duration": 50
+        },
+        {
+          "tileid": 95,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 150
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 2050
+        },
+        {
+          "tileid": 97,
+          "duration": 50
+        },
+        {
+          "tileid": 98,
+          "duration": 50
+        },
+        {
+          "tileid": 52,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 100
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 100
+        },
+        {
+          "tileid": 100,
+          "duration": 50
+        },
+        {
+          "tileid": 101,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 2100
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 150
+        },
+        {
+          "tileid": 103,
+          "duration": 50
+        },
+        {
+          "tileid": 104,
+          "duration": 50
+        },
+        {
+          "tileid": 105,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 150
+        },
+        {
+          "tileid": 106,
+          "duration": 1150
+        },
+        {
+          "tileid": 0,
+          "duration": 700
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 200
+        },
+        {
+          "tileid": 108,
+          "duration": 50
+        },
+        {
+          "tileid": 109,
+          "duration": 50
+        },
+        {
+          "tileid": 110,
+          "duration": 50
+        },
+        {
+          "tileid": 111,
+          "duration": 50
+        },
+        {
+          "tileid": 112,
+          "duration": 50
+        },
+        {
+          "tileid": 113,
+          "duration": 1150
+        },
+        {
+          "tileid": 114,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 650
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 250
+        },
+        {
+          "tileid": 116,
+          "duration": 50
+        },
+        {
+          "tileid": 117,
+          "duration": 50
+        },
+        {
+          "tileid": 118,
+          "duration": 50
+        },
+        {
+          "tileid": 119,
+          "duration": 50
+        },
+        {
+          "tileid": 120,
+          "duration": 1150
+        },
+        {
+          "tileid": 121,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 650
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 300
+        },
+        {
+          "tileid": 123,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 100
+        },
+        {
+          "tileid": 124,
+          "duration": 1150
+        },
+        {
+          "tileid": 125,
+          "duration": 50
+        },
+        {
+          "tileid": 126,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 600
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 128,
+          "duration": 50
+        },
+        {
+          "tileid": 129,
+          "duration": 1150
+        },
+        {
+          "tileid": 130,
+          "duration": 50
+        },
+        {
+          "tileid": 131,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 550
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 133,
+          "duration": 50
+        },
+        {
+          "tileid": 134,
+          "duration": 1200
+        },
+        {
+          "tileid": 135,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 550
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 137,
+          "duration": 50
+        },
+        {
+          "tileid": 138,
+          "duration": 1200
+        },
+        {
+          "tileid": 139,
+          "duration": 50
+        },
+        {
+          "tileid": 140,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 500
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 142,
+          "duration": 1250
+        },
+        {
+          "tileid": 143,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 500
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 145,
+          "duration": 50
+        },
+        {
+          "tileid": 146,
+          "duration": 1200
+        },
+        {
+          "tileid": 147,
+          "duration": 50
+        },
+        {
+          "tileid": 148,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 450
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 150,
+          "duration": 50
+        },
+        {
+          "tileid": 151,
+          "duration": 1250
+        },
+        {
+          "tileid": 152,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 450
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 154,
+          "duration": 50
+        },
+        {
+          "tileid": 155,
+          "duration": 1200
+        },
+        {
+          "tileid": 156,
+          "duration": 50
+        },
+        {
+          "tileid": 157,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 159,
+          "duration": 50
+        },
+        {
+          "tileid": 160,
+          "duration": 1250
+        },
+        {
+          "tileid": 159,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 162,
+          "duration": 50
+        },
+        {
+          "tileid": 163,
+          "duration": 1250
+        },
+        {
+          "tileid": 164,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 169,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 600
+        },
+        {
+          "tileid": 166,
+          "duration": 50
+        },
+        {
+          "tileid": 167,
+          "duration": 1250
+        },
+        {
+          "tileid": 168,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 350
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 600
+        },
+        {
+          "tileid": 170,
+          "duration": 50
+        },
+        {
+          "tileid": 171,
+          "duration": 50
+        },
+        {
+          "tileid": 172,
+          "duration": 1200
+        },
+        {
+          "tileid": 173,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 350
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 650
+        },
+        {
+          "tileid": 175,
+          "duration": 50
+        },
+        {
+          "tileid": 176,
+          "duration": 50
+        },
+        {
+          "tileid": 177,
+          "duration": 50
+        },
+        {
+          "tileid": 178,
+          "duration": 1150
+        },
+        {
+          "tileid": 179,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 300
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 700
+        },
+        {
+          "tileid": 181,
+          "duration": 50
+        },
+        {
+          "tileid": 182,
+          "duration": 50
+        },
+        {
+          "tileid": 183,
+          "duration": 1150
+        },
+        {
+          "tileid": 184,
+          "duration": 50
+        },
+        {
+          "tileid": 185,
+          "duration": 50
+        },
+        {
+          "tileid": 105,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 200
+        }
+      ]
+    },
+    {
+      "id": 192,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 800
+        },
+        {
+          "tileid": 187,
+          "duration": 1150
+        },
+        {
+          "tileid": 188,
+          "duration": 50
+        },
+        {
+          "tileid": 189,
+          "duration": 50
+        },
+        {
+          "tileid": 190,
+          "duration": 50
+        },
+        {
+          "tileid": 191,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 150
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 2050
+        },
+        {
+          "tileid": 193,
+          "duration": 50
+        },
+        {
+          "tileid": 194,
+          "duration": 50
+        },
+        {
+          "tileid": 195,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 100
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 100
+        },
+        {
+          "tileid": 197,
+          "duration": 50
+        },
+        {
+          "tileid": 198,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 2100
+        }
+      ]
+    },
+    {
+      "id": 202,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 150
+        },
+        {
+          "tileid": 103,
+          "duration": 50
+        },
+        {
+          "tileid": 200,
+          "duration": 50
+        },
+        {
+          "tileid": 105,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 150
+        },
+        {
+          "tileid": 201,
+          "duration": 1150
+        },
+        {
+          "tileid": 0,
+          "duration": 700
+        }
+      ]
+    },
+    {
+      "id": 209,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 200
+        },
+        {
+          "tileid": 203,
+          "duration": 50
+        },
+        {
+          "tileid": 204,
+          "duration": 50
+        },
+        {
+          "tileid": 205,
+          "duration": 50
+        },
+        {
+          "tileid": 206,
+          "duration": 50
+        },
+        {
+          "tileid": 200,
+          "duration": 50
+        },
+        {
+          "tileid": 207,
+          "duration": 1150
+        },
+        {
+          "tileid": 208,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 650
+        }
+      ]
+    },
+    {
+      "id": 214,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 250
+        },
+        {
+          "tileid": 210,
+          "duration": 50
+        },
+        {
+          "tileid": 117,
+          "duration": 50
+        },
+        {
+          "tileid": 211,
+          "duration": 50
+        },
+        {
+          "tileid": 203,
+          "duration": 50
+        },
+        {
+          "tileid": 212,
+          "duration": 1150
+        },
+        {
+          "tileid": 213,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 650
+        }
+      ]
+    },
+    {
+      "id": 218,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 300
+        },
+        {
+          "tileid": 123,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 100
+        },
+        {
+          "tileid": 215,
+          "duration": 1150
+        },
+        {
+          "tileid": 216,
+          "duration": 50
+        },
+        {
+          "tileid": 217,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 600
+        }
+      ]
+    },
+    {
+      "id": 223,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 219,
+          "duration": 50
+        },
+        {
+          "tileid": 220,
+          "duration": 1150
+        },
+        {
+          "tileid": 221,
+          "duration": 50
+        },
+        {
+          "tileid": 222,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 550
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 224,
+          "duration": 50
+        },
+        {
+          "tileid": 225,
+          "duration": 1200
+        },
+        {
+          "tileid": 226,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 550
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 228,
+          "duration": 50
+        },
+        {
+          "tileid": 229,
+          "duration": 1200
+        },
+        {
+          "tileid": 230,
+          "duration": 50
+        },
+        {
+          "tileid": 231,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 500
+        }
+      ]
+    },
+    {
+      "id": 235,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 233,
+          "duration": 1250
+        },
+        {
+          "tileid": 234,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 500
+        }
+      ]
+    },
+    {
+      "id": 240,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 236,
+          "duration": 50
+        },
+        {
+          "tileid": 237,
+          "duration": 1200
+        },
+        {
+          "tileid": 238,
+          "duration": 50
+        },
+        {
+          "tileid": 239,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 450
+        }
+      ]
+    },
+    {
+      "id": 243,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 241,
+          "duration": 50
+        },
+        {
+          "tileid": 242,
+          "duration": 1250
+        },
+        {
+          "tileid": 226,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 450
+        }
+      ]
+    },
+    {
+      "id": 248,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 244,
+          "duration": 50
+        },
+        {
+          "tileid": 245,
+          "duration": 1200
+        },
+        {
+          "tileid": 246,
+          "duration": 50
+        },
+        {
+          "tileid": 247,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 251,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 249,
+          "duration": 50
+        },
+        {
+          "tileid": 250,
+          "duration": 1250
+        },
+        {
+          "tileid": 249,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 252,
+          "duration": 50
+        },
+        {
+          "tileid": 253,
+          "duration": 1250
+        },
+        {
+          "tileid": 254,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 258,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 600
+        },
+        {
+          "tileid": 256,
+          "duration": 50
+        },
+        {
+          "tileid": 257,
+          "duration": 1250
+        },
+        {
+          "tileid": 256,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 350
+        }
+      ]
+    },
+    {
+      "id": 263,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 600
+        },
+        {
+          "tileid": 259,
+          "duration": 50
+        },
+        {
+          "tileid": 260,
+          "duration": 50
+        },
+        {
+          "tileid": 261,
+          "duration": 1200
+        },
+        {
+          "tileid": 262,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 350
+        }
+      ]
+    },
+    {
+      "id": 269,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 650
+        },
+        {
+          "tileid": 264,
+          "duration": 50
+        },
+        {
+          "tileid": 265,
+          "duration": 50
+        },
+        {
+          "tileid": 266,
+          "duration": 50
+        },
+        {
+          "tileid": 267,
+          "duration": 1150
+        },
+        {
+          "tileid": 268,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 300
+        }
+      ]
+    },
+    {
+      "id": 275,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 700
+        },
+        {
+          "tileid": 270,
+          "duration": 50
+        },
+        {
+          "tileid": 271,
+          "duration": 50
+        },
+        {
+          "tileid": 272,
+          "duration": 1150
+        },
+        {
+          "tileid": 273,
+          "duration": 50
+        },
+        {
+          "tileid": 274,
+          "duration": 50
+        },
+        {
+          "tileid": 105,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 200
+        }
+      ]
+    },
+    {
+      "id": 280,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 800
+        },
+        {
+          "tileid": 276,
+          "duration": 1150
+        },
+        {
+          "tileid": 259,
+          "duration": 50
+        },
+        {
+          "tileid": 277,
+          "duration": 50
+        },
+        {
+          "tileid": 278,
+          "duration": 50
+        },
+        {
+          "tileid": 279,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 150
+        }
+      ]
+    },
+    {
+      "id": 284,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 2050
+        },
+        {
+          "tileid": 281,
+          "duration": 50
+        },
+        {
+          "tileid": 282,
+          "duration": 50
+        },
+        {
+          "tileid": 283,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 100
+        }
+      ]
+    },
+    {
+      "id": 287,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 100
+        },
+        {
+          "tileid": 285,
+          "duration": 50
+        },
+        {
+          "tileid": 286,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 2100
+        }
+      ]
+    },
+    {
+      "id": 292,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 150
+        },
+        {
+          "tileid": 288,
+          "duration": 50
+        },
+        {
+          "tileid": 289,
+          "duration": 50
+        },
+        {
+          "tileid": 290,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 150
+        },
+        {
+          "tileid": 291,
+          "duration": 1150
+        },
+        {
+          "tileid": 0,
+          "duration": 700
+        }
+      ]
+    },
+    {
+      "id": 299,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 200
+        },
+        {
+          "tileid": 293,
+          "duration": 50
+        },
+        {
+          "tileid": 294,
+          "duration": 50
+        },
+        {
+          "tileid": 295,
+          "duration": 50
+        },
+        {
+          "tileid": 296,
+          "duration": 50
+        },
+        {
+          "tileid": 297,
+          "duration": 50
+        },
+        {
+          "tileid": 298,
+          "duration": 1150
+        },
+        {
+          "tileid": 208,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 650
+        }
+      ]
+    },
+    {
+      "id": 306,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 250
+        },
+        {
+          "tileid": 300,
+          "duration": 50
+        },
+        {
+          "tileid": 301,
+          "duration": 50
+        },
+        {
+          "tileid": 302,
+          "duration": 50
+        },
+        {
+          "tileid": 303,
+          "duration": 50
+        },
+        {
+          "tileid": 304,
+          "duration": 1150
+        },
+        {
+          "tileid": 305,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 650
+        }
+      ]
+    },
+    {
+      "id": 311,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 300
+        },
+        {
+          "tileid": 307,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 100
+        },
+        {
+          "tileid": 308,
+          "duration": 1150
+        },
+        {
+          "tileid": 309,
+          "duration": 50
+        },
+        {
+          "tileid": 310,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 600
+        }
+      ]
+    },
+    {
+      "id": 315,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 312,
+          "duration": 50
+        },
+        {
+          "tileid": 313,
+          "duration": 1150
+        },
+        {
+          "tileid": 314,
+          "duration": 50
+        },
+        {
+          "tileid": 222,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 550
+        }
+      ]
+    },
+    {
+      "id": 319,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 316,
+          "duration": 50
+        },
+        {
+          "tileid": 317,
+          "duration": 1200
+        },
+        {
+          "tileid": 318,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 550
+        }
+      ]
+    },
+    {
+      "id": 322,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 228,
+          "duration": 50
+        },
+        {
+          "tileid": 320,
+          "duration": 1200
+        },
+        {
+          "tileid": 321,
+          "duration": 50
+        },
+        {
+          "tileid": 231,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 500
+        }
+      ]
+    },
+    {
+      "id": 325,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 323,
+          "duration": 1250
+        },
+        {
+          "tileid": 324,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 500
+        }
+      ]
+    },
+    {
+      "id": 329,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 326,
+          "duration": 50
+        },
+        {
+          "tileid": 327,
+          "duration": 1200
+        },
+        {
+          "tileid": 328,
+          "duration": 50
+        },
+        {
+          "tileid": 239,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 450
+        }
+      ]
+    },
+    {
+      "id": 332,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 330,
+          "duration": 50
+        },
+        {
+          "tileid": 304,
+          "duration": 1250
+        },
+        {
+          "tileid": 331,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 450
+        }
+      ]
+    },
+    {
+      "id": 336,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 333,
+          "duration": 50
+        },
+        {
+          "tileid": 334,
+          "duration": 1200
+        },
+        {
+          "tileid": 335,
+          "duration": 50
+        },
+        {
+          "tileid": 247,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 339,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 337,
+          "duration": 50
+        },
+        {
+          "tileid": 338,
+          "duration": 1250
+        },
+        {
+          "tileid": 337,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 343,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 340,
+          "duration": 50
+        },
+        {
+          "tileid": 341,
+          "duration": 1250
+        },
+        {
+          "tileid": 342,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 347,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 600
+        },
+        {
+          "tileid": 344,
+          "duration": 50
+        },
+        {
+          "tileid": 345,
+          "duration": 1250
+        },
+        {
+          "tileid": 346,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 350
+        }
+      ]
+    },
+    {
+      "id": 352,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 600
+        },
+        {
+          "tileid": 348,
+          "duration": 50
+        },
+        {
+          "tileid": 349,
+          "duration": 50
+        },
+        {
+          "tileid": 350,
+          "duration": 1200
+        },
+        {
+          "tileid": 351,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 350
+        }
+      ]
+    },
+    {
+      "id": 357,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 650
+        },
+        {
+          "tileid": 353,
+          "duration": 50
+        },
+        {
+          "tileid": 354,
+          "duration": 50
+        },
+        {
+          "tileid": 355,
+          "duration": 50
+        },
+        {
+          "tileid": 356,
+          "duration": 1150
+        },
+        {
+          "tileid": 268,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 300
+        }
+      ]
+    },
+    {
+      "id": 363,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 700
+        },
+        {
+          "tileid": 358,
+          "duration": 50
+        },
+        {
+          "tileid": 359,
+          "duration": 50
+        },
+        {
+          "tileid": 360,
+          "duration": 1150
+        },
+        {
+          "tileid": 361,
+          "duration": 50
+        },
+        {
+          "tileid": 362,
+          "duration": 50
+        },
+        {
+          "tileid": 290,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 200
+        }
+      ]
+    },
+    {
+      "id": 368,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 800
+        },
+        {
+          "tileid": 364,
+          "duration": 1150
+        },
+        {
+          "tileid": 348,
+          "duration": 50
+        },
+        {
+          "tileid": 365,
+          "duration": 50
+        },
+        {
+          "tileid": 366,
+          "duration": 50
+        },
+        {
+          "tileid": 367,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 150
+        }
+      ]
+    },
+    {
+      "id": 371,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 2050
+        },
+        {
+          "tileid": 369,
+          "duration": 50
+        },
+        {
+          "tileid": 370,
+          "duration": 50
+        },
+        {
+          "tileid": 283,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 100
+        }
+      ]
+    },
+    {
+      "id": 374,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 200
+        },
+        {
+          "tileid": 372,
+          "duration": 50
+        },
+        {
+          "tileid": 373,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 2000
+        }
+      ]
+    },
+    {
+      "id": 378,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 200
+        },
+        {
+          "tileid": 375,
+          "duration": 50
+        },
+        {
+          "tileid": 376,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 150
+        },
+        {
+          "tileid": 377,
+          "duration": 1150
+        },
+        {
+          "tileid": 0,
+          "duration": 700
+        }
+      ]
+    },
+    {
+      "id": 387,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 200
+        },
+        {
+          "tileid": 379,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 50
+        },
+        {
+          "tileid": 380,
+          "duration": 50
+        },
+        {
+          "tileid": 381,
+          "duration": 100
+        },
+        {
+          "tileid": 382,
+          "duration": 350
+        },
+        {
+          "tileid": 383,
+          "duration": 50
+        },
+        {
+          "tileid": 384,
+          "duration": 50
+        },
+        {
+          "tileid": 385,
+          "duration": 50
+        },
+        {
+          "tileid": 382,
+          "duration": 650
+        },
+        {
+          "tileid": 386,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 650
+        }
+      ]
+    },
+    {
+      "id": 392,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 300
+        },
+        {
+          "tileid": 388,
+          "duration": 50
+        },
+        {
+          "tileid": 389,
+          "duration": 100
+        },
+        {
+          "tileid": 390,
+          "duration": 1150
+        },
+        {
+          "tileid": 391,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 650
+        }
+      ]
+    },
+    {
+      "id": 394,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 390,
+          "duration": 1150
+        },
+        {
+          "tileid": 393,
+          "duration": 50
+        },
+        {
+          "tileid": 381,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 600
+        }
+      ]
+    },
+    {
+      "id": 398,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 395,
+          "duration": 50
+        },
+        {
+          "tileid": 390,
+          "duration": 1150
+        },
+        {
+          "tileid": 396,
+          "duration": 50
+        },
+        {
+          "tileid": 397,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 550
+        }
+      ]
+    },
+    {
+      "id": 401,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 399,
+          "duration": 50
+        },
+        {
+          "tileid": 390,
+          "duration": 1200
+        },
+        {
+          "tileid": 400,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 550
+        }
+      ]
+    },
+    {
+      "id": 404,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 450
+        },
+        {
+          "tileid": 402,
+          "duration": 50
+        },
+        {
+          "tileid": 390,
+          "duration": 1200
+        },
+        {
+          "tileid": 396,
+          "duration": 50
+        },
+        {
+          "tileid": 403,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 500
+        }
+      ]
+    },
+    {
+      "id": 405,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 390,
+          "duration": 1250
+        },
+        {
+          "tileid": 400,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 500
+        }
+      ]
+    },
+    {
+      "id": 408,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 406,
+          "duration": 50
+        },
+        {
+          "tileid": 390,
+          "duration": 1200
+        },
+        {
+          "tileid": 407,
+          "duration": 50
+        },
+        {
+          "tileid": 403,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 450
+        }
+      ]
+    },
+    {
+      "id": 409,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 500
+        },
+        {
+          "tileid": 389,
+          "duration": 50
+        },
+        {
+          "tileid": 390,
+          "duration": 1250
+        },
+        {
+          "tileid": 400,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 450
+        }
+      ]
+    },
+    {
+      "id": 411,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 410,
+          "duration": 50
+        },
+        {
+          "tileid": 390,
+          "duration": 1200
+        },
+        {
+          "tileid": 407,
+          "duration": 50
+        },
+        {
+          "tileid": 386,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 412,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 400,
+          "duration": 50
+        },
+        {
+          "tileid": 390,
+          "duration": 1250
+        },
+        {
+          "tileid": 400,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 415,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 550
+        },
+        {
+          "tileid": 413,
+          "duration": 50
+        },
+        {
+          "tileid": 390,
+          "duration": 1250
+        },
+        {
+          "tileid": 414,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 400
+        }
+      ]
+    },
+    {
+      "id": 418,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 600
+        },
+        {
+          "tileid": 416,
+          "duration": 50
+        },
+        {
+          "tileid": 390,
+          "duration": 1250
+        },
+        {
+          "tileid": 417,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 350
+        }
+      ]
+    },
+    {
+      "id": 422,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 600
+        },
+        {
+          "tileid": 419,
+          "duration": 50
+        },
+        {
+          "tileid": 420,
+          "duration": 50
+        },
+        {
+          "tileid": 390,
+          "duration": 1200
+        },
+        {
+          "tileid": 421,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 350
+        }
+      ]
+    },
+    {
+      "id": 427,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 650
+        },
+        {
+          "tileid": 423,
+          "duration": 50
+        },
+        {
+          "tileid": 424,
+          "duration": 50
+        },
+        {
+          "tileid": 425,
+          "duration": 50
+        },
+        {
+          "tileid": 390,
+          "duration": 1150
+        },
+        {
+          "tileid": 403,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 50
+        },
+        {
+          "tileid": 426,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 200
+        }
+      ]
+    },
+    {
+      "id": 432,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 700
+        },
+        {
+          "tileid": 402,
+          "duration": 50
+        },
+        {
+          "tileid": 389,
+          "duration": 50
+        },
+        {
+          "tileid": 428,
+          "duration": 1150
+        },
+        {
+          "tileid": 400,
+          "duration": 50
+        },
+        {
+          "tileid": 429,
+          "duration": 50
+        },
+        {
+          "tileid": 430,
+          "duration": 50
+        },
+        {
+          "tileid": 431,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 150
+        }
+      ]
+    },
+    {
+      "id": 436,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 800
+        },
+        {
+          "tileid": 433,
+          "duration": 1150
+        },
+        {
+          "tileid": 419,
+          "duration": 50
+        },
+        {
+          "tileid": 434,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 50
+        },
+        {
+          "tileid": 435,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 150
+        }
+      ]
+    },
+    {
+      "id": 438,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 2100
+        },
+        {
+          "tileid": 437,
+          "duration": 50
+        },
+        {
+          "tileid": 403,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 100
+        }
+      ]
+    },
+    {
+      "id": 441,
+      "animation": [
+        {
+          "tileid": 0,
+          "duration": 950
+        },
+        {
+          "tileid": 439,
+          "duration": 50
+        },
+        {
+          "tileid": 440,
+          "duration": 50
+        },
+        {
+          "tileid": 0,
+          "duration": 1250
+        }
+      ]
+    }
+  ]
+}

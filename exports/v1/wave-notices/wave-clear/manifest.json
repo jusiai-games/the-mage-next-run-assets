@@ -1,0 +1,798 @@
+{
+  "version": 1,
+  "text": "웨이브 클리어",
+  "viewportPx": [
+    160,
+    352
+  ],
+  "originPx": [
+    0,
+    68
+  ],
+  "centerPx": [
+    80,
+    96
+  ],
+  "designReference": "../../spells-to-go-ui/package/Assets/SpellsToGo/UI/Sprites/NoticeParchment.png",
+  "tilemap": {
+    "map": "tilemap/wave-clear.tmj",
+    "tileset": "tilemap/wave-clear.tsj",
+    "atlas": "tilemap/wave-clear-tiles.png",
+    "tilePx": [
+      8,
+      8
+    ],
+    "staticFrameIndex": 21,
+    "previewLoop": true
+  },
+  "sprites": {
+    "sheet": "sprites/wave-clear-scroll.png",
+    "cellPx": [
+      160,
+      56
+    ],
+    "columns": 8,
+    "rows": 6,
+    "firstUnusedCell": 46,
+    "frames": [
+      {
+        "name": "wave_clear_scroll_00",
+        "rectPx": [
+          0,
+          0,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          0,
+          280,
+          160,
+          56
+        ],
+        "unityFileId": 1000000001
+      },
+      {
+        "name": "wave_clear_scroll_01",
+        "rectPx": [
+          160,
+          0,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          160,
+          280,
+          160,
+          56
+        ],
+        "unityFileId": 1000000002
+      },
+      {
+        "name": "wave_clear_scroll_02",
+        "rectPx": [
+          320,
+          0,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          320,
+          280,
+          160,
+          56
+        ],
+        "unityFileId": 1000000003
+      },
+      {
+        "name": "wave_clear_scroll_03",
+        "rectPx": [
+          480,
+          0,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          480,
+          280,
+          160,
+          56
+        ],
+        "unityFileId": 1000000004
+      },
+      {
+        "name": "wave_clear_scroll_04",
+        "rectPx": [
+          640,
+          0,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          640,
+          280,
+          160,
+          56
+        ],
+        "unityFileId": 1000000005
+      },
+      {
+        "name": "wave_clear_scroll_05",
+        "rectPx": [
+          800,
+          0,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          800,
+          280,
+          160,
+          56
+        ],
+        "unityFileId": 1000000006
+      },
+      {
+        "name": "wave_clear_scroll_06",
+        "rectPx": [
+          960,
+          0,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          960,
+          280,
+          160,
+          56
+        ],
+        "unityFileId": 1000000007
+      },
+      {
+        "name": "wave_clear_scroll_07",
+        "rectPx": [
+          1120,
+          0,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          1120,
+          280,
+          160,
+          56
+        ],
+        "unityFileId": 1000000008
+      },
+      {
+        "name": "wave_clear_scroll_08",
+        "rectPx": [
+          0,
+          56,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          0,
+          224,
+          160,
+          56
+        ],
+        "unityFileId": 1000000009
+      },
+      {
+        "name": "wave_clear_scroll_09",
+        "rectPx": [
+          160,
+          56,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          160,
+          224,
+          160,
+          56
+        ],
+        "unityFileId": 1000000010
+      },
+      {
+        "name": "wave_clear_scroll_10",
+        "rectPx": [
+          320,
+          56,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          320,
+          224,
+          160,
+          56
+        ],
+        "unityFileId": 1000000011
+      },
+      {
+        "name": "wave_clear_scroll_11",
+        "rectPx": [
+          480,
+          56,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          480,
+          224,
+          160,
+          56
+        ],
+        "unityFileId": 1000000012
+      },
+      {
+        "name": "wave_clear_scroll_12",
+        "rectPx": [
+          640,
+          56,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          640,
+          224,
+          160,
+          56
+        ],
+        "unityFileId": 1000000013
+      },
+      {
+        "name": "wave_clear_scroll_13",
+        "rectPx": [
+          800,
+          56,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          800,
+          224,
+          160,
+          56
+        ],
+        "unityFileId": 1000000014
+      },
+      {
+        "name": "wave_clear_scroll_14",
+        "rectPx": [
+          960,
+          56,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          960,
+          224,
+          160,
+          56
+        ],
+        "unityFileId": 1000000015
+      },
+      {
+        "name": "wave_clear_scroll_15",
+        "rectPx": [
+          1120,
+          56,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          1120,
+          224,
+          160,
+          56
+        ],
+        "unityFileId": 1000000016
+      },
+      {
+        "name": "wave_clear_scroll_16",
+        "rectPx": [
+          0,
+          112,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          0,
+          168,
+          160,
+          56
+        ],
+        "unityFileId": 1000000017
+      },
+      {
+        "name": "wave_clear_scroll_17",
+        "rectPx": [
+          160,
+          112,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          160,
+          168,
+          160,
+          56
+        ],
+        "unityFileId": 1000000018
+      },
+      {
+        "name": "wave_clear_scroll_18",
+        "rectPx": [
+          320,
+          112,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          320,
+          168,
+          160,
+          56
+        ],
+        "unityFileId": 1000000019
+      },
+      {
+        "name": "wave_clear_scroll_19",
+        "rectPx": [
+          480,
+          112,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          480,
+          168,
+          160,
+          56
+        ],
+        "unityFileId": 1000000020
+      },
+      {
+        "name": "wave_clear_scroll_20",
+        "rectPx": [
+          640,
+          112,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          640,
+          168,
+          160,
+          56
+        ],
+        "unityFileId": 1000000021
+      },
+      {
+        "name": "wave_clear_scroll_21",
+        "rectPx": [
+          800,
+          112,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          800,
+          168,
+          160,
+          56
+        ],
+        "unityFileId": 1000000022
+      },
+      {
+        "name": "wave_clear_scroll_22",
+        "rectPx": [
+          960,
+          112,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          960,
+          168,
+          160,
+          56
+        ],
+        "unityFileId": 1000000023
+      },
+      {
+        "name": "wave_clear_scroll_23",
+        "rectPx": [
+          1120,
+          112,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          1120,
+          168,
+          160,
+          56
+        ],
+        "unityFileId": 1000000024
+      },
+      {
+        "name": "wave_clear_scroll_24",
+        "rectPx": [
+          0,
+          168,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          0,
+          112,
+          160,
+          56
+        ],
+        "unityFileId": 1000000025
+      },
+      {
+        "name": "wave_clear_scroll_25",
+        "rectPx": [
+          160,
+          168,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          160,
+          112,
+          160,
+          56
+        ],
+        "unityFileId": 1000000026
+      },
+      {
+        "name": "wave_clear_scroll_26",
+        "rectPx": [
+          320,
+          168,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          320,
+          112,
+          160,
+          56
+        ],
+        "unityFileId": 1000000027
+      },
+      {
+        "name": "wave_clear_scroll_27",
+        "rectPx": [
+          480,
+          168,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          480,
+          112,
+          160,
+          56
+        ],
+        "unityFileId": 1000000028
+      },
+      {
+        "name": "wave_clear_scroll_28",
+        "rectPx": [
+          640,
+          168,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          640,
+          112,
+          160,
+          56
+        ],
+        "unityFileId": 1000000029
+      },
+      {
+        "name": "wave_clear_scroll_29",
+        "rectPx": [
+          800,
+          168,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          800,
+          112,
+          160,
+          56
+        ],
+        "unityFileId": 1000000030
+      },
+      {
+        "name": "wave_clear_scroll_30",
+        "rectPx": [
+          960,
+          168,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          960,
+          112,
+          160,
+          56
+        ],
+        "unityFileId": 1000000031
+      },
+      {
+        "name": "wave_clear_scroll_31",
+        "rectPx": [
+          1120,
+          168,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          1120,
+          112,
+          160,
+          56
+        ],
+        "unityFileId": 1000000032
+      },
+      {
+        "name": "wave_clear_scroll_32",
+        "rectPx": [
+          0,
+          224,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          0,
+          56,
+          160,
+          56
+        ],
+        "unityFileId": 1000000033
+      },
+      {
+        "name": "wave_clear_scroll_33",
+        "rectPx": [
+          160,
+          224,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          160,
+          56,
+          160,
+          56
+        ],
+        "unityFileId": 1000000034
+      },
+      {
+        "name": "wave_clear_scroll_34",
+        "rectPx": [
+          320,
+          224,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          320,
+          56,
+          160,
+          56
+        ],
+        "unityFileId": 1000000035
+      },
+      {
+        "name": "wave_clear_scroll_35",
+        "rectPx": [
+          480,
+          224,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          480,
+          56,
+          160,
+          56
+        ],
+        "unityFileId": 1000000036
+      },
+      {
+        "name": "wave_clear_scroll_36",
+        "rectPx": [
+          640,
+          224,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          640,
+          56,
+          160,
+          56
+        ],
+        "unityFileId": 1000000037
+      },
+      {
+        "name": "wave_clear_scroll_37",
+        "rectPx": [
+          800,
+          224,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          800,
+          56,
+          160,
+          56
+        ],
+        "unityFileId": 1000000038
+      },
+      {
+        "name": "wave_clear_scroll_38",
+        "rectPx": [
+          960,
+          224,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          960,
+          56,
+          160,
+          56
+        ],
+        "unityFileId": 1000000039
+      },
+      {
+        "name": "wave_clear_scroll_39",
+        "rectPx": [
+          1120,
+          224,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          1120,
+          56,
+          160,
+          56
+        ],
+        "unityFileId": 1000000040
+      },
+      {
+        "name": "wave_clear_scroll_40",
+        "rectPx": [
+          0,
+          280,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          0,
+          0,
+          160,
+          56
+        ],
+        "unityFileId": 1000000041
+      },
+      {
+        "name": "wave_clear_scroll_41",
+        "rectPx": [
+          160,
+          280,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          160,
+          0,
+          160,
+          56
+        ],
+        "unityFileId": 1000000042
+      },
+      {
+        "name": "wave_clear_scroll_42",
+        "rectPx": [
+          320,
+          280,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          320,
+          0,
+          160,
+          56
+        ],
+        "unityFileId": 1000000043
+      },
+      {
+        "name": "wave_clear_scroll_43",
+        "rectPx": [
+          480,
+          280,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          480,
+          0,
+          160,
+          56
+        ],
+        "unityFileId": 1000000044
+      },
+      {
+        "name": "wave_clear_scroll_44",
+        "rectPx": [
+          640,
+          280,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          640,
+          0,
+          160,
+          56
+        ],
+        "unityFileId": 1000000045
+      },
+      {
+        "name": "wave_clear_scroll_45",
+        "rectPx": [
+          800,
+          280,
+          160,
+          56
+        ],
+        "unityRectPx": [
+          800,
+          0,
+          160,
+          56
+        ],
+        "unityFileId": 1000000046
+      }
+    ]
+  },
+  "unity": {
+    "pixelsPerUnit": 32,
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "filter": "Point",
+    "compression": "None",
+    "mesh": "FullRect",
+    "raycastTarget": false
+  },
+  "playback": {
+    "trigger": "wave-cleared",
+    "loop": false,
+    "frameCount": 46,
+    "frameDurationMs": 50,
+    "durationMs": 2300,
+    "fullyVisibleMs": [
+      800,
+      1600
+    ]
+  }
+}
