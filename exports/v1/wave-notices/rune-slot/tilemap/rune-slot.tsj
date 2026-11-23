@@ -1,0 +1,15 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "tiledversion": "1.10.2",
+  "name": "rune-slot",
+  "tilewidth": 8,
+  "tileheight": 8,
+  "columns": 8,
+  "tilecount": 88,
+  "spacing": 0,
+  "margin": 0,
+  "image": "rune-slot-tiles.png",
+  "imagewidth": 64,
+  "imageheight": 88
+}

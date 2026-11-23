@@ -1,0 +1,195 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "tiledversion": "1.10.2",
+  "name": "wave-effect-icons",
+  "tilewidth": 24,
+  "tileheight": 24,
+  "columns": 0,
+  "tilecount": 14,
+  "objectalignment": "topleft",
+  "tiles": [
+    {
+      "id": 0,
+      "image": "../motifs/spell-enhance.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "SpellEnhanceBuff"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "image": "../icons/spell-damage-buff-plus.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "SpellDamageBuff"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "../icons/cast-interval-buff-down.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "CastHasteBuff"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "../icons/enemy-move-buff-down.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "EnemySlowDebuff"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "../icons/enemy-attack-buff-up.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "EnemyAttackSlowDebuff"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "../motifs/first-cast-delay.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "FirstCastDelayPenalty"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "image": "../icons/spell-damage-penalty-minus.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "SpellDamagePenalty"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "image": "../icons/cast-interval-penalty-up.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "CastSlowPenalty"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "image": "../icons/enemy-move-penalty-up.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "EnemyHastePenalty"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "image": "../icons/enemy-attack-penalty-down.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "EnemyAttackHastePenalty"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "image": "../motifs/resonance-fire.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "FireSpecializationBuff"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "image": "../motifs/resonance-lightning.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "LightningSpecializationBuff"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "image": "../motifs/resonance-ice.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "IceSpecializationBuff"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "image": "../motifs/resonance-arcane.png",
+      "imagewidth": 24,
+      "imageheight": 24,
+      "properties": [
+        {
+          "name": "effectClass",
+          "type": "string",
+          "value": "ArcaneSpecializationBuff"
+        }
+      ]
+    }
+  ]
+}

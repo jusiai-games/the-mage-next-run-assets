@@ -1,0 +1,408 @@
+{
+  "stage": "Meadow",
+  "pathRoot": ".",
+  "iconSizePx": [
+    24,
+    24
+  ],
+  "badgeSizePx": [
+    11,
+    11
+  ],
+  "badgeOriginPx": [
+    13,
+    13
+  ],
+  "previewTopLeftPx": [
+    18,
+    39
+  ],
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "filter": "Point",
+  "pixelsPerUnit": 32,
+  "groupDisplayOrder": [
+    "number-buff-or-penalty",
+    "resonance",
+    "sacrifice"
+  ],
+  "groups": {
+    "number-buff": {
+      "trigger": "exact",
+      "selection": "random",
+      "classNames": [
+        "SpellEnhanceBuff",
+        "SpellDamageBuff",
+        "CastHasteBuff",
+        "EnemySlowDebuff",
+        "EnemyAttackSlowDebuff"
+      ]
+    },
+    "number-penalty": {
+      "trigger": "over",
+      "selection": "random",
+      "classNames": [
+        "FirstCastDelayPenalty",
+        "SpellDamagePenalty",
+        "CastSlowPenalty",
+        "EnemyHastePenalty",
+        "EnemyAttackHastePenalty"
+      ]
+    },
+    "resonance": {
+      "classNames": [
+        "FireSpecializationBuff",
+        "LightningSpecializationBuff",
+        "IceSpecializationBuff",
+        "ArcaneSpecializationBuff"
+      ],
+      "levels": [
+        1,
+        2
+      ],
+      "selection": "element-and-level"
+    },
+    "sacrifice": {
+      "trigger": "sacrificed",
+      "selection": "random",
+      "classNames": [
+        "SpellDamageBuff",
+        "CastHasteBuff",
+        "EnemySlowDebuff",
+        "EnemyAttackSlowDebuff"
+      ]
+    }
+  },
+  "byClass": {
+    "SpellEnhanceBuff": {
+      "nameKo": "세 주문 강화",
+      "classification": "buff",
+      "groups": [
+        "number-buff"
+      ],
+      "icon": "motifs/spell-enhance.png",
+      "motif": "motifs/spell-enhance.png"
+    },
+    "SpellDamageBuff": {
+      "nameKo": "주문 피해 증가",
+      "classification": "buff",
+      "groups": [
+        "number-buff",
+        "sacrifice"
+      ],
+      "icon": "icons/spell-damage-buff-plus.png",
+      "motif": "motifs/spell-damage.png",
+      "badge": "badges/buff-plus.png"
+    },
+    "CastHasteBuff": {
+      "nameKo": "시전 간격 단축",
+      "classification": "buff",
+      "groups": [
+        "number-buff",
+        "sacrifice"
+      ],
+      "icon": "icons/cast-interval-buff-down.png",
+      "motif": "motifs/cast-interval.png",
+      "badge": "badges/buff-down.png"
+    },
+    "EnemySlowDebuff": {
+      "nameKo": "적 이동 속도 감소",
+      "classification": "buff",
+      "groups": [
+        "number-buff",
+        "sacrifice"
+      ],
+      "icon": "icons/enemy-move-buff-down.png",
+      "motif": "motifs/enemy-move.png",
+      "badge": "badges/buff-down.png"
+    },
+    "EnemyAttackSlowDebuff": {
+      "nameKo": "적 공격 준비 시간 증가",
+      "classification": "buff",
+      "groups": [
+        "number-buff",
+        "sacrifice"
+      ],
+      "icon": "icons/enemy-attack-buff-up.png",
+      "motif": "motifs/enemy-attack.png",
+      "badge": "badges/buff-up.png"
+    },
+    "FirstCastDelayPenalty": {
+      "nameKo": "첫 시전 지연",
+      "classification": "penalty",
+      "groups": [
+        "number-penalty"
+      ],
+      "icon": "motifs/first-cast-delay.png",
+      "motif": "motifs/first-cast-delay.png"
+    },
+    "SpellDamagePenalty": {
+      "nameKo": "주문 피해 감소",
+      "classification": "penalty",
+      "groups": [
+        "number-penalty"
+      ],
+      "icon": "icons/spell-damage-penalty-minus.png",
+      "motif": "motifs/spell-damage.png",
+      "badge": "badges/penalty-minus.png"
+    },
+    "CastSlowPenalty": {
+      "nameKo": "시전 간격 증가",
+      "classification": "penalty",
+      "groups": [
+        "number-penalty"
+      ],
+      "icon": "icons/cast-interval-penalty-up.png",
+      "motif": "motifs/cast-interval.png",
+      "badge": "badges/penalty-up.png"
+    },
+    "EnemyHastePenalty": {
+      "nameKo": "적 이동 속도 증가",
+      "classification": "penalty",
+      "groups": [
+        "number-penalty"
+      ],
+      "icon": "icons/enemy-move-penalty-up.png",
+      "motif": "motifs/enemy-move.png",
+      "badge": "badges/penalty-up.png"
+    },
+    "EnemyAttackHastePenalty": {
+      "nameKo": "적 공격 준비 시간 단축",
+      "classification": "penalty",
+      "groups": [
+        "number-penalty"
+      ],
+      "icon": "icons/enemy-attack-penalty-down.png",
+      "motif": "motifs/enemy-attack.png",
+      "badge": "badges/penalty-down.png"
+    },
+    "FireSpecializationBuff": {
+      "nameKo": "불 공명",
+      "classification": "buff",
+      "groups": [
+        "resonance"
+      ],
+      "icon": "motifs/resonance-fire.png",
+      "motif": "motifs/resonance-fire.png"
+    },
+    "LightningSpecializationBuff": {
+      "nameKo": "번개 공명",
+      "classification": "buff",
+      "groups": [
+        "resonance"
+      ],
+      "icon": "motifs/resonance-lightning.png",
+      "motif": "motifs/resonance-lightning.png"
+    },
+    "IceSpecializationBuff": {
+      "nameKo": "얼음 공명",
+      "classification": "buff",
+      "groups": [
+        "resonance"
+      ],
+      "icon": "motifs/resonance-ice.png",
+      "motif": "motifs/resonance-ice.png"
+    },
+    "ArcaneSpecializationBuff": {
+      "nameKo": "비전 공명",
+      "classification": "buff",
+      "groups": [
+        "resonance"
+      ],
+      "icon": "motifs/resonance-arcane.png",
+      "motif": "motifs/resonance-arcane.png"
+    }
+  },
+  "layout": {
+    "viewportPx": [
+      160,
+      352
+    ],
+    "tilemapCanvasPx": [
+      160,
+      136
+    ],
+    "frame": {
+      "file": "sprites/frame.png",
+      "originPx": [
+        8,
+        29
+      ],
+      "sizePx": [
+        144,
+        47
+      ]
+    },
+    "states": {
+      "rolling": {
+        "reel": {
+          "file": "sprites/reel-rolling.png",
+          "originPx": [
+            16,
+            37
+          ],
+          "sizePx": [
+            128,
+            28
+          ]
+        },
+        "category": {
+          "file": "sprites/category-rolling.png",
+          "originPx": [
+            52,
+            15
+          ],
+          "sizePx": [
+            56,
+            16
+          ]
+        }
+      },
+      "buff": {
+        "reel": {
+          "file": "sprites/reel-buff.png",
+          "originPx": [
+            16,
+            37
+          ],
+          "sizePx": [
+            128,
+            28
+          ]
+        },
+        "category": {
+          "file": "sprites/category-buff.png",
+          "originPx": [
+            52,
+            15
+          ],
+          "sizePx": [
+            56,
+            16
+          ]
+        }
+      },
+      "penalty": {
+        "reel": {
+          "file": "sprites/reel-penalty.png",
+          "originPx": [
+            16,
+            37
+          ],
+          "sizePx": [
+            128,
+            28
+          ]
+        },
+        "category": {
+          "file": "sprites/category-penalty.png",
+          "originPx": [
+            46,
+            15
+          ],
+          "sizePx": [
+            68,
+            16
+          ]
+        }
+      }
+    },
+    "descriptionByLines": {
+      "2": {
+        "file": "sprites/description-2-lines.png",
+        "originPx": [
+          9,
+          73
+        ],
+        "sizePx": [
+          142,
+          45
+        ]
+      },
+      "3": {
+        "file": "sprites/description-3-lines.png",
+        "originPx": [
+          9,
+          73
+        ],
+        "sizePx": [
+          142,
+          58
+        ]
+      }
+    },
+    "iconRectPx": [
+      18,
+      39,
+      24,
+      24
+    ],
+    "reelClipRectPx": [
+      18,
+      39,
+      124,
+      24
+    ],
+    "titleRectPx": [
+      49,
+      38,
+      93,
+      25
+    ],
+    "categoryTextCenterX": 80,
+    "categoryTextTopPx": 16,
+    "descriptionTextPx": [
+      20,
+      83
+    ],
+    "descriptionLineHeightPx": 13,
+    "drawOrder": [
+      "description",
+      "frame",
+      "reel",
+      "category",
+      "icon-and-text"
+    ],
+    "raycastTarget": false
+  },
+  "timing": {
+    "entryMs": 350,
+    "rollMs": 550,
+    "revealMs": 250,
+    "holdMs": 2500,
+    "foldMs": 250,
+    "exitMs": 400,
+    "entryOffsetYPx": [
+      -76,
+      -46,
+      -23,
+      -8,
+      2,
+      1,
+      0
+    ],
+    "exitOffsetYPx": [
+      1,
+      0,
+      -4,
+      -12,
+      -24,
+      -41,
+      -61,
+      -77
+    ],
+    "frameStepMs": 50,
+    "resonanceRoll": false
+  },
+  "tiled": {
+    "map": "tilemap/rune-slot.tmj",
+    "frameTiles": "tilemap/rune-slot.tsj",
+    "iconTiles": "tilemap/effect-icons.tsj",
+    "tileSizePx": [
+      8,
+      8
+    ]
+  }
+}

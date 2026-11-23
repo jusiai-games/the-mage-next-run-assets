@@ -31,6 +31,7 @@
 | [health-bars](v1/health-bars/README.md) · `hp-frame.png`, `hp-{fill,chip}.png`, `wizard-fill.png`, `shield-{fill,chip}.png` | 머리 위 24×6px 공용 프레임. 적색 몬스터 체력, 청록색 마법사 체력, 마법사 체력바 2px 위에 표시하는 연보라색 매직 실드 흡수량 |
 | [wave-notices](v1/wave-notices/README.md) · `{victory,defeat}-rule.png` | 결과 요약형 결과창에서 승리/패배에 맞춰 쓰는 장식선 |
 | wave-notices · `{buff,penalty}-card.png`, `erase-mask.png`, `{buff,penalty}-erase.png` | 웨이브 효과 알림 카드와 퇴장용 픽셀 소거 마스크·파티클 |
+| [wave-notices/rune-slot](v1/wave-notices/rune-slot/README.md) · `tilemap/rune-slot.tmj`, `sprites/*.png`, `icons/`, `motifs/` | 초원 웨이브 시작 때 효과 하나씩 공개하는 룬 슬롯. Tiled 조립 맵, 상태별 슬롯 스프라이트와 클래스별 24×24px 아이콘 |
 
 ## 검토 이미지와 제작 자료
 
