@@ -1,0 +1,121 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "tiledversion": "1.11.2",
+  "name": "wave-progress-markers",
+  "tilewidth": 13,
+  "tileheight": 13,
+  "columns": 0,
+  "tilecount": 6,
+  "objectalignment": "topleft",
+  "tiles": [
+    {
+      "id": 0,
+      "image": "../sprites/rune-complete.png",
+      "imagewidth": 11,
+      "imageheight": 11,
+      "properties": [
+        {
+          "name": "kind",
+          "type": "string",
+          "value": "rune"
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "value": "complete"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "image": "../sprites/rune-current.png",
+      "imagewidth": 11,
+      "imageheight": 11,
+      "properties": [
+        {
+          "name": "kind",
+          "type": "string",
+          "value": "rune"
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "value": "current"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "../sprites/rune-upcoming.png",
+      "imagewidth": 11,
+      "imageheight": 11,
+      "properties": [
+        {
+          "name": "kind",
+          "type": "string",
+          "value": "rune"
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "value": "upcoming"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "../sprites/boss-complete.png",
+      "imagewidth": 13,
+      "imageheight": 13,
+      "properties": [
+        {
+          "name": "kind",
+          "type": "string",
+          "value": "boss"
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "value": "complete"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "../sprites/boss-current.png",
+      "imagewidth": 13,
+      "imageheight": 13,
+      "properties": [
+        {
+          "name": "kind",
+          "type": "string",
+          "value": "boss"
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "value": "current"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "../sprites/boss-upcoming.png",
+      "imagewidth": 13,
+      "imageheight": 13,
+      "properties": [
+        {
+          "name": "kind",
+          "type": "string",
+          "value": "boss"
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "value": "upcoming"
+        }
+      ]
+    }
+  ]
+}

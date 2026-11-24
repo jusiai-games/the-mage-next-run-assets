@@ -1,0 +1,479 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "tiledversion": "1.11.2",
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "width": 20,
+  "height": 6,
+  "tilewidth": 8,
+  "tileheight": 8,
+  "infinite": false,
+  "nextlayerid": 6,
+  "nextobjectid": 17,
+  "tilesets": [
+    {
+      "firstgid": 1,
+      "source": "wave-progress.tsj"
+    },
+    {
+      "firstgid": 51,
+      "source": "wave-progress-markers.tsj"
+    }
+  ],
+  "layers": [
+    {
+      "type": "tilelayer",
+      "id": 1,
+      "name": "진행줄 패널",
+      "width": 20,
+      "height": 6,
+      "x": 0,
+      "y": 0,
+      "visible": true,
+      "opacity": 1,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "objectgroup",
+      "id": 2,
+      "name": "보스 대기",
+      "draworder": "index",
+      "visible": false,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 1,
+          "name": "웨이브 1",
+          "gid": 51,
+          "x": 47,
+          "y": 27,
+          "width": 11,
+          "height": 11,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "웨이브 2",
+          "gid": 52,
+          "x": 61,
+          "y": 27,
+          "width": 11,
+          "height": 11,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "웨이브 3",
+          "gid": 56,
+          "x": 74,
+          "y": 26,
+          "width": 13,
+          "height": 13,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "웨이브 4",
+          "gid": 53,
+          "x": 89,
+          "y": 27,
+          "width": 11,
+          "height": 11,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "웨이브 5",
+          "gid": 53,
+          "x": 103,
+          "y": 27,
+          "width": 11,
+          "height": 11,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "objectgroup",
+      "id": 3,
+      "name": "보스 전투",
+      "draworder": "index",
+      "visible": true,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 6,
+          "name": "웨이브 1",
+          "gid": 51,
+          "x": 47,
+          "y": 27,
+          "width": 11,
+          "height": 11,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "웨이브 2",
+          "gid": 51,
+          "x": 61,
+          "y": 27,
+          "width": 11,
+          "height": 11,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "웨이브 3",
+          "gid": 55,
+          "x": 74,
+          "y": 26,
+          "width": 13,
+          "height": 13,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "웨이브 4",
+          "gid": 53,
+          "x": 89,
+          "y": 27,
+          "width": 11,
+          "height": 11,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "name": "웨이브 5",
+          "gid": 53,
+          "x": 103,
+          "y": 27,
+          "width": 11,
+          "height": 11,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "objectgroup",
+      "id": 4,
+      "name": "보스 처치 후",
+      "draworder": "index",
+      "visible": false,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 11,
+          "name": "웨이브 1",
+          "gid": 51,
+          "x": 47,
+          "y": 27,
+          "width": 11,
+          "height": 11,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "웨이브 2",
+          "gid": 51,
+          "x": 61,
+          "y": 27,
+          "width": 11,
+          "height": 11,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "웨이브 3",
+          "gid": 54,
+          "x": 74,
+          "y": 26,
+          "width": 13,
+          "height": 13,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": "웨이브 4",
+          "gid": 52,
+          "x": 89,
+          "y": 27,
+          "width": 11,
+          "height": 11,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "name": "웨이브 5",
+          "gid": 53,
+          "x": 103,
+          "y": 27,
+          "width": 11,
+          "height": 11,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "wave",
+              "type": "int",
+              "value": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "objectgroup",
+      "id": 5,
+      "name": "런타임 배치",
+      "draworder": "index",
+      "visible": false,
+      "opacity": 1,
+      "objects": [
+        {
+          "id": 16,
+          "name": "웨이브 문구",
+          "x": 46,
+          "y": 11,
+          "width": 68,
+          "height": 14,
+          "rotation": 0,
+          "visible": true
+        }
+      ]
+    }
+  ]
+}

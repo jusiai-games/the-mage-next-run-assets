@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "viewportPx": [
+    160,
+    352
+  ],
+  "origin": "top-left",
+  "pixelsPerUnit": 32,
+  "filter": "Point",
+  "unity": {
+    "mesh": "FullRect",
+    "compression": "None",
+    "mipmaps": false
+  },
+  "map": {
+    "file": "tilemap/wave-progress.tmj",
+    "sizePx": [
+      160,
+      48
+    ],
+    "tilePx": [
+      8,
+      8
+    ],
+    "originPx": [
+      0,
+      0
+    ]
+  },
+  "panel": {
+    "file": "sprites/panel.png",
+    "originPx": [
+      42,
+      8
+    ],
+    "sizePx": [
+      76,
+      33
+    ]
+  },
+  "label": {
+    "rectPx": [
+      46,
+      11,
+      68,
+      14
+    ],
+    "centerPx": [
+      80,
+      18
+    ],
+    "fontSizePx": 10,
+    "color": "#FFF0CD",
+    "normalKo": "웨이브 {current}/{total}",
+    "bossKo": "보스 {current}/{total}"
+  },
+  "markers": {
+    "centerYPx": 32,
+    "rowCenterXPx": 80,
+    "pitchPx": 14,
+    "discreteMaxWaves": 5,
+    "sprites": {
+      "rune-complete": {
+        "file": "sprites/rune-complete.png",
+        "sizePx": [
+          11,
+          11
+        ]
+      },
+      "rune-current": {
+        "file": "sprites/rune-current.png",
+        "sizePx": [
+          11,
+          11
+        ]
+      },
+      "rune-upcoming": {
+        "file": "sprites/rune-upcoming.png",
+        "sizePx": [
+          11,
+          11
+        ]
+      },
+      "boss-complete": {
+        "file": "sprites/boss-complete.png",
+        "sizePx": [
+          13,
+          13
+        ]
+      },
+      "boss-current": {
+        "file": "sprites/boss-current.png",
+        "sizePx": [
+          13,
+          13
+        ]
+      },
+      "boss-upcoming": {
+        "file": "sprites/boss-upcoming.png",
+        "sizePx": [
+          13,
+          13
+        ]
+      }
+    }
+  },
+  "compactTrack": {
+    "borderRectPx": [
+      52,
+      30,
+      56,
+      5
+    ],
+    "innerRectPx": [
+      53,
+      31,
+      54,
+      3
+    ],
+    "borderColor": "#211B24",
+    "trackColor": "#405855",
+    "fillColor": "#A2D3BB",
+    "firstMarkerCenterXPx": 53,
+    "lastMarkerCenterXPx": 106
+  }
+}
