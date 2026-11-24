@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "holdMs": { "min": 1000, "default": 1500, "max": 2000 },
+  "clock": "combat time",
+  "placement": "animated body center, above body, below health bar",
+  "spriteImport": {
+    "cell": [32, 32],
+    "pixelsPerUnit": 32,
+    "pivotTopLeftPx": [16, 16],
+    "pivotUnity": [0.5, 0.5],
+    "frameOrder": "row-major, top-left first",
+    "frameMs": 50,
+    "filter": "Point",
+    "compression": "None"
+  },
+  "effects": {
+    "burn": {
+      "spellId": "fire-bolt",
+      "sheet": "burn.png",
+      "columns": 8,
+      "rows": 1,
+      "frameCount": 8,
+      "loopFramesInclusive": [0, 7]
+    },
+    "shock": {
+      "spellId": "charged-bolt",
+      "sheet": "shock.png",
+      "columns": 8,
+      "rows": 2,
+      "frameCount": 12,
+      "introFramesInclusive": [0, 2],
+      "loopFramesInclusive": [3, 11],
+      "transparentFrameIndices": [3, 6, 7, 10, 11],
+      "recoilMs": 150
+    },
+    "chill": {
+      "spellId": "ice-bolt",
+      "shader": "ChilledSprite.shader",
+      "property": "_ChillAmount",
+      "activeAmount": 0.82,
+      "recoveryMs": 150
+    }
+  }
+}

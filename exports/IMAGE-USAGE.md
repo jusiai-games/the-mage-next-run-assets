@@ -20,6 +20,7 @@
 | [meadow-wave-mobile/detailed](v1/meadow-wave-mobile/detailed/README.md) · `mountains.png`, `foothills.png`, `battlefield.png`, `battle.tmj`, `terrain.tmj` | 스테이지 1~3 전투용 산·언덕·지면과 화면·지형 맵. 전투 마법사에 맞춘 색과 슬라임 표시 배율 적용 참고 |
 | meadow-wave-mobile · `spell-panel.png`, `spell-slots.png` | 세로형 전투 하단 배경과 24×24 슬롯 시트. 슬롯 배치는 `spell-slots.json` 참고 |
 | [spell-effects](v1/spell-effects/README.md) · `spritesheets/{fire,cold,lightning,arcane}/*.png` | 주문 시전·비행·적중·오라에 쓰는 기본 주문 5종의 시트 6장. [분할 데이터](v1/spell-effects/unity-slicing.json)에서 재생과 배치를 확인한다. |
+| [spell-effects/elemental-status](v1/spell-effects/elemental-status/README.md) · `burn.png`, `shock.png`, `ChilledSprite.shader` | 원소 공격에 적중한 몬스터의 공용 화상 잔불, 감전 스파크, 냉기 착색. 몸통을 따라 표시하며 기본 1.5초 재생한다. [프레임과 타이밍](v1/spell-effects/elemental-status/manifest.json) |
 | [spells-to-go-ui](v1/spells-to-go-ui/README.md) · `button-{normal,highlighted,pressed,disabled}.png` | 기본·강조/선택·눌림·비활성 버튼 상태 |
 | spells-to-go-ui · `NoticeParchment.png` | 웨이브 예고, 선택 안내, 희생 확인, 스테이지 결과 등 공용 알림의 나무틀 양피지 |
 | spells-to-go-ui · `panel.png`, `dialogue.png`, `dialogue-tail.png`, `speaker-scroll.png`, `nameplate.png` | 인벤토리·보상용 패널, 캐릭터 대화 본체와 꼬리, 화자 이름용 양피지, 남색 보조 이름판 |

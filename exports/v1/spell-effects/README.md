@@ -22,5 +22,9 @@
 
 파이어 볼트와 매직 볼트는 전투에서 잘 보이도록 이전보다 약 1.5배 크게 다시 그렸습니다. 두 시트와 미리보기 GIF, ZIP은 `work/spell-scale-up/`의 `build.py` → `preview.py` 순서로 다시 만듭니다.
 
+## 몬스터 원소 피격 이펙트
+
+파이어 볼트 적중 후의 화상 잔불, 차지드 볼트 적중 후의 감전 스파크, 아이스 볼트 적중 후의 냉기 착색은 [공용 피격 이펙트 패키지](elemental-status/README.md)에서 가져옵니다. 몬스터의 몸통을 기준으로 배치하고, [매니페스트](elemental-status/manifest.json)에 따라 재생합니다.
+
 
 [카드 삽화와 프레임 매핑](../wood-spell-cards/skill-art/basic/manifest.json) · [Unity 분할 데이터](unity-slicing.json) · [사용 조건](PIXELFX-LICENSE.txt) · [출처](PIXELFX-NOTICES.md)

@@ -24,6 +24,7 @@
 | [웨이브 목표 버스트 발판](v1/wave-notices/burst-platform/README.md) | 8×8px Tiled 조립 맵, 칩 썸 3상태, 발판 5프레임과 일치·초과 이펙트 |
 | [기본 주문 이펙트 5종](v1/spell-effects/README.md) | 주문별 투명 시트 6장, 20 FPS(차지드 볼트 회전 파편 25 FPS), Unity 분할 안내 |
 | [초원 타일과 마법사 그림자](v1/meadow-terrain/meadow/layout.json) | 타일 16×16 |
+| [몬스터 원소 피격 이펙트](v1/spell-effects/elemental-status/README.md) | 화상 잔불 8프레임, 감전 스파크 12프레임, 냉기 착색 셰이더. 기본 표시 시간 1.5초 |
 | [게임 팔레트](../palettes/README.md) | 제작 원본의 HEX와 최신 내보내기 팔레트 출처 |
 
 마법사 시전 시작 100ms에 투사체를 발사한다. 시트의 프레임 순서와 피벗은 각 .sprite.json, 재생 시간과 이벤트는 각 timing.json 또는 슬라임의 animation.json에 있다.
