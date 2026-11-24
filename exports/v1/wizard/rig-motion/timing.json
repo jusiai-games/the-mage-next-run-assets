@@ -1,0 +1,439 @@
+{
+  "sheet": "wizard-rig-motion.png",
+  "pivotTopLeft": [
+    16,
+    28
+  ],
+  "clips": [
+    {
+      "id": "staffCast",
+      "title": "지팡이 전방 시전",
+      "direction": "right",
+      "loop": false,
+      "durationMs": 300,
+      "releaseMs": 100,
+      "frames": [
+        {
+          "name": "wizard_rig_staffCast_right_00",
+          "time": 0,
+          "durationMs": 33
+        },
+        {
+          "name": "wizard_rig_staffCast_right_01",
+          "time": 33,
+          "durationMs": 34
+        },
+        {
+          "name": "wizard_rig_staffCast_right_02",
+          "time": 67,
+          "durationMs": 33
+        },
+        {
+          "name": "wizard_rig_staffCast_right_03",
+          "time": 100,
+          "durationMs": 33,
+          "releasePoints": [
+            {
+              "socket": "staffTip",
+              "xy": [
+                28,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "name": "wizard_rig_staffCast_right_04",
+          "time": 133,
+          "durationMs": 34
+        },
+        {
+          "name": "wizard_rig_staffCast_right_05",
+          "time": 167,
+          "durationMs": 33
+        },
+        {
+          "name": "wizard_rig_staffCast_right_06",
+          "time": 200,
+          "durationMs": 33
+        },
+        {
+          "name": "wizard_rig_staffCast_right_07",
+          "time": 233,
+          "durationMs": 34
+        },
+        {
+          "name": "wizard_rig_staffCast_right_08",
+          "time": 267,
+          "durationMs": 33
+        }
+      ]
+    },
+    {
+      "id": "staffFocus",
+      "title": "두 손 지팡이 시전",
+      "direction": "right",
+      "loop": false,
+      "durationMs": 960,
+      "releaseMs": 560,
+      "frames": [
+        {
+          "name": "wizard_rig_staffFocus_right_00",
+          "time": 0,
+          "durationMs": 67
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_01",
+          "time": 67,
+          "durationMs": 66
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_02",
+          "time": 133,
+          "durationMs": 67
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_03",
+          "time": 200,
+          "durationMs": 67
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_04",
+          "time": 267,
+          "durationMs": 66
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_05",
+          "time": 333,
+          "durationMs": 67
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_06",
+          "time": 400,
+          "durationMs": 67
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_07",
+          "time": 467,
+          "durationMs": 66
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_08",
+          "time": 533,
+          "durationMs": 27
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_09",
+          "time": 560,
+          "durationMs": 40,
+          "releasePoints": [
+            {
+              "socket": "staffTip",
+              "xy": [
+                29,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_10",
+          "time": 600,
+          "durationMs": 67
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_11",
+          "time": 667,
+          "durationMs": 66
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_12",
+          "time": 733,
+          "durationMs": 67
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_13",
+          "time": 800,
+          "durationMs": 67
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_14",
+          "time": 867,
+          "durationMs": 66
+        },
+        {
+          "name": "wizard_rig_staffFocus_right_15",
+          "time": 933,
+          "durationMs": 27
+        }
+      ]
+    },
+    {
+      "id": "staff",
+      "title": "지팡이 들고 걷기",
+      "direction": "right",
+      "loop": true,
+      "durationMs": 960,
+      "frames": [
+        {
+          "name": "wizard_rig_staff_right_00",
+          "time": 0,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_01",
+          "time": 60,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_02",
+          "time": 120,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_03",
+          "time": 180,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_04",
+          "time": 240,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_05",
+          "time": 300,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_06",
+          "time": 360,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_07",
+          "time": 420,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_08",
+          "time": 480,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_09",
+          "time": 540,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_10",
+          "time": 600,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_11",
+          "time": 660,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_12",
+          "time": 720,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_13",
+          "time": 780,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_14",
+          "time": 840,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_staff_right_15",
+          "time": 900,
+          "durationMs": 60
+        }
+      ]
+    },
+    {
+      "id": "sword",
+      "title": "칼 들고 걷기",
+      "direction": "right",
+      "loop": true,
+      "durationMs": 960,
+      "frames": [
+        {
+          "name": "wizard_rig_sword_right_00",
+          "time": 0,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_01",
+          "time": 60,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_02",
+          "time": 120,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_03",
+          "time": 180,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_04",
+          "time": 240,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_05",
+          "time": 300,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_06",
+          "time": 360,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_07",
+          "time": 420,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_08",
+          "time": 480,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_09",
+          "time": 540,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_10",
+          "time": 600,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_11",
+          "time": 660,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_12",
+          "time": 720,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_13",
+          "time": 780,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_14",
+          "time": 840,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_sword_right_15",
+          "time": 900,
+          "durationMs": 60
+        }
+      ]
+    },
+    {
+      "id": "bow",
+      "title": "활 들고 걷기",
+      "direction": "right",
+      "loop": true,
+      "durationMs": 960,
+      "frames": [
+        {
+          "name": "wizard_rig_bow_right_00",
+          "time": 0,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_01",
+          "time": 60,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_02",
+          "time": 120,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_03",
+          "time": 180,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_04",
+          "time": 240,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_05",
+          "time": 300,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_06",
+          "time": 360,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_07",
+          "time": 420,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_08",
+          "time": 480,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_09",
+          "time": 540,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_10",
+          "time": 600,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_11",
+          "time": 660,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_12",
+          "time": 720,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_13",
+          "time": 780,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_14",
+          "time": 840,
+          "durationMs": 60
+        },
+        {
+          "name": "wizard_rig_bow_right_15",
+          "time": 900,
+          "durationMs": 60
+        }
+      ]
+    }
+  ]
+}
