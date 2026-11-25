@@ -18,9 +18,10 @@
 | meadow-tilemap · `tilemap/stage-slime-hop.png` | 스테이지 시작 화면 공통 슬라임 점프 |
 | meadow-tilemap · `meadow-ui-tiles.png`, `sprites/*-face.png`, `sprites/*-cooldown-edge.png`, `sprites/ready-rim.png`, `sprites/slot-frame.png` | 타일맵용 UI 시트, 주문별 슬롯 앞면·재사용 대기 테두리, 준비 상태 테두리, 슬롯 프레임 |
 | [meadow-wave-mobile](v1/meadow-wave-mobile/README.md) · `distant-meadow.png`, `meadow-terrain.png`, `meadow-hedge.png`, `atlas/meadow_wave.png`, `wizard-idle.png` | 세로형 초원의 원경·전투 지형·덤불, 타일 조립용 아틀라스, 전투 위치의 마법사 대기 이미지 |
-| [meadow-wave-mobile/detailed](v1/meadow-wave-mobile/detailed/README.md) · `mountains.png`, `foothills.png`, `battlefield.png`, `battle.tmj`, `terrain.tmj` | 스테이지 1~3 전투용 산·언덕·지면과 화면·지형 맵. 전투 마법사에 맞춘 색과 슬라임 표시 배율 적용 참고 |
+| [meadow-wave-mobile/detailed](v1/meadow-wave-mobile/detailed/README.md) · `mountains.png`, `foothills.png`, `battlefield.png`, `battle.tmj`, `terrain.tmj` | 스테이지 1~3 전투용 산·언덕·지면과 화면·지형 맵. 마법사 118%, 슬라임 75% 표시 배율 적용 참고 |
 | meadow-wave-mobile · `spell-panel.png`, `spell-slots.png` | 세로형 전투 하단 배경과 24×24 슬롯 시트. 슬롯 배치는 `spell-slots.json` 참고 |
-| [spell-effects](v1/spell-effects/README.md) · `spritesheets/{fire,cold,lightning,arcane}/*.png` | 주문 시전·비행·적중·오라에 쓰는 기본 주문 5종의 시트 6장. [분할 데이터](v1/spell-effects/unity-slicing.json)에서 재생과 배치를 확인한다. |
+| [spell-effects](v1/spell-effects/README.md) · `compact-bolts/*.png` | 아이스 볼트, 파이어 볼트, 매직 볼트의 축소형 B안. [매니페스트](v1/spell-effects/compact-bolts/manifest.json)에서 각 주문의 시전·비행·적중을 연결한다. |
+| spell-effects · `spritesheets/{lightning,arcane}/*.png` | 차지드 볼트와 매직 실드의 비행·오라·피격 시트. [분할 데이터](v1/spell-effects/unity-slicing.json)에서 재생과 배치를 확인한다. |
 | [spell-effects/elemental-status](v1/spell-effects/elemental-status/README.md) · `burn.png`, `shock.png`, `ChilledSprite.shader` | 원소 공격에 적중한 몬스터의 공용 화상 잔불, 감전 스파크, 냉기 착색. 몸통을 따라 표시하며 기본 1.5초 재생한다. [프레임과 타이밍](v1/spell-effects/elemental-status/manifest.json) |
 | [spells-to-go-ui](v1/spells-to-go-ui/README.md) · `button-{normal,highlighted,pressed,disabled}.png` | 기본·강조/선택·눌림·비활성 버튼 상태 |
 | spells-to-go-ui · `NoticeParchment.png` | 웨이브 예고, 선택 안내, 희생 확인, 스테이지 결과 등 공용 알림의 나무틀 양피지 |

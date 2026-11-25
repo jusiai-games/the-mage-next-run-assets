@@ -20,7 +20,8 @@
       "effectName": "Fire Bolt",
       "art": "wood-spell-cards/skill-art/basic/fire-bolt.png",
       "frame": "wood-spell-cards/skill-art/fire/frame.png",
-      "effectSheet": "spell-effects/spritesheets/fire/fire-bolt.png",
+      "effectSheet": "spell-effects/compact-bolts/fire-bolt-flight.png",
+      "effectManifest": "spell-effects/compact-bolts/manifest.json",
       "motif": "단일 화염탄과 뒤로 꺾인 불꽃"
     },
     {
@@ -29,7 +30,8 @@
       "effectName": "Ice Bolt",
       "art": "wood-spell-cards/skill-art/basic/ice-bolt.png",
       "frame": "wood-spell-cards/skill-art/cold/frame.png",
-      "effectSheet": "spell-effects/spritesheets/cold/ice-bolt.png",
+      "effectSheet": "spell-effects/compact-bolts/ice-bolt-flight.png",
+      "effectManifest": "spell-effects/compact-bolts/manifest.json",
       "motif": "길고 날카로운 빙정과 작은 얼음 파편"
     },
     {
@@ -47,8 +49,9 @@
       "effectName": "Magic Missile",
       "art": "wood-spell-cards/skill-art/basic/magic-bolt.png",
       "frame": "wood-spell-cards/skill-art/lightning/frame.png",
-      "effectSheet": "spell-effects/spritesheets/arcane/magic-missile.png",
-      "motif": "둥근 파란 탄두와 길게 흐르는 잔광"
+      "effectSheet": "spell-effects/compact-bolts/magic-bolt-flight.png",
+      "effectManifest": "spell-effects/compact-bolts/manifest.json",
+      "motif": "둥근 파란 에너지 구체에서 빠져나오는 빛의 화살"
     },
     {
       "id": "magic-shield",

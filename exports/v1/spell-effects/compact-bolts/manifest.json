@@ -1,0 +1,117 @@
+{
+  "pixelsPerUnit": 32,
+  "filter": "Point",
+  "cell": [
+    48,
+    40
+  ],
+  "pivotTopLeftPx": [
+    26,
+    20
+  ],
+  "pivotUnity": [
+    0.5416666666666666,
+    0.5
+  ],
+  "frameOrder": "left to right",
+  "direction": "+X",
+  "fps": 25,
+  "frameMs": 40,
+  "spells": {
+    "ice-bolt": {
+      "flight": {
+        "file": "ice-bolt-flight.png",
+        "frames": 6,
+        "columns": 6,
+        "loop": true,
+        "anchor": "projectile",
+        "durationMs": 240,
+        "maxVisibleSizePx": [
+          32,
+          16
+        ]
+      },
+      "impact": {
+        "file": "ice-bolt-impact.png",
+        "frames": 8,
+        "columns": 8,
+        "loop": false,
+        "anchor": "contact",
+        "durationMs": 320,
+        "maxVisibleSizePx": [
+          31,
+          26
+        ],
+        "lastFrameTransparent": true
+      }
+    },
+    "fire-bolt": {
+      "flight": {
+        "file": "fire-bolt-flight.png",
+        "frames": 8,
+        "columns": 8,
+        "loop": true,
+        "anchor": "projectile",
+        "durationMs": 320,
+        "maxVisibleSizePx": [
+          31,
+          19
+        ]
+      },
+      "impact": {
+        "file": "fire-bolt-impact.png",
+        "frames": 11,
+        "columns": 11,
+        "loop": false,
+        "anchor": "contact",
+        "durationMs": 440,
+        "maxVisibleSizePx": [
+          38,
+          36
+        ],
+        "lastFrameTransparent": true
+      }
+    },
+    "magic-bolt": {
+      "cast": {
+        "file": "magic-bolt-cast.png",
+        "frames": 10,
+        "columns": 10,
+        "loop": false,
+        "anchor": "staffTip",
+        "durationMs": 400,
+        "maxVisibleSizePx": [
+          23,
+          15
+        ],
+        "lastFrameTransparent": true,
+        "projectileReleaseMs": 200
+      },
+      "flight": {
+        "file": "magic-bolt-flight.png",
+        "frames": 6,
+        "columns": 6,
+        "loop": true,
+        "anchor": "projectile",
+        "durationMs": 240,
+        "maxVisibleSizePx": [
+          32,
+          13
+        ]
+      },
+      "impact": {
+        "file": "magic-bolt-impact.png",
+        "frames": 6,
+        "columns": 6,
+        "loop": false,
+        "anchor": "contact",
+        "durationMs": 240,
+        "maxVisibleSizePx": [
+          29,
+          25
+        ],
+        "lastFrameTransparent": true
+      }
+    }
+  }
+}

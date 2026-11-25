@@ -53,6 +53,10 @@
     24,
     153
   ],
+  "wizard_presentation": {
+    "scale": 1.18,
+    "filter": "Point"
+  },
   "slime_presentation": {
     "scale": 0.75,
     "preview_feet_px": [

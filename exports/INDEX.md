@@ -23,7 +23,7 @@
 | [웨이브 진행줄](v1/wave-notices/wave-progress/README.md) | 160×48px Tiled 상단 오버레이, 일반 룬과 보스 표식 각 3상태, 런타임 문구 배치 |
 | [웨이브 효과 룬 슬롯](v1/wave-notices/rune-slot/README.md) | 8×8px UI 타일, 추첨·버프·패널티 상태, 초원 효과 클래스 14개의 24×24px 아이콘 |
 | [웨이브 목표 버스트 발판](v1/wave-notices/burst-platform/README.md) | 8×8px Tiled 조립 맵, 칩 썸 3상태, 발판 5프레임과 일치·초과 이펙트 |
-| [기본 주문 이펙트 5종](v1/spell-effects/README.md) | 주문별 투명 시트 6장, 20 FPS(차지드 볼트 회전 파편 25 FPS), Unity 분할 안내 |
+| [기본 주문 이펙트 5종](v1/spell-effects/README.md) | 아이스·파이어·매직 볼트의 축소형 B안 7장, 차지드 볼트와 매직 실드 3장, Unity 분할 안내 |
 | [초원 타일과 마법사 그림자](v1/meadow-terrain/meadow/layout.json) | 타일 16×16 |
 | [몬스터 원소 피격 이펙트](v1/spell-effects/elemental-status/README.md) | 화상 잔불 8프레임, 감전 스파크 12프레임, 냉기 착색 셰이더. 기본 표시 시간 1.5초 |
 | [게임 팔레트](../palettes/README.md) | 제작 원본의 HEX와 최신 내보내기 팔레트 출처 |
