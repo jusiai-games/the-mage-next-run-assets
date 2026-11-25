@@ -9,6 +9,8 @@
 | `nameplate` | 남색 보조 프레임 |
 | `spell-clasp`, `panel-crest` | 이름판용 주문 문양, 패널 중앙 위쪽에 붙이는 장식 |
 | `button-normal`, `button-highlighted`, `button-pressed`, `button-disabled` | 같은 크기의 버튼 상태 4종 |
+| [`player-power-icon`](package/Assets/SpellsToGo/UI/Sprites/player-power-icon.png) | 상단 내 화력 값 왼쪽에 표시하는 24×24px 교차검 |
+| [`wave-power-icon`](package/Assets/SpellsToGo/UI/Sprites/wave-power-icon.png) | 상단 웨이브 필요 화력 값 왼쪽에 표시하는 24×24px 해골과 교차검 |
 | `inventory-slot-normal`, `inventory-slot-selected`, `inventory-slot-locked` | 24×24px 인벤토리 슬롯 3종 |
 | `inventory-potion`, `inventory-rune`, `inventory-scroll` | 슬롯 가운데에 겹치는 18×18px 아이템 아이콘 |
 | [`shield-icon`](package/Assets/SpellsToGo/UI/Sprites/shield-icon.png) | 방어 관련 숫자나 라벨 왼쪽에 세로 중앙을 맞춰 배치하는 24×24px 파란 방패. `Image Type → Simple`, `Raycast Target → Off` |
@@ -27,6 +29,10 @@
 인벤토리 슬롯과 아이콘은 `Image Type → Simple`로 배치한다.
 
 양피지 이름표의 기준은 첨부 레퍼런스 두 번째 이미지의 가로 띠다. 중앙 위아래는 얇고 곧게 두고, 끝에서 종이 앞면이 말린 뒷면을 덮어 깊이가 읽히도록 그린다. 빌드는 48px·84px·101px 폭에서 고정 모서리와 수평 중앙을 확인한다.
+
+## 화력 표시
+
+두 아이콘은 `shield-icon`과 함께 24×24px 캔버스의 (1, 1)부터 22×22px 영역을 채우므로, 같은 RectTransform 크기로 두면 화면에서 같은 크기로 보인다. 각 화력 값 왼쪽에 세로 중앙을 맞춰 배치한다. 작전과 전투 중에 해당 화력 표시와 함께 켜고, 값은 게임 UI에서 그린다. 아이콘은 `Image Type → Simple`, `Preserve Aspect → On`, `Raycast Target → Off`를 사용한다. 각각의 `.meta`에 Point 필터, 무압축, 32 PPU, 가운데 피벗을 설정했다.
 
 ## 안내용 나무틀 양피지
 

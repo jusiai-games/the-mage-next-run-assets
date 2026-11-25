@@ -302,7 +302,7 @@ def build():
     preview(sprites, ornaments).save(HERE / "spells-to-go-ui-preview.png", optimize=True)
     archive = HERE / "spells-to-go-unity-ui.zip"
     with ZipFile(archive, "w", ZIP_DEFLATED) as output:
-        paths = [SPRITES / f"{name}.png" for name in mapping]
+        paths = [SPRITES / f"{name}.png" for name in (*mapping, "player-power-icon", "wave-power-icon")]
         paths += [path.with_suffix(".png.meta") for path in paths]
         paths += [reference / f"ui-tiles-12px.{ext}" for ext in ("png", "json")]
         for path in sorted(paths):
