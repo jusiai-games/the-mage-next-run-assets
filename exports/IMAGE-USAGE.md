@@ -28,6 +28,7 @@
 | spells-to-go-ui · `panel.png`, `dialogue.png`, `dialogue-tail.png`, `speaker-scroll.png`, `nameplate.png` | 인벤토리·보상용 패널, 캐릭터 대화 본체와 꼬리, 화자 이름용 양피지, 남색 보조 이름판 |
 | spells-to-go-ui · `spell-clasp.png`, `panel-crest.png` | 이름판의 주문 문양과 패널 상단 장식 |
 | spells-to-go-ui · `inventory-slot-*.png`, `inventory-{potion,rune,scroll}.png` | 인벤토리 기본·선택·잠금 슬롯과 그 위에 놓는 아이템 아이콘 |
+| spells-to-go-ui · `shield-icon.png` | 방어 관련 표시의 숫자나 라벨 왼쪽에 놓는 24×24px 파란 방패 단독 아이콘 |
 | spells-to-go-ui · `package/Reference/ui-tiles-12px.png` | Tiled 등에서 UI를 직접 조립할 때 쓰는 12px 타일 배열 |
 | [wood-spell-cards](v1/wood-spell-cards/README.md) · `Card{Fire,Lightning,Ice}.png`, `SlotEmpty.png`, `SlotFlash.png`, `Charge{Track,Fill}.png` | 손패·장착·전투 카드 원소별 앞면, 빈 장착 슬롯, 발동 강조, 충전 게이지 |
 | wood-spell-cards · [기본 주문 카드 삽화 5종](v1/wood-spell-cards/skill-art/basic/manifest.json) | 기본 전투 주문 다섯 장은 이 매핑의 art와 frame을 합성한다. 매직 볼트는 푸른 잔광 버전, 차지드 볼트는 회전 파편 버전이다. |

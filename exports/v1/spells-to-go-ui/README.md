@@ -11,6 +11,7 @@
 | `button-normal`, `button-highlighted`, `button-pressed`, `button-disabled` | 같은 크기의 버튼 상태 4종 |
 | `inventory-slot-normal`, `inventory-slot-selected`, `inventory-slot-locked` | 24×24px 인벤토리 슬롯 3종 |
 | `inventory-potion`, `inventory-rune`, `inventory-scroll` | 슬롯 가운데에 겹치는 18×18px 아이템 아이콘 |
+| [`shield-icon`](package/Assets/SpellsToGo/UI/Sprites/shield-icon.png) | 방어 관련 숫자나 라벨 왼쪽에 세로 중앙을 맞춰 배치하는 24×24px 파란 방패. `Image Type → Simple`, `Raycast Target → Off` |
 
 ## Unity Canvas에 적용
 
