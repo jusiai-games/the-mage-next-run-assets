@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 224,
+  "height": 160,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "85df85747b9ae090dac0c215cece477519efb6ad310039da99437e1587c1c523",
+  "sprites": [
+    {
+      "name": "body_idle_right_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "body_idle_right_01",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "body_idle_right_02",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "body_idle_right_03",
+      "x": 96,
+      "y": 0
+    },
+    {
+      "name": "body_walk_right_00",
+      "x": 0,
+      "y": 32
+    },
+    {
+      "name": "body_walk_right_01",
+      "x": 32,
+      "y": 32
+    },
+    {
+      "name": "body_walk_right_02",
+      "x": 64,
+      "y": 32
+    },
+    {
+      "name": "body_walk_right_03",
+      "x": 96,
+      "y": 32
+    },
+    {
+      "name": "body_walk_right_04",
+      "x": 128,
+      "y": 32
+    },
+    {
+      "name": "body_walk_right_05",
+      "x": 160,
+      "y": 32
+    },
+    {
+      "name": "body_advance_right_00",
+      "x": 0,
+      "y": 64
+    },
+    {
+      "name": "body_advance_right_01",
+      "x": 32,
+      "y": 64
+    },
+    {
+      "name": "body_advance_right_02",
+      "x": 64,
+      "y": 64
+    },
+    {
+      "name": "body_advance_right_03",
+      "x": 96,
+      "y": 64
+    },
+    {
+      "name": "body_advance_right_04",
+      "x": 128,
+      "y": 64
+    },
+    {
+      "name": "body_advance_right_05",
+      "x": 160,
+      "y": 64
+    },
+    {
+      "name": "body_cast_right_00",
+      "x": 0,
+      "y": 96
+    },
+    {
+      "name": "body_cast_right_01",
+      "x": 32,
+      "y": 96
+    },
+    {
+      "name": "body_cast_right_02",
+      "x": 64,
+      "y": 96
+    },
+    {
+      "name": "body_cast_right_03",
+      "x": 96,
+      "y": 96
+    },
+    {
+      "name": "body_cast_right_04",
+      "x": 128,
+      "y": 96
+    },
+    {
+      "name": "body_cast_right_05",
+      "x": 160,
+      "y": 96
+    },
+    {
+      "name": "body_cast_right_06",
+      "x": 192,
+      "y": 96
+    },
+    {
+      "name": "body_defeated_right_00",
+      "x": 0,
+      "y": 128
+    },
+    {
+      "name": "body_defeated_right_01",
+      "x": 32,
+      "y": 128
+    },
+    {
+      "name": "body_defeated_right_02",
+      "x": 64,
+      "y": 128
+    },
+    {
+      "name": "body_defeated_right_03",
+      "x": 96,
+      "y": 128
+    },
+    {
+      "name": "body_defeated_right_04",
+      "x": 128,
+      "y": 128
+    },
+    {
+      "name": "body_defeated_right_05",
+      "x": 160,
+      "y": 128
+    }
+  ]
+}

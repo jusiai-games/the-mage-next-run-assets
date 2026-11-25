@@ -1,0 +1,3074 @@
+{
+  "version": 1,
+  "cellPx": [
+    32,
+    32
+  ],
+  "pivotTopLeftPx": [
+    16,
+    28
+  ],
+  "sourceBodyHeightPx": 26,
+  "facing": "right",
+  "groundY": 28,
+  "coordinateSpace": "top-left logical pixels, +x right, +y down",
+  "sampling": "hold pose until next key",
+  "motionSpace": "sprite-local",
+  "parents": {
+    "pelvis": null,
+    "chest": "pelvis",
+    "neck": "chest",
+    "head": "neck",
+    "foreShoulder": "chest",
+    "foreElbow": "foreShoulder",
+    "foreHand": "foreElbow",
+    "backShoulder": "chest",
+    "backElbow": "backShoulder",
+    "backHand": "backElbow",
+    "nearHip": "pelvis",
+    "nearKnee": "nearHip",
+    "nearAnkle": "nearKnee",
+    "nearToe": "nearAnkle",
+    "farHip": "pelvis",
+    "farKnee": "farHip",
+    "farAnkle": "farKnee",
+    "farToe": "farAnkle",
+    "staffGrip": "foreHand",
+    "staffTip": "staffGrip",
+    "staffButt": "staffGrip",
+    "capeHem": "chest"
+  },
+  "states": {
+    "Idle": {
+      "loop": true,
+      "durationMs": 1300,
+      "frames": [
+        {
+          "sprite": "body_idle_right_00",
+          "startMs": 0,
+          "durationMs": 490,
+          "joints": {
+            "pelvis": [
+              15,
+              20.5
+            ],
+            "chest": [
+              14.5,
+              15.5
+            ],
+            "neck": [
+              15,
+              12
+            ],
+            "head": [
+              15,
+              7.5
+            ],
+            "foreShoulder": [
+              13,
+              14.5
+            ],
+            "foreElbow": [
+              15.5,
+              17.5
+            ],
+            "foreHand": [
+              20.5,
+              18
+            ],
+            "backShoulder": [
+              16,
+              14.5
+            ],
+            "backElbow": [
+              14,
+              17.5
+            ],
+            "backHand": [
+              13,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              12.5,
+              24
+            ],
+            "nearAnkle": [
+              12.5,
+              25.5
+            ],
+            "nearToe": [
+              14,
+              27
+            ],
+            "farHip": [
+              17,
+              21
+            ],
+            "farKnee": [
+              17,
+              24
+            ],
+            "farAnkle": [
+              17.5,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              23,
+              8
+            ],
+            "staffButt": [
+              19,
+              23.5
+            ],
+            "capeHem": [
+              7.5,
+              22.5
+            ],
+            "staffGrip": [
+              20.5,
+              18
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.5,
+              28
+            ],
+            "farFoot": [
+              17.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_idle_right_01",
+          "startMs": 490,
+          "durationMs": 250,
+          "joints": {
+            "pelvis": [
+              15,
+              20.5
+            ],
+            "chest": [
+              14.5,
+              15.5
+            ],
+            "neck": [
+              15,
+              12
+            ],
+            "head": [
+              15,
+              7.5
+            ],
+            "foreShoulder": [
+              13,
+              14.5
+            ],
+            "foreElbow": [
+              15.5,
+              17.5
+            ],
+            "foreHand": [
+              20.5,
+              18
+            ],
+            "backShoulder": [
+              16,
+              14.5
+            ],
+            "backElbow": [
+              14,
+              17.5
+            ],
+            "backHand": [
+              13,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              12.5,
+              24
+            ],
+            "nearAnkle": [
+              12.5,
+              25.5
+            ],
+            "nearToe": [
+              14,
+              27
+            ],
+            "farHip": [
+              17,
+              21
+            ],
+            "farKnee": [
+              17,
+              24
+            ],
+            "farAnkle": [
+              17.5,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              23,
+              8
+            ],
+            "staffButt": [
+              19,
+              23.5
+            ],
+            "capeHem": [
+              6.5,
+              22.5
+            ],
+            "staffGrip": [
+              20.5,
+              18
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.5,
+              28
+            ],
+            "farFoot": [
+              17.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_idle_right_02",
+          "startMs": 740,
+          "durationMs": 350,
+          "joints": {
+            "pelvis": [
+              15,
+              20.5
+            ],
+            "chest": [
+              14.5,
+              15.5
+            ],
+            "neck": [
+              15,
+              12
+            ],
+            "head": [
+              15,
+              7.5
+            ],
+            "foreShoulder": [
+              13,
+              14.5
+            ],
+            "foreElbow": [
+              15.5,
+              17.5
+            ],
+            "foreHand": [
+              20.5,
+              18
+            ],
+            "backShoulder": [
+              16,
+              14.5
+            ],
+            "backElbow": [
+              14,
+              17.5
+            ],
+            "backHand": [
+              13,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              12.5,
+              24
+            ],
+            "nearAnkle": [
+              12.5,
+              25.5
+            ],
+            "nearToe": [
+              14,
+              27
+            ],
+            "farHip": [
+              17,
+              21
+            ],
+            "farKnee": [
+              17,
+              24
+            ],
+            "farAnkle": [
+              17.5,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              23,
+              8
+            ],
+            "staffButt": [
+              19,
+              23.5
+            ],
+            "capeHem": [
+              7.5,
+              22.5
+            ],
+            "staffGrip": [
+              20.5,
+              18
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.5,
+              28
+            ],
+            "farFoot": [
+              17.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_idle_right_03",
+          "startMs": 1090,
+          "durationMs": 210,
+          "joints": {
+            "pelvis": [
+              15,
+              20.5
+            ],
+            "chest": [
+              14.5,
+              15.5
+            ],
+            "neck": [
+              15,
+              12
+            ],
+            "head": [
+              15,
+              7.5
+            ],
+            "foreShoulder": [
+              13,
+              14.5
+            ],
+            "foreElbow": [
+              15.5,
+              17.5
+            ],
+            "foreHand": [
+              20.5,
+              18
+            ],
+            "backShoulder": [
+              16,
+              14.5
+            ],
+            "backElbow": [
+              14,
+              17.5
+            ],
+            "backHand": [
+              13,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              12.5,
+              24
+            ],
+            "nearAnkle": [
+              12.5,
+              25.5
+            ],
+            "nearToe": [
+              14,
+              27
+            ],
+            "farHip": [
+              17,
+              21
+            ],
+            "farKnee": [
+              17,
+              24
+            ],
+            "farAnkle": [
+              17.5,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              23,
+              8
+            ],
+            "staffButt": [
+              19,
+              23.5
+            ],
+            "capeHem": [
+              8.5,
+              22.5
+            ],
+            "staffGrip": [
+              20.5,
+              18
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.5,
+              28
+            ],
+            "farFoot": [
+              17.5,
+              28
+            ]
+          }
+        }
+      ]
+    },
+    "Walk": {
+      "loop": true,
+      "durationMs": 400,
+      "frames": [
+        {
+          "sprite": "body_walk_right_00",
+          "startMs": 0,
+          "durationMs": 70,
+          "joints": {
+            "pelvis": [
+              15.0,
+              20.5
+            ],
+            "chest": [
+              14.5,
+              15.5
+            ],
+            "neck": [
+              15,
+              12
+            ],
+            "head": [
+              15,
+              7.5
+            ],
+            "foreShoulder": [
+              13,
+              14.5
+            ],
+            "foreElbow": [
+              15.5,
+              17.5
+            ],
+            "foreHand": [
+              20.5,
+              18
+            ],
+            "backShoulder": [
+              16,
+              14.5
+            ],
+            "backElbow": [
+              14,
+              17.5
+            ],
+            "backHand": [
+              13.0,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              15.5,
+              24.5
+            ],
+            "nearAnkle": [
+              16.5,
+              25.5
+            ],
+            "nearToe": [
+              18.5,
+              27
+            ],
+            "farHip": [
+              16.5,
+              21
+            ],
+            "farKnee": [
+              13.5,
+              23.5
+            ],
+            "farAnkle": [
+              11.5,
+              24.5
+            ],
+            "farToe": [
+              13.5,
+              26
+            ],
+            "staffTip": [
+              23,
+              8
+            ],
+            "staffButt": [
+              19,
+              23.5
+            ],
+            "capeHem": [
+              7.5,
+              22.5
+            ],
+            "staffGrip": [
+              20.5,
+              18
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_walk_right_01",
+          "startMs": 70,
+          "durationMs": 60,
+          "joints": {
+            "pelvis": [
+              15.0,
+              21.5
+            ],
+            "chest": [
+              14.5,
+              16.5
+            ],
+            "neck": [
+              15,
+              13
+            ],
+            "head": [
+              15,
+              8.5
+            ],
+            "foreShoulder": [
+              13,
+              15.5
+            ],
+            "foreElbow": [
+              15.5,
+              18.5
+            ],
+            "foreHand": [
+              20.5,
+              19
+            ],
+            "backShoulder": [
+              16,
+              15.5
+            ],
+            "backElbow": [
+              14,
+              18.5
+            ],
+            "backHand": [
+              13.0,
+              20.5
+            ],
+            "nearHip": [
+              13.5,
+              22
+            ],
+            "nearKnee": [
+              14.5,
+              24.5
+            ],
+            "nearAnkle": [
+              15.5,
+              25.5
+            ],
+            "nearToe": [
+              17.5,
+              27
+            ],
+            "farHip": [
+              16.5,
+              22
+            ],
+            "farKnee": [
+              13.5,
+              22.5
+            ],
+            "farAnkle": [
+              10.5,
+              23.5
+            ],
+            "farToe": [
+              12.5,
+              25
+            ],
+            "staffTip": [
+              23,
+              9
+            ],
+            "staffButt": [
+              19,
+              24.5
+            ],
+            "capeHem": [
+              6.5,
+              23.5
+            ],
+            "staffGrip": [
+              20.5,
+              19
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              15.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_walk_right_02",
+          "startMs": 130,
+          "durationMs": 70,
+          "joints": {
+            "pelvis": [
+              15.0,
+              20.5
+            ],
+            "chest": [
+              14.5,
+              15.5
+            ],
+            "neck": [
+              15,
+              12
+            ],
+            "head": [
+              15,
+              7.5
+            ],
+            "foreShoulder": [
+              13,
+              14.5
+            ],
+            "foreElbow": [
+              15.5,
+              17.5
+            ],
+            "foreHand": [
+              20.5,
+              18
+            ],
+            "backShoulder": [
+              16,
+              14.5
+            ],
+            "backElbow": [
+              14,
+              17.5
+            ],
+            "backHand": [
+              13.0,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              13.5,
+              24.5
+            ],
+            "nearAnkle": [
+              13.5,
+              25.5
+            ],
+            "nearToe": [
+              15.5,
+              27
+            ],
+            "farHip": [
+              16.5,
+              21
+            ],
+            "farKnee": [
+              15.5,
+              22.5
+            ],
+            "farAnkle": [
+              14.5,
+              23.5
+            ],
+            "farToe": [
+              16.5,
+              25
+            ],
+            "staffTip": [
+              23,
+              8
+            ],
+            "staffButt": [
+              19,
+              23.5
+            ],
+            "capeHem": [
+              7.5,
+              22.5
+            ],
+            "staffGrip": [
+              20.5,
+              18
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              13.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_walk_right_03",
+          "startMs": 200,
+          "durationMs": 70,
+          "joints": {
+            "pelvis": [
+              15.0,
+              20.5
+            ],
+            "chest": [
+              14.5,
+              15.5
+            ],
+            "neck": [
+              15,
+              12
+            ],
+            "head": [
+              15,
+              7.5
+            ],
+            "foreShoulder": [
+              13,
+              14.5
+            ],
+            "foreElbow": [
+              15.5,
+              17.5
+            ],
+            "foreHand": [
+              20.5,
+              18
+            ],
+            "backShoulder": [
+              16,
+              14.5
+            ],
+            "backElbow": [
+              14,
+              17.5
+            ],
+            "backHand": [
+              13.0,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              12.5,
+              23.5
+            ],
+            "nearAnkle": [
+              11.5,
+              24.5
+            ],
+            "nearToe": [
+              13.5,
+              26
+            ],
+            "farHip": [
+              16.5,
+              21
+            ],
+            "farKnee": [
+              17.5,
+              24.5
+            ],
+            "farAnkle": [
+              17.5,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              23,
+              8
+            ],
+            "staffButt": [
+              19,
+              23.5
+            ],
+            "capeHem": [
+              7.5,
+              22.5
+            ],
+            "staffGrip": [
+              20.5,
+              18
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              17.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_walk_right_04",
+          "startMs": 270,
+          "durationMs": 60,
+          "joints": {
+            "pelvis": [
+              15.0,
+              21.5
+            ],
+            "chest": [
+              14.5,
+              16.5
+            ],
+            "neck": [
+              15,
+              13
+            ],
+            "head": [
+              15,
+              8.5
+            ],
+            "foreShoulder": [
+              13,
+              15.5
+            ],
+            "foreElbow": [
+              15.5,
+              18.5
+            ],
+            "foreHand": [
+              20.5,
+              19
+            ],
+            "backShoulder": [
+              16,
+              15.5
+            ],
+            "backElbow": [
+              14,
+              18.5
+            ],
+            "backHand": [
+              13.0,
+              20.5
+            ],
+            "nearHip": [
+              13.5,
+              22
+            ],
+            "nearKnee": [
+              11.5,
+              22.5
+            ],
+            "nearAnkle": [
+              10.5,
+              23.5
+            ],
+            "nearToe": [
+              12.5,
+              25
+            ],
+            "farHip": [
+              16.5,
+              22
+            ],
+            "farKnee": [
+              16.5,
+              24.5
+            ],
+            "farAnkle": [
+              16.5,
+              25.5
+            ],
+            "farToe": [
+              18.5,
+              27
+            ],
+            "staffTip": [
+              23,
+              9
+            ],
+            "staffButt": [
+              19,
+              24.5
+            ],
+            "capeHem": [
+              6.5,
+              23.5
+            ],
+            "staffGrip": [
+              20.5,
+              19
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              16.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_walk_right_05",
+          "startMs": 330,
+          "durationMs": 70,
+          "joints": {
+            "pelvis": [
+              15.0,
+              20.5
+            ],
+            "chest": [
+              14.5,
+              15.5
+            ],
+            "neck": [
+              15,
+              12
+            ],
+            "head": [
+              15,
+              7.5
+            ],
+            "foreShoulder": [
+              13,
+              14.5
+            ],
+            "foreElbow": [
+              15.5,
+              17.5
+            ],
+            "foreHand": [
+              20.5,
+              18
+            ],
+            "backShoulder": [
+              16,
+              14.5
+            ],
+            "backElbow": [
+              14,
+              17.5
+            ],
+            "backHand": [
+              13.0,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              13.5,
+              22.5
+            ],
+            "nearAnkle": [
+              14.5,
+              23.5
+            ],
+            "nearToe": [
+              16.5,
+              25
+            ],
+            "farHip": [
+              16.5,
+              21
+            ],
+            "farKnee": [
+              15.5,
+              24.5
+            ],
+            "farAnkle": [
+              14.5,
+              25.5
+            ],
+            "farToe": [
+              16.5,
+              27
+            ],
+            "staffTip": [
+              23,
+              8
+            ],
+            "staffButt": [
+              19,
+              23.5
+            ],
+            "capeHem": [
+              7.5,
+              22.5
+            ],
+            "staffGrip": [
+              20.5,
+              18
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              14.5,
+              28
+            ]
+          }
+        }
+      ]
+    },
+    "Advance": {
+      "loop": true,
+      "durationMs": 300,
+      "frames": [
+        {
+          "sprite": "body_advance_right_00",
+          "startMs": 0,
+          "durationMs": 60,
+          "joints": {
+            "pelvis": [
+              16.0,
+              20.5
+            ],
+            "chest": [
+              16.5,
+              15.5
+            ],
+            "neck": [
+              17,
+              12
+            ],
+            "head": [
+              17,
+              7.5
+            ],
+            "foreShoulder": [
+              15,
+              14.5
+            ],
+            "foreElbow": [
+              17.5,
+              17.5
+            ],
+            "foreHand": [
+              22.5,
+              18
+            ],
+            "backShoulder": [
+              18,
+              14.5
+            ],
+            "backElbow": [
+              16,
+              17.5
+            ],
+            "backHand": [
+              14.0,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              15.5,
+              24.5
+            ],
+            "nearAnkle": [
+              17.5,
+              25.5
+            ],
+            "nearToe": [
+              19.5,
+              27
+            ],
+            "farHip": [
+              16.5,
+              21
+            ],
+            "farKnee": [
+              13.5,
+              23.5
+            ],
+            "farAnkle": [
+              10.5,
+              24.5
+            ],
+            "farToe": [
+              12.5,
+              26
+            ],
+            "staffTip": [
+              25,
+              8
+            ],
+            "staffButt": [
+              21,
+              23.5
+            ],
+            "capeHem": [
+              6.5,
+              22.5
+            ],
+            "staffGrip": [
+              22.5,
+              18
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              17.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_advance_right_01",
+          "startMs": 60,
+          "durationMs": 40,
+          "joints": {
+            "pelvis": [
+              16.0,
+              21.5
+            ],
+            "chest": [
+              16.5,
+              16.5
+            ],
+            "neck": [
+              17,
+              13
+            ],
+            "head": [
+              17,
+              8.5
+            ],
+            "foreShoulder": [
+              15,
+              15.5
+            ],
+            "foreElbow": [
+              17.5,
+              18.5
+            ],
+            "foreHand": [
+              22.5,
+              19
+            ],
+            "backShoulder": [
+              18,
+              15.5
+            ],
+            "backElbow": [
+              16,
+              18.5
+            ],
+            "backHand": [
+              14.0,
+              20.5
+            ],
+            "nearHip": [
+              13.5,
+              22
+            ],
+            "nearKnee": [
+              14.5,
+              24.5
+            ],
+            "nearAnkle": [
+              15.5,
+              25.5
+            ],
+            "nearToe": [
+              17.5,
+              27
+            ],
+            "farHip": [
+              16.5,
+              22
+            ],
+            "farKnee": [
+              13.5,
+              22.5
+            ],
+            "farAnkle": [
+              9.5,
+              23.5
+            ],
+            "farToe": [
+              11.5,
+              25
+            ],
+            "staffTip": [
+              25,
+              9
+            ],
+            "staffButt": [
+              21,
+              24.5
+            ],
+            "capeHem": [
+              5.5,
+              23.5
+            ],
+            "staffGrip": [
+              22.5,
+              19
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              15.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_advance_right_02",
+          "startMs": 100,
+          "durationMs": 50,
+          "joints": {
+            "pelvis": [
+              16.0,
+              20.5
+            ],
+            "chest": [
+              16.5,
+              15.5
+            ],
+            "neck": [
+              17,
+              12
+            ],
+            "head": [
+              17,
+              7.5
+            ],
+            "foreShoulder": [
+              15,
+              14.5
+            ],
+            "foreElbow": [
+              17.5,
+              17.5
+            ],
+            "foreHand": [
+              22.5,
+              18
+            ],
+            "backShoulder": [
+              18,
+              14.5
+            ],
+            "backElbow": [
+              16,
+              17.5
+            ],
+            "backHand": [
+              14.0,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              13.5,
+              24.5
+            ],
+            "nearAnkle": [
+              13.5,
+              25.5
+            ],
+            "nearToe": [
+              15.5,
+              27
+            ],
+            "farHip": [
+              16.5,
+              21
+            ],
+            "farKnee": [
+              15.5,
+              21.5
+            ],
+            "farAnkle": [
+              15.5,
+              22.5
+            ],
+            "farToe": [
+              17.5,
+              24
+            ],
+            "staffTip": [
+              25,
+              8
+            ],
+            "staffButt": [
+              21,
+              23.5
+            ],
+            "capeHem": [
+              5.5,
+              22.5
+            ],
+            "staffGrip": [
+              22.5,
+              18
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              13.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_advance_right_03",
+          "startMs": 150,
+          "durationMs": 60,
+          "joints": {
+            "pelvis": [
+              16.0,
+              20.5
+            ],
+            "chest": [
+              16.5,
+              15.5
+            ],
+            "neck": [
+              17,
+              12
+            ],
+            "head": [
+              17,
+              7.5
+            ],
+            "foreShoulder": [
+              15,
+              14.5
+            ],
+            "foreElbow": [
+              17.5,
+              17.5
+            ],
+            "foreHand": [
+              22.5,
+              18
+            ],
+            "backShoulder": [
+              18,
+              14.5
+            ],
+            "backElbow": [
+              16,
+              17.5
+            ],
+            "backHand": [
+              14.0,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              11.5,
+              23.5
+            ],
+            "nearAnkle": [
+              10.5,
+              24.5
+            ],
+            "nearToe": [
+              12.5,
+              26
+            ],
+            "farHip": [
+              16.5,
+              21
+            ],
+            "farKnee": [
+              17.5,
+              24.5
+            ],
+            "farAnkle": [
+              18.5,
+              25.5
+            ],
+            "farToe": [
+              20.5,
+              27
+            ],
+            "staffTip": [
+              25,
+              8
+            ],
+            "staffButt": [
+              21,
+              23.5
+            ],
+            "capeHem": [
+              6.5,
+              22.5
+            ],
+            "staffGrip": [
+              22.5,
+              18
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              18.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_advance_right_04",
+          "startMs": 210,
+          "durationMs": 40,
+          "joints": {
+            "pelvis": [
+              16.0,
+              21.5
+            ],
+            "chest": [
+              16.5,
+              16.5
+            ],
+            "neck": [
+              17,
+              13
+            ],
+            "head": [
+              17,
+              8.5
+            ],
+            "foreShoulder": [
+              15,
+              15.5
+            ],
+            "foreElbow": [
+              17.5,
+              18.5
+            ],
+            "foreHand": [
+              22.5,
+              19
+            ],
+            "backShoulder": [
+              18,
+              15.5
+            ],
+            "backElbow": [
+              16,
+              18.5
+            ],
+            "backHand": [
+              14.0,
+              20.5
+            ],
+            "nearHip": [
+              13.5,
+              22
+            ],
+            "nearKnee": [
+              11.5,
+              22.5
+            ],
+            "nearAnkle": [
+              9.5,
+              23.5
+            ],
+            "nearToe": [
+              11.5,
+              25
+            ],
+            "farHip": [
+              16.5,
+              22
+            ],
+            "farKnee": [
+              16.5,
+              24.5
+            ],
+            "farAnkle": [
+              16.5,
+              25.5
+            ],
+            "farToe": [
+              18.5,
+              27
+            ],
+            "staffTip": [
+              25,
+              9
+            ],
+            "staffButt": [
+              21,
+              24.5
+            ],
+            "capeHem": [
+              5.5,
+              23.5
+            ],
+            "staffGrip": [
+              22.5,
+              19
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              16.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_advance_right_05",
+          "startMs": 250,
+          "durationMs": 50,
+          "joints": {
+            "pelvis": [
+              16.0,
+              20.5
+            ],
+            "chest": [
+              16.5,
+              15.5
+            ],
+            "neck": [
+              17,
+              12
+            ],
+            "head": [
+              17,
+              7.5
+            ],
+            "foreShoulder": [
+              15,
+              14.5
+            ],
+            "foreElbow": [
+              17.5,
+              17.5
+            ],
+            "foreHand": [
+              22.5,
+              18
+            ],
+            "backShoulder": [
+              18,
+              14.5
+            ],
+            "backElbow": [
+              16,
+              17.5
+            ],
+            "backHand": [
+              14.0,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              13.5,
+              21.5
+            ],
+            "nearAnkle": [
+              14.5,
+              22.5
+            ],
+            "nearToe": [
+              16.5,
+              24
+            ],
+            "farHip": [
+              16.5,
+              21
+            ],
+            "farKnee": [
+              15.5,
+              24.5
+            ],
+            "farAnkle": [
+              13.5,
+              25.5
+            ],
+            "farToe": [
+              15.5,
+              27
+            ],
+            "staffTip": [
+              25,
+              8
+            ],
+            "staffButt": [
+              21,
+              23.5
+            ],
+            "capeHem": [
+              5.5,
+              22.5
+            ],
+            "staffGrip": [
+              22.5,
+              18
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              13.5,
+              28
+            ]
+          }
+        }
+      ]
+    },
+    "Cast": {
+      "loop": false,
+      "durationMs": 300,
+      "frames": [
+        {
+          "sprite": "body_cast_right_00",
+          "startMs": 0,
+          "durationMs": 33,
+          "joints": {
+            "pelvis": [
+              15,
+              20.5
+            ],
+            "chest": [
+              14.5,
+              15.5
+            ],
+            "neck": [
+              15,
+              12
+            ],
+            "head": [
+              15,
+              7.5
+            ],
+            "foreShoulder": [
+              13,
+              14.5
+            ],
+            "foreElbow": [
+              15.5,
+              17.5
+            ],
+            "foreHand": [
+              20.5,
+              18
+            ],
+            "backShoulder": [
+              16,
+              14.5
+            ],
+            "backElbow": [
+              14,
+              17.5
+            ],
+            "backHand": [
+              13,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              12.5,
+              24
+            ],
+            "nearAnkle": [
+              12.5,
+              25.5
+            ],
+            "nearToe": [
+              14,
+              27
+            ],
+            "farHip": [
+              17,
+              21
+            ],
+            "farKnee": [
+              17,
+              24
+            ],
+            "farAnkle": [
+              17.5,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              23,
+              8
+            ],
+            "staffButt": [
+              19,
+              23.5
+            ],
+            "capeHem": [
+              7.5,
+              22.5
+            ],
+            "staffGrip": [
+              20.5,
+              18
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.5,
+              28
+            ],
+            "farFoot": [
+              17.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_cast_right_01",
+          "startMs": 33,
+          "durationMs": 67,
+          "joints": {
+            "pelvis": [
+              15,
+              20.5
+            ],
+            "chest": [
+              15,
+              15.5
+            ],
+            "neck": [
+              16,
+              13
+            ],
+            "head": [
+              16,
+              8
+            ],
+            "foreShoulder": [
+              14,
+              15.5
+            ],
+            "foreElbow": [
+              17,
+              16
+            ],
+            "foreHand": [
+              24,
+              12
+            ],
+            "backShoulder": [
+              16,
+              15
+            ],
+            "backElbow": [
+              15,
+              17.5
+            ],
+            "backHand": [
+              17,
+              18.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              12.5,
+              24
+            ],
+            "nearAnkle": [
+              12.5,
+              25.5
+            ],
+            "nearToe": [
+              14,
+              27
+            ],
+            "farHip": [
+              17,
+              21
+            ],
+            "farKnee": [
+              17,
+              24
+            ],
+            "farAnkle": [
+              17.5,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              25,
+              8
+            ],
+            "staffButt": [
+              16,
+              21
+            ],
+            "capeHem": [
+              5.5,
+              21.5
+            ],
+            "staffGrip": [
+              24,
+              12
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.5,
+              28
+            ],
+            "farFoot": [
+              17.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_cast_right_02",
+          "startMs": 100,
+          "durationMs": 33,
+          "joints": {
+            "pelvis": [
+              15.5,
+              20.5
+            ],
+            "chest": [
+              16,
+              15.5
+            ],
+            "neck": [
+              16,
+              13
+            ],
+            "head": [
+              16,
+              8
+            ],
+            "foreShoulder": [
+              15.5,
+              15.5
+            ],
+            "foreElbow": [
+              20,
+              16
+            ],
+            "foreHand": [
+              24.5,
+              15.5
+            ],
+            "backShoulder": [
+              16.5,
+              15.5
+            ],
+            "backElbow": [
+              16,
+              17.5
+            ],
+            "backHand": [
+              19.5,
+              18
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              12.5,
+              24
+            ],
+            "nearAnkle": [
+              12.5,
+              25.5
+            ],
+            "nearToe": [
+              14,
+              27
+            ],
+            "farHip": [
+              17,
+              21
+            ],
+            "farKnee": [
+              17,
+              24
+            ],
+            "farAnkle": [
+              17.5,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              28,
+              14
+            ],
+            "staffButt": [
+              16,
+              17
+            ],
+            "capeHem": [
+              6.5,
+              21.5
+            ],
+            "staffGrip": [
+              24.5,
+              15.5
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.5,
+              28
+            ],
+            "farFoot": [
+              17.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_cast_right_03",
+          "startMs": 133,
+          "durationMs": 34,
+          "joints": {
+            "pelvis": [
+              15.5,
+              20.5
+            ],
+            "chest": [
+              16,
+              15.5
+            ],
+            "neck": [
+              15,
+              13
+            ],
+            "head": [
+              15,
+              8
+            ],
+            "foreShoulder": [
+              15.5,
+              15.5
+            ],
+            "foreElbow": [
+              19,
+              16
+            ],
+            "foreHand": [
+              24.5,
+              15.5
+            ],
+            "backShoulder": [
+              16.5,
+              15.5
+            ],
+            "backElbow": [
+              16,
+              17.5
+            ],
+            "backHand": [
+              19.5,
+              18
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              12.5,
+              24
+            ],
+            "nearAnkle": [
+              12.5,
+              25.5
+            ],
+            "nearToe": [
+              14,
+              27
+            ],
+            "farHip": [
+              17,
+              21
+            ],
+            "farKnee": [
+              17,
+              24
+            ],
+            "farAnkle": [
+              17.5,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              29,
+              14
+            ],
+            "staffButt": [
+              16,
+              17
+            ],
+            "capeHem": [
+              6.5,
+              21.5
+            ],
+            "staffGrip": [
+              24.5,
+              15.5
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.5,
+              28
+            ],
+            "farFoot": [
+              17.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_cast_right_04",
+          "startMs": 167,
+          "durationMs": 33,
+          "joints": {
+            "pelvis": [
+              15,
+              20.5
+            ],
+            "chest": [
+              14.5,
+              15.5
+            ],
+            "neck": [
+              14,
+              13
+            ],
+            "head": [
+              14,
+              8
+            ],
+            "foreShoulder": [
+              13.5,
+              15.5
+            ],
+            "foreElbow": [
+              15.5,
+              17.5
+            ],
+            "foreHand": [
+              20,
+              14.5
+            ],
+            "backShoulder": [
+              15,
+              15
+            ],
+            "backElbow": [
+              14,
+              17
+            ],
+            "backHand": [
+              16,
+              18
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              12.5,
+              24
+            ],
+            "nearAnkle": [
+              12.5,
+              25.5
+            ],
+            "nearToe": [
+              14,
+              27
+            ],
+            "farHip": [
+              17,
+              21
+            ],
+            "farKnee": [
+              17,
+              24
+            ],
+            "farAnkle": [
+              17.5,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              25,
+              8
+            ],
+            "staffButt": [
+              16,
+              20.5
+            ],
+            "capeHem": [
+              5.5,
+              21.5
+            ],
+            "staffGrip": [
+              20,
+              14.5
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.5,
+              28
+            ],
+            "farFoot": [
+              17.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_cast_right_05",
+          "startMs": 200,
+          "durationMs": 33,
+          "joints": {
+            "pelvis": [
+              15,
+              20.5
+            ],
+            "chest": [
+              14.5,
+              15.5
+            ],
+            "neck": [
+              15,
+              12
+            ],
+            "head": [
+              15,
+              7.5
+            ],
+            "foreShoulder": [
+              13,
+              14.5
+            ],
+            "foreElbow": [
+              15.5,
+              17.5
+            ],
+            "foreHand": [
+              20.5,
+              18
+            ],
+            "backShoulder": [
+              16,
+              14.5
+            ],
+            "backElbow": [
+              14,
+              17.5
+            ],
+            "backHand": [
+              13,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              12.5,
+              24
+            ],
+            "nearAnkle": [
+              12.5,
+              25.5
+            ],
+            "nearToe": [
+              14,
+              27
+            ],
+            "farHip": [
+              17,
+              21
+            ],
+            "farKnee": [
+              17,
+              24
+            ],
+            "farAnkle": [
+              17.5,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              23,
+              8
+            ],
+            "staffButt": [
+              19,
+              23.5
+            ],
+            "capeHem": [
+              6.5,
+              22.5
+            ],
+            "staffGrip": [
+              20.5,
+              18
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.5,
+              28
+            ],
+            "farFoot": [
+              17.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_cast_right_06",
+          "startMs": 233,
+          "durationMs": 67,
+          "joints": {
+            "pelvis": [
+              15,
+              20.5
+            ],
+            "chest": [
+              14.5,
+              15.5
+            ],
+            "neck": [
+              15,
+              12
+            ],
+            "head": [
+              15,
+              7.5
+            ],
+            "foreShoulder": [
+              13,
+              14.5
+            ],
+            "foreElbow": [
+              15.5,
+              17.5
+            ],
+            "foreHand": [
+              20.5,
+              18
+            ],
+            "backShoulder": [
+              16,
+              14.5
+            ],
+            "backElbow": [
+              14,
+              17.5
+            ],
+            "backHand": [
+              13,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              12.5,
+              24
+            ],
+            "nearAnkle": [
+              12.5,
+              25.5
+            ],
+            "nearToe": [
+              14,
+              27
+            ],
+            "farHip": [
+              17,
+              21
+            ],
+            "farKnee": [
+              17,
+              24
+            ],
+            "farAnkle": [
+              17.5,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              23,
+              8
+            ],
+            "staffButt": [
+              19,
+              23.5
+            ],
+            "capeHem": [
+              7.5,
+              22.5
+            ],
+            "staffGrip": [
+              20.5,
+              18
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.5,
+              28
+            ],
+            "farFoot": [
+              17.5,
+              28
+            ]
+          }
+        }
+      ],
+      "releaseMs": 100,
+      "releaseFrame": 2,
+      "staffTipTopLeftPx": [
+        28,
+        14
+      ],
+      "unityReleasePlayback": {
+        "startMs": 100,
+        "durationMs": 200
+      }
+    },
+    "Defeated": {
+      "loop": false,
+      "durationMs": 400,
+      "frames": [
+        {
+          "sprite": "body_defeated_right_00",
+          "startMs": 0,
+          "durationMs": 33,
+          "joints": {
+            "pelvis": [
+              15,
+              20.5
+            ],
+            "chest": [
+              14.5,
+              15.5
+            ],
+            "neck": [
+              15,
+              12
+            ],
+            "head": [
+              15,
+              7.5
+            ],
+            "foreShoulder": [
+              13,
+              14.5
+            ],
+            "foreElbow": [
+              15.5,
+              17.5
+            ],
+            "foreHand": [
+              20.5,
+              18
+            ],
+            "backShoulder": [
+              16,
+              14.5
+            ],
+            "backElbow": [
+              14,
+              17.5
+            ],
+            "backHand": [
+              13,
+              19.5
+            ],
+            "nearHip": [
+              13.5,
+              21
+            ],
+            "nearKnee": [
+              12.5,
+              24
+            ],
+            "nearAnkle": [
+              12.5,
+              25.5
+            ],
+            "nearToe": [
+              14,
+              27
+            ],
+            "farHip": [
+              17,
+              21
+            ],
+            "farKnee": [
+              17,
+              24
+            ],
+            "farAnkle": [
+              17.5,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              23,
+              8
+            ],
+            "staffButt": [
+              19,
+              23.5
+            ],
+            "capeHem": [
+              7.5,
+              22.5
+            ],
+            "staffGrip": [
+              20.5,
+              18
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.5,
+              28
+            ],
+            "farFoot": [
+              17.5,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_defeated_right_01",
+          "startMs": 33,
+          "durationMs": 67,
+          "joints": {
+            "pelvis": [
+              14.5,
+              21
+            ],
+            "chest": [
+              15,
+              16.5
+            ],
+            "neck": [
+              16.5,
+              14
+            ],
+            "head": [
+              16,
+              9.5
+            ],
+            "foreShoulder": [
+              14.5,
+              16
+            ],
+            "foreElbow": [
+              17,
+              18
+            ],
+            "foreHand": [
+              21,
+              16.5
+            ],
+            "backShoulder": [
+              16.5,
+              16
+            ],
+            "backElbow": [
+              15.5,
+              19
+            ],
+            "backHand": [
+              16.5,
+              21
+            ],
+            "nearHip": [
+              13,
+              21
+            ],
+            "nearKnee": [
+              11.5,
+              24
+            ],
+            "nearAnkle": [
+              10.5,
+              25.5
+            ],
+            "nearToe": [
+              12,
+              27
+            ],
+            "farHip": [
+              16.5,
+              21
+            ],
+            "farKnee": [
+              16,
+              24
+            ],
+            "farAnkle": [
+              17,
+              25.5
+            ],
+            "farToe": [
+              19.5,
+              27
+            ],
+            "staffTip": [
+              25,
+              9
+            ],
+            "staffButt": [
+              20,
+              25
+            ],
+            "capeHem": [
+              8,
+              24
+            ],
+            "staffGrip": [
+              21,
+              16.5
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              10.5,
+              28
+            ],
+            "farFoot": [
+              17,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_defeated_right_02",
+          "startMs": 100,
+          "durationMs": 67,
+          "joints": {
+            "pelvis": [
+              14,
+              23
+            ],
+            "chest": [
+              16,
+              19
+            ],
+            "neck": [
+              17,
+              16
+            ],
+            "head": [
+              16.5,
+              12
+            ],
+            "foreShoulder": [
+              15,
+              18
+            ],
+            "foreElbow": [
+              18,
+              20
+            ],
+            "foreHand": [
+              21,
+              18
+            ],
+            "backShoulder": [
+              17,
+              18.5
+            ],
+            "backElbow": [
+              18.5,
+              21
+            ],
+            "backHand": [
+              21.5,
+              22
+            ],
+            "nearHip": [
+              13,
+              23
+            ],
+            "nearKnee": [
+              11.5,
+              25
+            ],
+            "nearAnkle": [
+              10,
+              26
+            ],
+            "nearToe": [
+              11,
+              27
+            ],
+            "farHip": [
+              16,
+              23
+            ],
+            "farKnee": [
+              15.5,
+              25
+            ],
+            "farAnkle": [
+              16,
+              26
+            ],
+            "farToe": [
+              18,
+              27
+            ],
+            "staffTip": [
+              26,
+              13
+            ],
+            "staffButt": [
+              22,
+              26
+            ],
+            "capeHem": [
+              7.5,
+              24
+            ],
+            "staffGrip": [
+              21,
+              18
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              10,
+              28
+            ],
+            "farFoot": [
+              16,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "body_defeated_right_03",
+          "startMs": 167,
+          "durationMs": 66,
+          "joints": {
+            "pelvis": [
+              13.5,
+              23.5
+            ],
+            "chest": [
+              19,
+              21
+            ],
+            "neck": [
+              21.5,
+              19.5
+            ],
+            "head": [
+              22.5,
+              16.5
+            ],
+            "foreShoulder": [
+              18,
+              21
+            ],
+            "foreElbow": [
+              21,
+              23
+            ],
+            "foreHand": [
+              24,
+              21
+            ],
+            "backShoulder": [
+              20,
+              21.5
+            ],
+            "backElbow": [
+              22,
+              24
+            ],
+            "backHand": [
+              24.5,
+              25.5
+            ],
+            "nearHip": [
+              12.5,
+              23.5
+            ],
+            "nearKnee": [
+              9,
+              24.5
+            ],
+            "nearAnkle": [
+              7,
+              25.5
+            ],
+            "nearToe": [
+              9,
+              25.5
+            ],
+            "farHip": [
+              14,
+              23.5
+            ],
+            "farKnee": [
+              13,
+              25
+            ],
+            "farAnkle": [
+              12,
+              26
+            ],
+            "farToe": [
+              14,
+              27
+            ],
+            "staffTip": [
+              28,
+              12
+            ],
+            "staffButt": [
+              23.5,
+              23.5
+            ],
+            "capeHem": [
+              6,
+              24
+            ],
+            "staffGrip": [
+              24,
+              21
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              12,
+              28
+            ],
+            "backPalm": [
+              24.5,
+              26
+            ]
+          }
+        },
+        {
+          "sprite": "body_defeated_right_04",
+          "startMs": 233,
+          "durationMs": 100,
+          "joints": {
+            "pelvis": [
+              12,
+              24.5
+            ],
+            "chest": [
+              18,
+              23
+            ],
+            "neck": [
+              20.5,
+              22
+            ],
+            "head": [
+              22,
+              19
+            ],
+            "foreShoulder": [
+              18,
+              22
+            ],
+            "foreElbow": [
+              21.5,
+              23.5
+            ],
+            "foreHand": [
+              25,
+              23.5
+            ],
+            "backShoulder": [
+              18.5,
+              23
+            ],
+            "backElbow": [
+              21.5,
+              25
+            ],
+            "backHand": [
+              24,
+              25.5
+            ],
+            "nearHip": [
+              11,
+              24.5
+            ],
+            "nearKnee": [
+              8,
+              25
+            ],
+            "nearAnkle": [
+              5.5,
+              25.5
+            ],
+            "nearToe": [
+              7,
+              26.5
+            ],
+            "farHip": [
+              13,
+              24.5
+            ],
+            "farKnee": [
+              11.5,
+              26
+            ],
+            "farAnkle": [
+              10.5,
+              26.5
+            ],
+            "farToe": [
+              12,
+              27
+            ],
+            "staffTip": [
+              29,
+              15
+            ],
+            "staffButt": [
+              22.5,
+              25
+            ],
+            "capeHem": [
+              5.5,
+              24.5
+            ],
+            "staffGrip": [
+              25,
+              23.5
+            ]
+          },
+          "contacts": {
+            "backPalm": [
+              24,
+              26.5
+            ]
+          }
+        },
+        {
+          "sprite": "body_defeated_right_05",
+          "startMs": 333,
+          "durationMs": 67,
+          "joints": {
+            "pelvis": [
+              12,
+              25
+            ],
+            "chest": [
+              18.5,
+              24.5
+            ],
+            "neck": [
+              20.5,
+              23.5
+            ],
+            "head": [
+              22,
+              22
+            ],
+            "foreShoulder": [
+              18.5,
+              23.5
+            ],
+            "foreElbow": [
+              22,
+              25
+            ],
+            "foreHand": [
+              26,
+              25
+            ],
+            "backShoulder": [
+              19,
+              24
+            ],
+            "backElbow": [
+              21.5,
+              25
+            ],
+            "backHand": [
+              24.5,
+              26
+            ],
+            "nearHip": [
+              11,
+              25
+            ],
+            "nearKnee": [
+              8,
+              25.5
+            ],
+            "nearAnkle": [
+              5.5,
+              26.5
+            ],
+            "nearToe": [
+              7.5,
+              27
+            ],
+            "farHip": [
+              13,
+              25
+            ],
+            "farKnee": [
+              11.5,
+              26
+            ],
+            "farAnkle": [
+              9.5,
+              26.5
+            ],
+            "farToe": [
+              11,
+              27
+            ],
+            "staffTip": [
+              30,
+              19
+            ],
+            "staffButt": [
+              23.5,
+              25
+            ],
+            "capeHem": [
+              5,
+              25
+            ],
+            "staffGrip": [
+              26,
+              25
+            ]
+          },
+          "contacts": {
+            "backPalm": [
+              24.5,
+              27
+            ]
+          }
+        }
+      ],
+      "holdLast": true,
+      "enterFromCastAtMs": 100
+    }
+  }
+}

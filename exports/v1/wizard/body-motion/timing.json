@@ -1,0 +1,203 @@
+{
+  "sheet": "wizard-body-motion.png",
+  "cellPx": [
+    32,
+    32
+  ],
+  "pivotTopLeftPx": [
+    16,
+    28
+  ],
+  "ppu": 32,
+  "filter": "Point",
+  "facing": "right",
+  "states": {
+    "Idle": {
+      "loop": true,
+      "durationMs": 1300,
+      "frames": [
+        {
+          "sprite": "body_idle_right_00",
+          "startMs": 0,
+          "durationMs": 490
+        },
+        {
+          "sprite": "body_idle_right_01",
+          "startMs": 490,
+          "durationMs": 250
+        },
+        {
+          "sprite": "body_idle_right_02",
+          "startMs": 740,
+          "durationMs": 350
+        },
+        {
+          "sprite": "body_idle_right_03",
+          "startMs": 1090,
+          "durationMs": 210
+        }
+      ]
+    },
+    "Walk": {
+      "loop": true,
+      "durationMs": 400,
+      "frames": [
+        {
+          "sprite": "body_walk_right_00",
+          "startMs": 0,
+          "durationMs": 70
+        },
+        {
+          "sprite": "body_walk_right_01",
+          "startMs": 70,
+          "durationMs": 60
+        },
+        {
+          "sprite": "body_walk_right_02",
+          "startMs": 130,
+          "durationMs": 70
+        },
+        {
+          "sprite": "body_walk_right_03",
+          "startMs": 200,
+          "durationMs": 70
+        },
+        {
+          "sprite": "body_walk_right_04",
+          "startMs": 270,
+          "durationMs": 60
+        },
+        {
+          "sprite": "body_walk_right_05",
+          "startMs": 330,
+          "durationMs": 70
+        }
+      ]
+    },
+    "Advance": {
+      "loop": true,
+      "durationMs": 300,
+      "frames": [
+        {
+          "sprite": "body_advance_right_00",
+          "startMs": 0,
+          "durationMs": 60
+        },
+        {
+          "sprite": "body_advance_right_01",
+          "startMs": 60,
+          "durationMs": 40
+        },
+        {
+          "sprite": "body_advance_right_02",
+          "startMs": 100,
+          "durationMs": 50
+        },
+        {
+          "sprite": "body_advance_right_03",
+          "startMs": 150,
+          "durationMs": 60
+        },
+        {
+          "sprite": "body_advance_right_04",
+          "startMs": 210,
+          "durationMs": 40
+        },
+        {
+          "sprite": "body_advance_right_05",
+          "startMs": 250,
+          "durationMs": 50
+        }
+      ]
+    },
+    "Cast": {
+      "loop": false,
+      "durationMs": 300,
+      "frames": [
+        {
+          "sprite": "body_cast_right_00",
+          "startMs": 0,
+          "durationMs": 33
+        },
+        {
+          "sprite": "body_cast_right_01",
+          "startMs": 33,
+          "durationMs": 67
+        },
+        {
+          "sprite": "body_cast_right_02",
+          "startMs": 100,
+          "durationMs": 33
+        },
+        {
+          "sprite": "body_cast_right_03",
+          "startMs": 133,
+          "durationMs": 34
+        },
+        {
+          "sprite": "body_cast_right_04",
+          "startMs": 167,
+          "durationMs": 33
+        },
+        {
+          "sprite": "body_cast_right_05",
+          "startMs": 200,
+          "durationMs": 33
+        },
+        {
+          "sprite": "body_cast_right_06",
+          "startMs": 233,
+          "durationMs": 67
+        }
+      ],
+      "releaseMs": 100,
+      "releaseFrame": 2,
+      "staffTipTopLeftPx": [
+        28,
+        14
+      ],
+      "unityReleasePlayback": {
+        "startMs": 100,
+        "durationMs": 200
+      }
+    },
+    "Defeated": {
+      "loop": false,
+      "durationMs": 400,
+      "frames": [
+        {
+          "sprite": "body_defeated_right_00",
+          "startMs": 0,
+          "durationMs": 33
+        },
+        {
+          "sprite": "body_defeated_right_01",
+          "startMs": 33,
+          "durationMs": 67
+        },
+        {
+          "sprite": "body_defeated_right_02",
+          "startMs": 100,
+          "durationMs": 67
+        },
+        {
+          "sprite": "body_defeated_right_03",
+          "startMs": 167,
+          "durationMs": 66
+        },
+        {
+          "sprite": "body_defeated_right_04",
+          "startMs": 233,
+          "durationMs": 100
+        },
+        {
+          "sprite": "body_defeated_right_05",
+          "startMs": 333,
+          "durationMs": 67
+        }
+      ],
+      "holdLast": true,
+      "enterFromCastAtMs": 100
+    }
+  }
+}
