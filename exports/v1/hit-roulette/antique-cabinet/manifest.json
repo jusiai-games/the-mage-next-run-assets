@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "sprite": "antique-cabinet.png",
+  "viewportPx": [
+    160,
+    352
+  ],
+  "origin": "top-left",
+  "screenRectPx": [
+    15,
+    188,
+    130,
+    85
+  ],
+  "panelLocalRectPx": [
+    15,
+    32,
+    130,
+    85
+  ],
+  "unity": {
+    "referenceCanvas": [
+      1080,
+      2376
+    ],
+    "parent": "Planning/PanelClip/Panel",
+    "parentRectTransformFileId": 325548023,
+    "anchoredPosition": [
+      101.25,
+      -216
+    ],
+    "sizeDelta": [
+      877.5,
+      573.75
+    ],
+    "anchorMin": [
+      0,
+      1
+    ],
+    "anchorMax": [
+      0,
+      1
+    ],
+    "pivot": [
+      0,
+      1
+    ],
+    "siblingIndex": 0,
+    "raycastTarget": false,
+    "filter": "Point",
+    "compression": "None",
+    "mipmaps": false,
+    "pixelsPerUnit": 32,
+    "mesh": "FullRect"
+  },
+  "visibility": "same as the wheel and lever, including the wheel exit",
+  "trajectory": "same vertical exit drop as the wheel and lever, without reel wobble"
+}
