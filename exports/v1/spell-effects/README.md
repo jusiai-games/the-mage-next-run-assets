@@ -1,5 +1,7 @@
 # 기본 전투 주문 5종
 
+확장 전투 주문은 [Frost Nova·Inferno·Lightning·Multi Magic Missile 패키지](expanded-spells/README.md)에서 찾습니다. 주문별 시트와 카드 아이콘은 [매니페스트](expanded-spells/manifest.json)에 있습니다.
+
 ## 아이스 볼트 · 파이어 볼트 · 매직 볼트
 
 채택된 B안의 전투용 시트는 `compact-bolts/`에 있습니다. [초원 전투 미리보기](compact-bolts/preview.gif) · [프레임과 피벗](compact-bolts/manifest.json)

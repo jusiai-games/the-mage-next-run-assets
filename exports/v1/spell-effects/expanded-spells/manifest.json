@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "status": "approved",
+  "pixelsPerUnit": 32,
+  "filter": "Point",
+  "compression": "None",
+  "frameMs": 40,
+  "fps": 25,
+  "frameOrder": "left to right",
+  "iconSize": [
+    28,
+    26
+  ],
+  "cardSize": [
+    44,
+    64
+  ],
+  "iconOriginOnCardPx": [
+    8,
+    8
+  ],
+  "spells": {
+    "frost-nova": {
+      "name": "Frost Nova",
+      "nameKo": "프로스트 노바",
+      "icon": "icons/frost-nova.png",
+      "frameFromExportsV1": "wood-spell-cards/skill-art/cold/frame.png",
+      "timing": {
+        "castStartOffsetMs": 100,
+        "hitOffsetMs": 160,
+        "hitRadiusPx": 48,
+        "projectedRingDepthAtHitPx": 15,
+        "layer": "groundBelowActors",
+        "status": "chill"
+      },
+      "clips": {
+        "nova": {
+          "file": "effects/frost-nova-nova.png",
+          "cell": [
+            112,
+            52
+          ],
+          "pivotTopLeftPx": [
+            56,
+            30
+          ],
+          "pivotUnity": [
+            0.5,
+            0.42307692307692313
+          ],
+          "frames": 12,
+          "columns": 12,
+          "loop": false,
+          "durationMs": 480,
+          "lastFrameTransparent": true,
+          "anchor": "casterFeet"
+        }
+      }
+    },
+    "inferno": {
+      "name": "Inferno",
+      "nameKo": "인페르노",
+      "icon": "icons/inferno.png",
+      "frameFromExportsV1": "wood-spell-cards/skill-art/fire/frame.png",
+      "timing": {
+        "castStartOffsetMs": 100,
+        "sustainMs": 640,
+        "hitEveryMs": 160,
+        "rangePx": 60,
+        "tipHalfWidthPx": 13,
+        "direction": "+X",
+        "piercing": true,
+        "status": "burn"
+      },
+      "clips": {
+        "start": {
+          "file": "effects/inferno-start.png",
+          "cell": [
+            80,
+            36
+          ],
+          "pivotTopLeftPx": [
+            6,
+            18
+          ],
+          "pivotUnity": [
+            0.075,
+            0.5
+          ],
+          "frames": 4,
+          "columns": 4,
+          "loop": false,
+          "durationMs": 160,
+          "lastFrameTransparent": false,
+          "anchor": "staffTip"
+        },
+        "stream": {
+          "file": "effects/inferno-stream.png",
+          "cell": [
+            80,
+            36
+          ],
+          "pivotTopLeftPx": [
+            6,
+            18
+          ],
+          "pivotUnity": [
+            0.075,
+            0.5
+          ],
+          "frames": 8,
+          "columns": 8,
+          "loop": true,
+          "durationMs": 320,
+          "lastFrameTransparent": false,
+          "anchor": "staffTip"
+        },
+        "end": {
+          "file": "effects/inferno-end.png",
+          "cell": [
+            80,
+            36
+          ],
+          "pivotTopLeftPx": [
+            6,
+            18
+          ],
+          "pivotUnity": [
+            0.075,
+            0.5
+          ],
+          "frames": 6,
+          "columns": 6,
+          "loop": false,
+          "durationMs": 240,
+          "lastFrameTransparent": true,
+          "anchor": "staffTip"
+        }
+      }
+    },
+    "lightning": {
+      "name": "Lightning",
+      "nameKo": "라이트닝",
+      "icon": "icons/lightning.png",
+      "frameFromExportsV1": "wood-spell-cards/skill-art/lightning/frame.png",
+      "timing": {
+        "castStartOffsetMs": 100,
+        "direction": "+X",
+        "piercing": true,
+        "oneHitPerEnemy": true
+      },
+      "clips": {
+        "flight": {
+          "file": "effects/lightning-flight.png",
+          "cell": [
+            56,
+            32
+          ],
+          "pivotTopLeftPx": [
+            39,
+            16
+          ],
+          "pivotUnity": [
+            0.6964285714285714,
+            0.5
+          ],
+          "frames": 8,
+          "columns": 8,
+          "loop": true,
+          "durationMs": 320,
+          "lastFrameTransparent": false,
+          "anchor": "projectile"
+        },
+        "impact": {
+          "file": "effects/lightning-impact.png",
+          "cell": [
+            28,
+            28
+          ],
+          "pivotTopLeftPx": [
+            14,
+            14
+          ],
+          "pivotUnity": [
+            0.5,
+            0.5
+          ],
+          "frames": 5,
+          "columns": 5,
+          "loop": false,
+          "durationMs": 200,
+          "lastFrameTransparent": true,
+          "anchor": "contact"
+        }
+      }
+    },
+    "multi-magic-missile": {
+      "name": "Multi Magic Missile",
+      "nameKo": "멀티 매직 미사일",
+      "icon": "icons/multi-magic-missile.png",
+      "frameFromExportsV1": "wood-spell-cards/skill-art/lightning/frame.png",
+      "timing": {
+        "castStartOffsetMs": 100,
+        "count": 3,
+        "enhancedCount": 4,
+        "spawnBehindCasterPx": 15,
+        "launchSpacingMs": 40,
+        "firstLaunchOffsetMs": 120,
+        "energyStrandLengthPx": 27,
+        "direction": "+X",
+        "arcHeightsPx": [
+          21,
+          31,
+          41,
+          51
+        ],
+        "rotateToVelocity": true,
+        "trailEveryMs": 40,
+        "trailTailOffsetPx": 7
+      },
+      "clips": {
+        "cast": {
+          "file": "effects/multi-magic-missile-cast.png",
+          "cell": [
+            24,
+            24
+          ],
+          "pivotTopLeftPx": [
+            12,
+            12
+          ],
+          "pivotUnity": [
+            0.5,
+            0.5
+          ],
+          "frames": 10,
+          "columns": 10,
+          "loop": false,
+          "durationMs": 400,
+          "lastFrameTransparent": true,
+          "anchor": "behindCaster"
+        },
+        "strand": {
+          "file": "effects/multi-magic-missile-strand.png",
+          "cell": [
+            32,
+            12
+          ],
+          "pivotTopLeftPx": [
+            2,
+            6
+          ],
+          "pivotUnity": [
+            0.0625,
+            0.5
+          ],
+          "frames": 5,
+          "columns": 5,
+          "loop": false,
+          "durationMs": 200,
+          "lastFrameTransparent": true,
+          "anchor": "orbToMissile"
+        },
+        "flight": {
+          "file": "effects/multi-magic-missile-flight.png",
+          "cell": [
+            24,
+            20
+          ],
+          "pivotTopLeftPx": [
+            15,
+            10
+          ],
+          "pivotUnity": [
+            0.625,
+            0.5
+          ],
+          "frames": 8,
+          "columns": 8,
+          "loop": true,
+          "durationMs": 320,
+          "lastFrameTransparent": false,
+          "anchor": "projectile"
+        },
+        "trail": {
+          "file": "effects/multi-magic-missile-trail.png",
+          "cell": [
+            16,
+            16
+          ],
+          "pivotTopLeftPx": [
+            8,
+            8
+          ],
+          "pivotUnity": [
+            0.5,
+            0.5
+          ],
+          "frames": 6,
+          "columns": 6,
+          "loop": false,
+          "durationMs": 240,
+          "lastFrameTransparent": true,
+          "anchor": "world"
+        },
+        "impact": {
+          "file": "effects/multi-magic-missile-impact.png",
+          "cell": [
+            36,
+            32
+          ],
+          "pivotTopLeftPx": [
+            18,
+            16
+          ],
+          "pivotUnity": [
+            0.5,
+            0.5
+          ],
+          "frames": 8,
+          "columns": 8,
+          "loop": false,
+          "durationMs": 320,
+          "lastFrameTransparent": true,
+          "anchor": "contact"
+        }
+      }
+    }
+  }
+}

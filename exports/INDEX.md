@@ -26,6 +26,7 @@
 | [앤티크 룰렛 외장](v1/hit-roulette/antique-cabinet/README.md) | 다리 없는 목재 룰렛 외장 130×85px, Unity 배치 데이터 |
 | [기본 주문 이펙트 5종](v1/spell-effects/README.md) | 아이스·파이어·매직 볼트의 축소형 B안 7장, 차지드 볼트와 매직 실드 3장, Unity 분할 안내 |
 | [초원 타일과 마법사 그림자](v1/meadow-terrain/meadow/layout.json) | 타일 16×16 |
+| [확장 주문 이펙트와 아이콘 4종](v1/spell-effects/expanded-spells/README.md) | Frost Nova, Inferno, Lightning, Multi Magic Missile의 투명 시트 11장과 카드 아이콘 4장, Unity 배치·타이밍 |
 | [몬스터 원소 피격 이펙트](v1/spell-effects/elemental-status/README.md) | 화상 잔불 8프레임, 감전 스파크 12프레임, 냉기 착색 셰이더. 기본 표시 시간 1.5초 |
 | [게임 팔레트](../palettes/README.md) | 제작 원본의 HEX와 최신 내보내기 팔레트 출처 |
 

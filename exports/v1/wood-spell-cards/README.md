@@ -22,6 +22,10 @@
 3. 새 변형을 그릴 때는 `art`를 구도 기준으로, `motif`와 `effectSheet`를 형태·색상 기준으로 삼는다. 매직 볼트와 매직 실드는 번개 카드와 같은 남색 이름 띠 프레임을 쓴다. 매직 실드의 `blockSheet`는 피격 섬광 참조다.
 4. 파이어 볼트, 아이스 볼트, 매직 볼트의 `effectSheet`는 비행 시트다. 같은 항목의 `effectManifest`에서 시전·적중 시트와 재생 정보를 찾는다.
 
+## 확장 전투 주문 아이콘 4종
+
+Frost Nova, Inferno, Lightning, Multi Magic Missile의 채택 아이콘은 [확장 주문 매니페스트](../spell-effects/expanded-spells/manifest.json)의 `icon`에서 찾는다. `frameFromExportsV1`에 지정된 44×64px 프레임에 원본 28×26px 아이콘을 (8, 8)에 올린다.
+
 ## 희생 이펙트 · 불씨로 흩어짐
 
 [미리보기](sacrifice/preview.gif) · [프레임 정보](sacrifice/manifest.json)
