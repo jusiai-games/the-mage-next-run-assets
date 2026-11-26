@@ -9,6 +9,7 @@
 | [wizard](v1/wizard/README.md) · `walk/`, `idle/`, `cast/`, `fall/` PNG | 주인공의 짧은 보폭 걷기 10장, 대기 5장, 시전 8장, 손을 짚고 옆으로 엎어지는 쓰러짐 6장 |
 | [wizard/rig-motion](v1/wizard/rig-motion/README.md) · `wizard-rig-motion.png` | 주인공의 지팡이·칼·활 걷기와 지팡이 시전 2종. 프레임 순서와 수정 끝 발사 좌표는 패키지의 `timing.json`을 참고한다. |
 | [wizard/body-motion](v1/wizard/body-motion/README.md) · `wizard-body-motion.png`, `wizard-skeleton-frames.png` | 주인공의 대기·걷기·전진·시전·쓰러짐 몸 애니메이션 29장. 골격 시트와 좌표는 같은 프레임의 관절·접지를 보여 주는 제작 가이드다. |
+| wizard/body-motion · `skeleton-comparison.gif`, `skeleton-comparison.png` | 이전 인간형 골격과 현재 마법사 골격의 걷기·시전·쓰러짐을 나란히 보여 주는 검토 자료 |
 | [wizard-title-hero](v1/wizard-title-hero/README.md) · `idle/`, `walk/`, `cast/`, `fall/` PNG | 채택된 마법사의 제작 시트와 비교판. 게임 적용에는 위 wizard 패키지 사용 |
 | [meadow-slime](v1/meadow-slime/README.md) · `advance/`, `idle/`, `attack/`, `hurt/`, `death/` PNG, `meadow_slime_shadow.png` | 초원 슬라임의 다섯 상태와 발밑 그림자 |
 | [meadow-terrain](v1/meadow-terrain/meadow/layout.json) · `meadow/terrain.png`, `atlas/hood_staff_meadow.png`, `wizard-shadow.png` | 초원 지형 배치용 이미지, 해당 맵용 지형 타일 아틀라스, 마법사 발밑 그림자 |
