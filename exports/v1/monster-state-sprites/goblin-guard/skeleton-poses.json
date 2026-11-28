@@ -1,0 +1,3544 @@
+{
+  "version": 1,
+  "cellPx": [
+    32,
+    32
+  ],
+  "pivotTopLeftPx": [
+    16,
+    28
+  ],
+  "facing": "front_left",
+  "groundY": 28,
+  "reference": "../../wizard/body-motion/skeleton-poses.json",
+  "referenceSha256": "740948d16ac934b13e0de8011118ad4b0e7102a2550b17e46d7c553dce08073d",
+  "humanoidReference": {
+    "name": "humanoid-rig-v2",
+    "sha256": "145544d723c967493389842bc37258a0bd78b12c87a1d3b0730da1be85ca5586",
+    "toeOffPhase": 0.62,
+    "uses": [
+      "walk/foot articulation",
+      "raider attack/elbow and wrist path"
+    ]
+  },
+  "parentJoints": {
+    "pelvis": null,
+    "chest": "pelvis",
+    "neck": "chest",
+    "head": "neck",
+    "foreShoulder": "chest",
+    "foreElbow": "foreShoulder",
+    "foreHand": "foreElbow",
+    "backShoulder": "chest",
+    "backElbow": "backShoulder",
+    "backHand": "backElbow",
+    "nearHip": "pelvis",
+    "nearKnee": "nearHip",
+    "nearAnkle": "nearKnee",
+    "nearToe": "nearAnkle",
+    "farHip": "pelvis",
+    "farKnee": "farHip",
+    "farAnkle": "farKnee",
+    "farToe": "farAnkle",
+    "clothTip": "neck",
+    "weaponTip": "foreHand",
+    "backWeaponTip": "backHand"
+  },
+  "bindJoints": {
+    "pelvis": [
+      17,
+      21
+    ],
+    "chest": [
+      16,
+      16
+    ],
+    "neck": [
+      16,
+      13
+    ],
+    "head": [
+      15,
+      8
+    ],
+    "foreShoulder": [
+      13,
+      16
+    ],
+    "foreElbow": [
+      12,
+      19
+    ],
+    "foreHand": [
+      11,
+      21
+    ],
+    "backShoulder": [
+      19,
+      16
+    ],
+    "backElbow": [
+      21,
+      20
+    ],
+    "backHand": [
+      23,
+      19
+    ],
+    "nearHip": [
+      15,
+      22
+    ],
+    "nearKnee": [
+      13,
+      24
+    ],
+    "nearAnkle": [
+      11,
+      26
+    ],
+    "nearToe": [
+      9,
+      27
+    ],
+    "farHip": [
+      19,
+      22
+    ],
+    "farKnee": [
+      20,
+      24
+    ],
+    "farAnkle": [
+      20,
+      26
+    ],
+    "farToe": [
+      19,
+      27
+    ],
+    "clothTip": [
+      17,
+      22
+    ],
+    "weaponTip": [
+      7,
+      20
+    ],
+    "backWeaponTip": [
+      26,
+      6
+    ]
+  },
+  "layerBones": {
+    "farThigh": [
+      "farHip",
+      "farKnee"
+    ],
+    "farShin": [
+      "farKnee",
+      "farAnkle"
+    ],
+    "farBoot": [
+      "farAnkle",
+      "farToe"
+    ],
+    "backUpper": [
+      "backShoulder",
+      "backElbow"
+    ],
+    "backLower": [
+      "backElbow",
+      "backHand"
+    ],
+    "backWeapon": [
+      "backHand",
+      "backWeaponTip"
+    ],
+    "torso": [
+      "pelvis",
+      "chest"
+    ],
+    "nearThigh": [
+      "nearHip",
+      "nearKnee"
+    ],
+    "nearShin": [
+      "nearKnee",
+      "nearAnkle"
+    ],
+    "nearBoot": [
+      "nearAnkle",
+      "nearToe"
+    ],
+    "foreUpper": [
+      "foreShoulder",
+      "foreElbow"
+    ],
+    "foreLower": [
+      "foreElbow",
+      "foreHand"
+    ],
+    "head": [
+      "neck",
+      "head"
+    ],
+    "cloth": [
+      "neck",
+      "clothTip"
+    ],
+    "weapon": [
+      "foreHand",
+      "weaponTip"
+    ]
+  },
+  "states": {
+    "idle": {
+      "referenceState": "Idle",
+      "loop": true,
+      "frames": [
+        {
+          "sprite": "goblin_guard_idle_left_00",
+          "startMs": 0,
+          "durationMs": 230,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              17,
+              21
+            ],
+            "chest": [
+              16,
+              16
+            ],
+            "neck": [
+              16,
+              13
+            ],
+            "head": [
+              15,
+              8
+            ],
+            "foreShoulder": [
+              13,
+              16
+            ],
+            "foreElbow": [
+              12,
+              19
+            ],
+            "foreHand": [
+              11,
+              21
+            ],
+            "backShoulder": [
+              19,
+              16
+            ],
+            "backElbow": [
+              21,
+              20
+            ],
+            "backHand": [
+              23,
+              19
+            ],
+            "nearHip": [
+              15,
+              22
+            ],
+            "nearKnee": [
+              13,
+              24
+            ],
+            "nearAnkle": [
+              11,
+              26
+            ],
+            "nearToe": [
+              9,
+              27
+            ],
+            "farHip": [
+              19,
+              22
+            ],
+            "farKnee": [
+              20,
+              24
+            ],
+            "farAnkle": [
+              20,
+              26
+            ],
+            "farToe": [
+              19,
+              27
+            ],
+            "clothTip": [
+              17,
+              22
+            ],
+            "weaponTip": [
+              7,
+              20
+            ],
+            "backWeaponTip": [
+              26,
+              6
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              11,
+              28
+            ],
+            "farFoot": [
+              20,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_idle_left_01",
+          "startMs": 230,
+          "durationMs": 240,
+          "referencePhase": 0.42,
+          "joints": {
+            "pelvis": [
+              17.0,
+              21.0
+            ],
+            "chest": [
+              16.0,
+              16.0
+            ],
+            "neck": [
+              16.0,
+              13.0
+            ],
+            "head": [
+              15.0,
+              8.0
+            ],
+            "foreShoulder": [
+              13.0,
+              16.0
+            ],
+            "foreElbow": [
+              12.0,
+              19.0
+            ],
+            "foreHand": [
+              11.0,
+              21.0
+            ],
+            "backShoulder": [
+              19.0,
+              16.0
+            ],
+            "backElbow": [
+              21.0,
+              20.0
+            ],
+            "backHand": [
+              23.0,
+              19.0
+            ],
+            "nearHip": [
+              15.0,
+              22.0
+            ],
+            "nearKnee": [
+              13.0,
+              24.0
+            ],
+            "nearAnkle": [
+              11.0,
+              26.0
+            ],
+            "nearToe": [
+              9.0,
+              27.0
+            ],
+            "farHip": [
+              19.0,
+              22.0
+            ],
+            "farKnee": [
+              20.0,
+              24.0
+            ],
+            "farAnkle": [
+              20.0,
+              26.0
+            ],
+            "farToe": [
+              19.0,
+              27.0
+            ],
+            "clothTip": [
+              17.0,
+              22.0
+            ],
+            "weaponTip": [
+              7.0,
+              20.0
+            ],
+            "backWeaponTip": [
+              26.0,
+              6.0
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              11.0,
+              28
+            ],
+            "farFoot": [
+              20.0,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_idle_left_02",
+          "startMs": 470,
+          "durationMs": 220,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              17,
+              21
+            ],
+            "chest": [
+              16,
+              16
+            ],
+            "neck": [
+              16,
+              13
+            ],
+            "head": [
+              15,
+              8
+            ],
+            "foreShoulder": [
+              13,
+              16
+            ],
+            "foreElbow": [
+              12,
+              19
+            ],
+            "foreHand": [
+              11,
+              21
+            ],
+            "backShoulder": [
+              19,
+              16
+            ],
+            "backElbow": [
+              21,
+              20
+            ],
+            "backHand": [
+              23,
+              19
+            ],
+            "nearHip": [
+              15,
+              22
+            ],
+            "nearKnee": [
+              13,
+              24
+            ],
+            "nearAnkle": [
+              11,
+              26
+            ],
+            "nearToe": [
+              9,
+              27
+            ],
+            "farHip": [
+              19,
+              22
+            ],
+            "farKnee": [
+              20,
+              24
+            ],
+            "farAnkle": [
+              20,
+              26
+            ],
+            "farToe": [
+              19,
+              27
+            ],
+            "clothTip": [
+              17,
+              22
+            ],
+            "weaponTip": [
+              7,
+              20
+            ],
+            "backWeaponTip": [
+              26,
+              6
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              11,
+              28
+            ],
+            "farFoot": [
+              20,
+              28
+            ]
+          }
+        }
+      ]
+    },
+    "advance": {
+      "referenceState": "Walk",
+      "loop": true,
+      "frames": [
+        {
+          "sprite": "goblin_guard_advance_left_00",
+          "startMs": 0,
+          "durationMs": 70,
+          "referencePhase": 0.0,
+          "joints": {
+            "pelvis": [
+              17,
+              21
+            ],
+            "chest": [
+              16,
+              16
+            ],
+            "neck": [
+              16,
+              13
+            ],
+            "head": [
+              15,
+              8
+            ],
+            "foreShoulder": [
+              13,
+              16
+            ],
+            "foreElbow": [
+              12,
+              19
+            ],
+            "foreHand": [
+              11,
+              21
+            ],
+            "backShoulder": [
+              19,
+              16
+            ],
+            "backElbow": [
+              21,
+              20
+            ],
+            "backHand": [
+              23,
+              19
+            ],
+            "nearHip": [
+              15,
+              22
+            ],
+            "nearKnee": [
+              13,
+              24
+            ],
+            "nearAnkle": [
+              11,
+              26
+            ],
+            "nearToe": [
+              9,
+              27
+            ],
+            "farHip": [
+              19,
+              22
+            ],
+            "farKnee": [
+              20,
+              24
+            ],
+            "farAnkle": [
+              20,
+              26
+            ],
+            "farToe": [
+              19,
+              27
+            ],
+            "clothTip": [
+              17,
+              22
+            ],
+            "weaponTip": [
+              7,
+              20
+            ],
+            "backWeaponTip": [
+              26,
+              6
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              11,
+              28
+            ],
+            "farFoot": [
+              20,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_advance_left_01",
+          "startMs": 70,
+          "durationMs": 60,
+          "referencePhase": 0.1296,
+          "joints": {
+            "pelvis": [
+              17.0,
+              21.578
+            ],
+            "chest": [
+              16.0,
+              16.578
+            ],
+            "neck": [
+              16.0,
+              13.578
+            ],
+            "head": [
+              15.0,
+              8.578
+            ],
+            "foreShoulder": [
+              13.0,
+              16.578
+            ],
+            "foreElbow": [
+              12.0,
+              19.578
+            ],
+            "foreHand": [
+              11.0,
+              21.578
+            ],
+            "backShoulder": [
+              19.0,
+              16.578
+            ],
+            "backElbow": [
+              21.0,
+              20.578
+            ],
+            "backHand": [
+              24.091,
+              18.996
+            ],
+            "nearHip": [
+              15.0,
+              22.578
+            ],
+            "nearKnee": [
+              14.33,
+              24.139
+            ],
+            "nearAnkle": [
+              16.16,
+              25.7
+            ],
+            "nearToe": [
+              14.96,
+              27
+            ],
+            "farHip": [
+              19.39,
+              22.578
+            ],
+            "farKnee": [
+              17.752,
+              23.191
+            ],
+            "farAnkle": [
+              20.413,
+              23.804
+            ],
+            "farToe": [
+              20.11,
+              25.547
+            ],
+            "clothTip": [
+              17.0,
+              22.578
+            ],
+            "weaponTip": [
+              7.266,
+              19.83
+            ],
+            "backWeaponTip": [
+              27.091,
+              5.996
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16.16,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_advance_left_02",
+          "startMs": 130,
+          "durationMs": 70,
+          "referencePhase": 0.2407,
+          "joints": {
+            "pelvis": [
+              17.0,
+              21.438
+            ],
+            "chest": [
+              16.0,
+              16.438
+            ],
+            "neck": [
+              16.0,
+              13.438
+            ],
+            "head": [
+              15.0,
+              8.438
+            ],
+            "foreShoulder": [
+              13.0,
+              16.438
+            ],
+            "foreElbow": [
+              12.0,
+              19.438
+            ],
+            "foreHand": [
+              11.0,
+              21.438
+            ],
+            "backShoulder": [
+              19.0,
+              16.438
+            ],
+            "backElbow": [
+              21.0,
+              20.438
+            ],
+            "backHand": [
+              24.497,
+              18.64
+            ],
+            "nearHip": [
+              15.0,
+              22.438
+            ],
+            "nearKnee": [
+              14.915,
+              24.069
+            ],
+            "nearAnkle": [
+              17.33,
+              25.7
+            ],
+            "nearToe": [
+              16.13,
+              27
+            ],
+            "farHip": [
+              19.39,
+              22.438
+            ],
+            "farKnee": [
+              17.147,
+              22.957
+            ],
+            "farAnkle": [
+              19.204,
+              23.475
+            ],
+            "farToe": [
+              18.572,
+              25.127
+            ],
+            "clothTip": [
+              17.0,
+              22.438
+            ],
+            "weaponTip": [
+              7.314,
+              19.59
+            ],
+            "backWeaponTip": [
+              27.497,
+              5.64
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              17.33,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_advance_left_03",
+          "startMs": 200,
+          "durationMs": 70,
+          "referencePhase": 0.3704,
+          "joints": {
+            "pelvis": [
+              17.0,
+              21.0
+            ],
+            "chest": [
+              16.0,
+              16.0
+            ],
+            "neck": [
+              16.0,
+              13.0
+            ],
+            "head": [
+              15.0,
+              8.0
+            ],
+            "foreShoulder": [
+              13.0,
+              16.0
+            ],
+            "foreElbow": [
+              12.0,
+              19.0
+            ],
+            "foreHand": [
+              11.0,
+              21.0
+            ],
+            "backShoulder": [
+              19.0,
+              16.0
+            ],
+            "backElbow": [
+              21.0,
+              20.0
+            ],
+            "backHand": [
+              24.091,
+              18.418
+            ],
+            "nearHip": [
+              15.0,
+              22.0
+            ],
+            "nearKnee": [
+              15.751,
+              23.841
+            ],
+            "nearAnkle": [
+              19.002,
+              25.682
+            ],
+            "nearToe": [
+              17.822,
+              27
+            ],
+            "farHip": [
+              19.39,
+              22.0
+            ],
+            "farKnee": [
+              15.898,
+              23.157
+            ],
+            "farAnkle": [
+              16.705,
+              24.314
+            ],
+            "farToe": [
+              15.456,
+              25.567
+            ],
+            "clothTip": [
+              17.0,
+              22.0
+            ],
+            "weaponTip": [
+              7.266,
+              19.252
+            ],
+            "backWeaponTip": [
+              27.091,
+              5.418
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              19.002,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_advance_left_04",
+          "startMs": 270,
+          "durationMs": 70,
+          "referencePhase": 0.5,
+          "joints": {
+            "pelvis": [
+              17.0,
+              21.0
+            ],
+            "chest": [
+              16.0,
+              16.0
+            ],
+            "neck": [
+              16.0,
+              13.0
+            ],
+            "head": [
+              15.0,
+              8.0
+            ],
+            "foreShoulder": [
+              13.0,
+              16.0
+            ],
+            "foreElbow": [
+              12.0,
+              19.0
+            ],
+            "foreHand": [
+              11.0,
+              21.0
+            ],
+            "backShoulder": [
+              19.0,
+              16.0
+            ],
+            "backElbow": [
+              21.0,
+              20.0
+            ],
+            "backHand": [
+              23.0,
+              19.0
+            ],
+            "nearHip": [
+              15.0,
+              22.0
+            ],
+            "nearKnee": [
+              15.346,
+              23.176
+            ],
+            "nearAnkle": [
+              19.992,
+              24.352
+            ],
+            "nearToe": [
+              19.348,
+              26
+            ],
+            "farHip": [
+              19.39,
+              22.0
+            ],
+            "farKnee": [
+              15.772,
+              24.02
+            ],
+            "farAnkle": [
+              14.653,
+              26.039
+            ],
+            "farToe": [
+              13.168,
+              27
+            ],
+            "clothTip": [
+              17.0,
+              22.0
+            ],
+            "weaponTip": [
+              7.148,
+              19.528
+            ],
+            "backWeaponTip": [
+              26.0,
+              6.0
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              14.653,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_advance_left_05",
+          "startMs": 340,
+          "durationMs": 60,
+          "referencePhase": 0.6296,
+          "joints": {
+            "pelvis": [
+              17.0,
+              21.578
+            ],
+            "chest": [
+              16.0,
+              16.578
+            ],
+            "neck": [
+              16.0,
+              13.578
+            ],
+            "head": [
+              15.0,
+              8.578
+            ],
+            "foreShoulder": [
+              13.0,
+              16.578
+            ],
+            "foreElbow": [
+              12.0,
+              19.578
+            ],
+            "foreHand": [
+              11.0,
+              21.578
+            ],
+            "backShoulder": [
+              19.0,
+              16.578
+            ],
+            "backElbow": [
+              21.0,
+              20.578
+            ],
+            "backHand": [
+              21.909,
+              20.16
+            ],
+            "nearHip": [
+              15.0,
+              22.578
+            ],
+            "nearKnee": [
+              15.557,
+              23.191
+            ],
+            "nearAnkle": [
+              20.413,
+              23.804
+            ],
+            "nearToe": [
+              20.11,
+              25.547
+            ],
+            "farHip": [
+              19.39,
+              22.578
+            ],
+            "farKnee": [
+              16.01,
+              24.139
+            ],
+            "farAnkle": [
+              15.13,
+              25.7
+            ],
+            "farToe": [
+              13.93,
+              27
+            ],
+            "clothTip": [
+              17.0,
+              22.578
+            ],
+            "weaponTip": [
+              7.052,
+              20.39
+            ],
+            "backWeaponTip": [
+              24.909,
+              7.16
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              15.13,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_advance_left_06",
+          "startMs": 400,
+          "durationMs": 70,
+          "referencePhase": 0.7407,
+          "joints": {
+            "pelvis": [
+              17.0,
+              21.438
+            ],
+            "chest": [
+              16.0,
+              16.438
+            ],
+            "neck": [
+              16.0,
+              13.438
+            ],
+            "head": [
+              15.0,
+              8.438
+            ],
+            "foreShoulder": [
+              13.0,
+              16.438
+            ],
+            "foreElbow": [
+              12.0,
+              19.438
+            ],
+            "foreHand": [
+              11.0,
+              21.438
+            ],
+            "backShoulder": [
+              19.0,
+              16.438
+            ],
+            "backElbow": [
+              21.0,
+              20.438
+            ],
+            "backHand": [
+              21.503,
+              20.237
+            ],
+            "nearHip": [
+              15.0,
+              22.438
+            ],
+            "nearKnee": [
+              14.952,
+              22.957
+            ],
+            "nearAnkle": [
+              19.204,
+              23.475
+            ],
+            "nearToe": [
+              18.572,
+              25.127
+            ],
+            "farHip": [
+              19.39,
+              22.438
+            ],
+            "farKnee": [
+              16.595,
+              24.069
+            ],
+            "farAnkle": [
+              16.3,
+              25.7
+            ],
+            "farToe": [
+              15.1,
+              27
+            ],
+            "clothTip": [
+              17.0,
+              22.438
+            ],
+            "weaponTip": [
+              7.021,
+              20.358
+            ],
+            "backWeaponTip": [
+              24.503,
+              7.237
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              16.3,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_advance_left_07",
+          "startMs": 470,
+          "durationMs": 70,
+          "referencePhase": 0.8704,
+          "joints": {
+            "pelvis": [
+              17.0,
+              21.0
+            ],
+            "chest": [
+              16.0,
+              16.0
+            ],
+            "neck": [
+              16.0,
+              13.0
+            ],
+            "head": [
+              15.0,
+              8.0
+            ],
+            "foreShoulder": [
+              13.0,
+              16.0
+            ],
+            "foreElbow": [
+              12.0,
+              19.0
+            ],
+            "foreHand": [
+              11.0,
+              21.0
+            ],
+            "backShoulder": [
+              19.0,
+              16.0
+            ],
+            "backElbow": [
+              21.0,
+              20.0
+            ],
+            "backHand": [
+              21.909,
+              19.582
+            ],
+            "nearHip": [
+              15.0,
+              22.0
+            ],
+            "nearKnee": [
+              13.836,
+              23.157
+            ],
+            "nearAnkle": [
+              16.972,
+              24.314
+            ],
+            "nearToe": [
+              15.723,
+              25.567
+            ],
+            "farHip": [
+              19.39,
+              22.0
+            ],
+            "farKnee": [
+              17.565,
+              23.841
+            ],
+            "farAnkle": [
+              18.239,
+              25.682
+            ],
+            "farToe": [
+              17.059,
+              27
+            ],
+            "clothTip": [
+              17.0,
+              22.0
+            ],
+            "weaponTip": [
+              7.052,
+              19.812
+            ],
+            "backWeaponTip": [
+              24.909,
+              6.582
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              18.239,
+              28
+            ]
+          }
+        }
+      ]
+    },
+    "charge": {
+      "referenceState": "Advance",
+      "loop": true,
+      "frames": [
+        {
+          "sprite": "goblin_guard_charge_left_00",
+          "startMs": 0,
+          "durationMs": 25,
+          "referencePhase": 0.0,
+          "joints": {
+            "pelvis": [
+              17,
+              21
+            ],
+            "chest": [
+              16,
+              16
+            ],
+            "neck": [
+              16,
+              13
+            ],
+            "head": [
+              15,
+              8
+            ],
+            "foreShoulder": [
+              13,
+              16
+            ],
+            "foreElbow": [
+              12,
+              19
+            ],
+            "foreHand": [
+              11,
+              21
+            ],
+            "backShoulder": [
+              19,
+              16
+            ],
+            "backElbow": [
+              21,
+              20
+            ],
+            "backHand": [
+              23,
+              19
+            ],
+            "nearHip": [
+              15,
+              22
+            ],
+            "nearKnee": [
+              13,
+              24
+            ],
+            "nearAnkle": [
+              11,
+              26
+            ],
+            "nearToe": [
+              9,
+              27
+            ],
+            "farHip": [
+              19,
+              22
+            ],
+            "farKnee": [
+              20,
+              24
+            ],
+            "farAnkle": [
+              20,
+              26
+            ],
+            "farToe": [
+              19,
+              27
+            ],
+            "clothTip": [
+              17,
+              22
+            ],
+            "weaponTip": [
+              7,
+              20
+            ],
+            "backWeaponTip": [
+              26,
+              6
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              11,
+              28
+            ],
+            "farFoot": [
+              20,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_charge_left_01",
+          "startMs": 25,
+          "durationMs": 25,
+          "referencePhase": 0.1163,
+          "joints": {
+            "pelvis": [
+              16.22,
+              21.453
+            ],
+            "chest": [
+              13.44,
+              17.453
+            ],
+            "neck": [
+              13.44,
+              14.453
+            ],
+            "head": [
+              12.44,
+              9.453
+            ],
+            "foreShoulder": [
+              10.44,
+              17.453
+            ],
+            "foreElbow": [
+              9.44,
+              20.453
+            ],
+            "foreHand": [
+              8.44,
+              22.453
+            ],
+            "backShoulder": [
+              17.44,
+              16.453
+            ],
+            "backElbow": [
+              19.44,
+              20.453
+            ],
+            "backHand": [
+              23.221,
+              18.92
+            ],
+            "nearHip": [
+              15.0,
+              22.453
+            ],
+            "nearKnee": [
+              13.869,
+              24.077
+            ],
+            "nearAnkle": [
+              15.238,
+              25.7
+            ],
+            "nearToe": [
+              14.038,
+              27
+            ],
+            "farHip": [
+              19.39,
+              22.453
+            ],
+            "farKnee": [
+              18.68,
+              23.199
+            ],
+            "farAnkle": [
+              22.27,
+              23.944
+            ],
+            "farToe": [
+              21.972,
+              25.687
+            ],
+            "clothTip": [
+              14.44,
+              23.453
+            ],
+            "weaponTip": [
+              5.265,
+              19.824
+            ],
+            "backWeaponTip": [
+              26.221,
+              5.92
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              15.238,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_charge_left_02",
+          "startMs": 50,
+          "durationMs": 25,
+          "referencePhase": 0.2326,
+          "joints": {
+            "pelvis": [
+              16.22,
+              21.59
+            ],
+            "chest": [
+              13.44,
+              17.59
+            ],
+            "neck": [
+              13.44,
+              14.59
+            ],
+            "head": [
+              12.44,
+              9.59
+            ],
+            "foreShoulder": [
+              10.44,
+              17.59
+            ],
+            "foreElbow": [
+              9.44,
+              20.59
+            ],
+            "foreHand": [
+              8.44,
+              22.59
+            ],
+            "backShoulder": [
+              17.44,
+              16.59
+            ],
+            "backElbow": [
+              19.44,
+              20.59
+            ],
+            "backHand": [
+              23.711,
+              18.794
+            ],
+            "nearHip": [
+              15.0,
+              22.59
+            ],
+            "nearKnee": [
+              14.688,
+              24.145
+            ],
+            "nearAnkle": [
+              16.877,
+              25.7
+            ],
+            "nearToe": [
+              15.677,
+              27
+            ],
+            "farHip": [
+              19.39,
+              22.59
+            ],
+            "farKnee": [
+              18.178,
+              22.929
+            ],
+            "farAnkle": [
+              21.266,
+              23.269
+            ],
+            "farToe": [
+              20.678,
+              24.937
+            ],
+            "clothTip": [
+              14.44,
+              23.59
+            ],
+            "weaponTip": [
+              5.352,
+              19.857
+            ],
+            "backWeaponTip": [
+              26.711,
+              5.794
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16.877,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_charge_left_03",
+          "startMs": 75,
+          "durationMs": 25,
+          "referencePhase": 0.3488,
+          "joints": {
+            "pelvis": [
+              16.22,
+              21.0
+            ],
+            "chest": [
+              13.44,
+              17.0
+            ],
+            "neck": [
+              13.44,
+              14.0
+            ],
+            "head": [
+              12.44,
+              9.0
+            ],
+            "foreShoulder": [
+              10.44,
+              17.0
+            ],
+            "foreElbow": [
+              9.44,
+              20.0
+            ],
+            "foreHand": [
+              8.44,
+              22.0
+            ],
+            "backShoulder": [
+              17.44,
+              16.0
+            ],
+            "backElbow": [
+              19.44,
+              20.0
+            ],
+            "backHand": [
+              23.44,
+              18.349
+            ],
+            "nearHip": [
+              15.0,
+              22.0
+            ],
+            "nearKnee": [
+              15.795,
+              23.85
+            ],
+            "nearAnkle": [
+              19.09,
+              25.7
+            ],
+            "nearToe": [
+              17.89,
+              27
+            ],
+            "farHip": [
+              19.39,
+              22.0
+            ],
+            "farKnee": [
+              15.497,
+              22.594
+            ],
+            "farAnkle": [
+              15.904,
+              23.187
+            ],
+            "farToe": [
+              14.728,
+              24.509
+            ],
+            "clothTip": [
+              14.44,
+              23.0
+            ],
+            "weaponTip": [
+              5.303,
+              19.324
+            ],
+            "backWeaponTip": [
+              26.44,
+              5.349
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              19.09,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_charge_left_04",
+          "startMs": 100,
+          "durationMs": 30,
+          "referencePhase": 0.4651,
+          "joints": {
+            "pelvis": [
+              16.22,
+              21.0
+            ],
+            "chest": [
+              13.44,
+              17.0
+            ],
+            "neck": [
+              13.44,
+              14.0
+            ],
+            "head": [
+              12.44,
+              9.0
+            ],
+            "foreShoulder": [
+              10.44,
+              17.0
+            ],
+            "foreElbow": [
+              9.44,
+              20.0
+            ],
+            "foreHand": [
+              8.44,
+              22.0
+            ],
+            "backShoulder": [
+              17.44,
+              16.0
+            ],
+            "backElbow": [
+              19.44,
+              20.0
+            ],
+            "backHand": [
+              22.546,
+              18.826
+            ],
+            "nearHip": [
+              15.0,
+              22.0
+            ],
+            "nearKnee": [
+              16.864,
+              23.699
+            ],
+            "nearAnkle": [
+              21.229,
+              25.398
+            ],
+            "nearToe": [
+              20.477,
+              27
+            ],
+            "farHip": [
+              19.39,
+              22.0
+            ],
+            "farKnee": [
+              14.352,
+              23.51
+            ],
+            "farAnkle": [
+              13.614,
+              25.02
+            ],
+            "farToe": [
+              12.141,
+              26
+            ],
+            "clothTip": [
+              14.44,
+              23.0
+            ],
+            "weaponTip": [
+              5.149,
+              19.516
+            ],
+            "backWeaponTip": [
+              25.546,
+              5.826
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              21.229,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_charge_left_05",
+          "startMs": 130,
+          "durationMs": 30,
+          "referencePhase": 0.6047,
+          "joints": {
+            "pelvis": [
+              16.22,
+              21.408
+            ],
+            "chest": [
+              13.44,
+              17.408
+            ],
+            "neck": [
+              13.44,
+              14.408
+            ],
+            "head": [
+              12.44,
+              9.408
+            ],
+            "foreShoulder": [
+              10.44,
+              17.408
+            ],
+            "foreElbow": [
+              9.44,
+              20.408
+            ],
+            "foreHand": [
+              8.44,
+              22.408
+            ],
+            "backShoulder": [
+              17.44,
+              16.408
+            ],
+            "backElbow": [
+              19.44,
+              20.408
+            ],
+            "backHand": [
+              21.303,
+              19.897
+            ],
+            "nearHip": [
+              15.0,
+              22.408
+            ],
+            "nearKnee": [
+              16.466,
+              23.203
+            ],
+            "nearAnkle": [
+              22.232,
+              23.998
+            ],
+            "nearToe": [
+              21.9,
+              25.736
+            ],
+            "farHip": [
+              19.39,
+              22.408
+            ],
+            "farKnee": [
+              15.374,
+              24.054
+            ],
+            "farAnkle": [
+              13.858,
+              25.7
+            ],
+            "farToe": [
+              12.658,
+              27
+            ],
+            "clothTip": [
+              14.44,
+              23.408
+            ],
+            "weaponTip": [
+              4.955,
+              20.205
+            ],
+            "backWeaponTip": [
+              24.303,
+              6.897
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              13.858,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_charge_left_06",
+          "startMs": 160,
+          "durationMs": 30,
+          "referencePhase": 0.7442,
+          "joints": {
+            "pelvis": [
+              16.22,
+              21.522
+            ],
+            "chest": [
+              13.44,
+              17.522
+            ],
+            "neck": [
+              13.44,
+              14.522
+            ],
+            "head": [
+              12.44,
+              9.522
+            ],
+            "foreShoulder": [
+              10.44,
+              17.522
+            ],
+            "foreElbow": [
+              9.44,
+              20.522
+            ],
+            "foreHand": [
+              8.44,
+              22.522
+            ],
+            "backShoulder": [
+              17.44,
+              16.522
+            ],
+            "backElbow": [
+              19.44,
+              20.522
+            ],
+            "backHand": [
+              20.721,
+              20.321
+            ],
+            "nearHip": [
+              15.0,
+              22.522
+            ],
+            "nearKnee": [
+              15.887,
+              22.861
+            ],
+            "nearAnkle": [
+              21.074,
+              23.2
+            ],
+            "nearToe": [
+              20.441,
+              24.852
+            ],
+            "farHip": [
+              19.39,
+              22.522
+            ],
+            "farKnee": [
+              16.578,
+              24.111
+            ],
+            "farAnkle": [
+              16.266,
+              25.7
+            ],
+            "farToe": [
+              15.066,
+              27
+            ],
+            "clothTip": [
+              14.44,
+              23.522
+            ],
+            "weaponTip": [
+              4.872,
+              20.455
+            ],
+            "backWeaponTip": [
+              23.721,
+              7.321
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              16.266,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_charge_left_07",
+          "startMs": 190,
+          "durationMs": 25,
+          "referencePhase": 0.8837,
+          "joints": {
+            "pelvis": [
+              16.22,
+              21.0
+            ],
+            "chest": [
+              13.44,
+              17.0
+            ],
+            "neck": [
+              13.44,
+              14.0
+            ],
+            "head": [
+              12.44,
+              9.0
+            ],
+            "foreShoulder": [
+              10.44,
+              17.0
+            ],
+            "foreElbow": [
+              9.44,
+              20.0
+            ],
+            "foreHand": [
+              8.44,
+              22.0
+            ],
+            "backShoulder": [
+              17.44,
+              16.0
+            ],
+            "backElbow": [
+              19.44,
+              20.0
+            ],
+            "backHand": [
+              21.219,
+              19.534
+            ],
+            "nearHip": [
+              15.0,
+              22.0
+            ],
+            "nearKnee": [
+              13.586,
+              22.932
+            ],
+            "nearAnkle": [
+              16.472,
+              23.864
+            ],
+            "nearToe": [
+              15.188,
+              25.081
+            ],
+            "farHip": [
+              19.39,
+              22.0
+            ],
+            "farKnee": [
+              18.357,
+              23.831
+            ],
+            "farAnkle": [
+              19.824,
+              25.662
+            ],
+            "farToe": [
+              18.666,
+              27
+            ],
+            "clothTip": [
+              14.44,
+              23.0
+            ],
+            "weaponTip": [
+              4.943,
+              19.816
+            ],
+            "backWeaponTip": [
+              24.219,
+              6.534
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              19.824,
+              28
+            ]
+          }
+        }
+      ]
+    },
+    "attack": {
+      "referenceState": "Cast",
+      "loop": false,
+      "frames": [
+        {
+          "sprite": "goblin_guard_attack_left_00",
+          "startMs": 0,
+          "durationMs": 65,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              17,
+              21
+            ],
+            "chest": [
+              16,
+              16
+            ],
+            "neck": [
+              16,
+              13
+            ],
+            "head": [
+              15,
+              8
+            ],
+            "foreShoulder": [
+              13,
+              16
+            ],
+            "foreElbow": [
+              12,
+              19
+            ],
+            "foreHand": [
+              11,
+              21
+            ],
+            "backShoulder": [
+              19,
+              16
+            ],
+            "backElbow": [
+              21,
+              20
+            ],
+            "backHand": [
+              23,
+              19
+            ],
+            "nearHip": [
+              15,
+              22
+            ],
+            "nearKnee": [
+              13,
+              24
+            ],
+            "nearAnkle": [
+              11,
+              26
+            ],
+            "nearToe": [
+              9,
+              27
+            ],
+            "farHip": [
+              19,
+              22
+            ],
+            "farKnee": [
+              20,
+              24
+            ],
+            "farAnkle": [
+              20,
+              26
+            ],
+            "farToe": [
+              19,
+              27
+            ],
+            "clothTip": [
+              17,
+              22
+            ],
+            "weaponTip": [
+              7,
+              20
+            ],
+            "backWeaponTip": [
+              26,
+              6
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              11,
+              28
+            ],
+            "farFoot": [
+              20,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_attack_left_01",
+          "startMs": 65,
+          "durationMs": 105,
+          "referencePhase": 0.14,
+          "joints": {
+            "pelvis": [
+              17.0,
+              21.0
+            ],
+            "chest": [
+              17.8,
+              15.5
+            ],
+            "neck": [
+              17.8,
+              12.5
+            ],
+            "head": [
+              16.2,
+              7.7
+            ],
+            "foreShoulder": [
+              14.8,
+              16.0
+            ],
+            "foreElbow": [
+              11.756,
+              17.89
+            ],
+            "foreHand": [
+              12.0,
+              20.52
+            ],
+            "backShoulder": [
+              21.0,
+              15.0
+            ],
+            "backElbow": [
+              23.5,
+              17.0
+            ],
+            "backHand": [
+              24.8,
+              15.2
+            ],
+            "nearHip": [
+              15.0,
+              22.0
+            ],
+            "nearKnee": [
+              13.0,
+              24.0
+            ],
+            "nearAnkle": [
+              11.0,
+              26.0
+            ],
+            "nearToe": [
+              9.0,
+              27.0
+            ],
+            "farHip": [
+              19.0,
+              22.0
+            ],
+            "farKnee": [
+              20.0,
+              24.0
+            ],
+            "farAnkle": [
+              20.0,
+              26.0
+            ],
+            "farToe": [
+              19.0,
+              27.0
+            ],
+            "clothTip": [
+              16.22,
+              22.78
+            ],
+            "weaponTip": [
+              8.062,
+              19.298
+            ],
+            "backWeaponTip": [
+              26.804,
+              2.01
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              11.0,
+              28
+            ],
+            "farFoot": [
+              20.0,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_attack_left_02",
+          "startMs": 170,
+          "durationMs": 105,
+          "referencePhase": 0.28,
+          "joints": {
+            "pelvis": [
+              18.0,
+              21.2
+            ],
+            "chest": [
+              20.2,
+              15.1
+            ],
+            "neck": [
+              19.6,
+              11.7
+            ],
+            "head": [
+              17.8,
+              7.5
+            ],
+            "foreShoulder": [
+              16.4,
+              16.5
+            ],
+            "foreElbow": [
+              10.369,
+              17.51
+            ],
+            "foreHand": [
+              11.3,
+              21.16
+            ],
+            "backShoulder": [
+              23.0,
+              14.4
+            ],
+            "backElbow": [
+              26.3,
+              15.8
+            ],
+            "backHand": [
+              24.0,
+              14.3
+            ],
+            "nearHip": [
+              15.0,
+              22.0
+            ],
+            "nearKnee": [
+              13.0,
+              24.0
+            ],
+            "nearAnkle": [
+              11.0,
+              26.0
+            ],
+            "nearToe": [
+              9.0,
+              27.0
+            ],
+            "farHip": [
+              19.0,
+              22.0
+            ],
+            "farKnee": [
+              20.0,
+              24.0
+            ],
+            "farAnkle": [
+              20.0,
+              26.0
+            ],
+            "farToe": [
+              19.0,
+              27.0
+            ],
+            "clothTip": [
+              16.22,
+              22.78
+            ],
+            "weaponTip": [
+              7.524,
+              19.505
+            ],
+            "backWeaponTip": [
+              28.585,
+              1.771
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              11.0,
+              28
+            ],
+            "farFoot": [
+              20.0,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_attack_left_03",
+          "startMs": 275,
+          "durationMs": 80,
+          "referencePhase": 0.42,
+          "joints": {
+            "pelvis": [
+              16.8,
+              21.8
+            ],
+            "chest": [
+              13.1,
+              17.0
+            ],
+            "neck": [
+              12.5,
+              14.8
+            ],
+            "head": [
+              10.4,
+              10.8
+            ],
+            "foreShoulder": [
+              12.1,
+              18.3
+            ],
+            "foreElbow": [
+              7.805,
+              18.13
+            ],
+            "foreHand": [
+              8.0,
+              22.1
+            ],
+            "backShoulder": [
+              16.8,
+              15.5
+            ],
+            "backElbow": [
+              16.2,
+              14.4
+            ],
+            "backHand": [
+              14.8,
+              13.5
+            ],
+            "nearHip": [
+              15.0,
+              22.0
+            ],
+            "nearKnee": [
+              13.0,
+              24.0
+            ],
+            "nearAnkle": [
+              11.0,
+              26.0
+            ],
+            "nearToe": [
+              9.0,
+              27.0
+            ],
+            "farHip": [
+              19.0,
+              22.0
+            ],
+            "farKnee": [
+              20.0,
+              24.0
+            ],
+            "farAnkle": [
+              20.0,
+              26.0
+            ],
+            "farToe": [
+              19.0,
+              27.0
+            ],
+            "clothTip": [
+              16.835,
+              22.78
+            ],
+            "weaponTip": [
+              4.432,
+              20.034
+            ],
+            "backWeaponTip": [
+              1.459,
+              13.612
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              11.0,
+              28
+            ],
+            "farFoot": [
+              20.0,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_attack_left_04",
+          "startMs": 355,
+          "durationMs": 85,
+          "referencePhase": 0.68,
+          "joints": {
+            "pelvis": [
+              16.8,
+              21.5
+            ],
+            "chest": [
+              14.5,
+              17.0
+            ],
+            "neck": [
+              14.0,
+              14.4
+            ],
+            "head": [
+              12.7,
+              9.2
+            ],
+            "foreShoulder": [
+              12.5,
+              17.8
+            ],
+            "foreElbow": [
+              11.666,
+              19.077
+            ],
+            "foreHand": [
+              10.229,
+              21.283
+            ],
+            "backShoulder": [
+              17.7,
+              15.7
+            ],
+            "backElbow": [
+              19.3,
+              17.3
+            ],
+            "backHand": [
+              16.7,
+              20.0
+            ],
+            "nearHip": [
+              15.0,
+              22.0
+            ],
+            "nearKnee": [
+              13.0,
+              24.0
+            ],
+            "nearAnkle": [
+              11.0,
+              26.0
+            ],
+            "nearToe": [
+              9.0,
+              27.0
+            ],
+            "farHip": [
+              19.0,
+              22.0
+            ],
+            "farKnee": [
+              20.0,
+              24.0
+            ],
+            "farAnkle": [
+              20.0,
+              26.0
+            ],
+            "farToe": [
+              19.0,
+              27.0
+            ],
+            "clothTip": [
+              17.0,
+              22.0
+            ],
+            "weaponTip": [
+              6.311,
+              19.998
+            ],
+            "backWeaponTip": [
+              4.352,
+              25.053
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              11.0,
+              28
+            ],
+            "farFoot": [
+              20.0,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_attack_left_05",
+          "startMs": 440,
+          "durationMs": 70,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              17,
+              21
+            ],
+            "chest": [
+              16,
+              16
+            ],
+            "neck": [
+              16,
+              13
+            ],
+            "head": [
+              15,
+              8
+            ],
+            "foreShoulder": [
+              13,
+              16
+            ],
+            "foreElbow": [
+              12,
+              19
+            ],
+            "foreHand": [
+              11,
+              21
+            ],
+            "backShoulder": [
+              19,
+              16
+            ],
+            "backElbow": [
+              21,
+              20
+            ],
+            "backHand": [
+              23,
+              19
+            ],
+            "nearHip": [
+              15,
+              22
+            ],
+            "nearKnee": [
+              13,
+              24
+            ],
+            "nearAnkle": [
+              11,
+              26
+            ],
+            "nearToe": [
+              9,
+              27
+            ],
+            "farHip": [
+              19,
+              22
+            ],
+            "farKnee": [
+              20,
+              24
+            ],
+            "farAnkle": [
+              20,
+              26
+            ],
+            "farToe": [
+              19,
+              27
+            ],
+            "clothTip": [
+              17,
+              22
+            ],
+            "weaponTip": [
+              7,
+              20
+            ],
+            "backWeaponTip": [
+              26,
+              6
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              11,
+              28
+            ],
+            "farFoot": [
+              20,
+              28
+            ]
+          }
+        }
+      ]
+    },
+    "hurt": {
+      "referenceState": "Defeated",
+      "loop": false,
+      "frames": [
+        {
+          "sprite": "goblin_guard_hurt_left_00",
+          "startMs": 0,
+          "durationMs": 25,
+          "referencePhase": 0.13,
+          "joints": {
+            "pelvis": [
+              17.501,
+              21.832
+            ],
+            "chest": [
+              15.701,
+              17.281
+            ],
+            "neck": [
+              15.031,
+              14.95
+            ],
+            "head": [
+              14.421,
+              10.061
+            ],
+            "foreShoulder": [
+              12.031,
+              17.56
+            ],
+            "foreElbow": [
+              10.609,
+              19.832
+            ],
+            "foreHand": [
+              10.61,
+              20.162
+            ],
+            "backShoulder": [
+              18.811,
+              17.671
+            ],
+            "backElbow": [
+              19.166,
+              21.612
+            ],
+            "backHand": [
+              19.164,
+              20.391
+            ],
+            "nearHip": [
+              15.39,
+              22.442
+            ],
+            "nearKnee": [
+              13.78,
+              24.221
+            ],
+            "nearAnkle": [
+              12.671,
+              26.111
+            ],
+            "nearToe": [
+              10.781,
+              27.0
+            ],
+            "farHip": [
+              19.501,
+              22.442
+            ],
+            "farKnee": [
+              20.891,
+              24.221
+            ],
+            "farAnkle": [
+              20.611,
+              26.111
+            ],
+            "farToe": [
+              19.332,
+              27.0
+            ],
+            "clothTip": [
+              16.031,
+              23.95
+            ],
+            "weaponTip": [
+              6.588,
+              19.256
+            ],
+            "backWeaponTip": [
+              22.164,
+              7.391
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.671,
+              28
+            ],
+            "farFoot": [
+              20.611,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_hurt_left_01",
+          "startMs": 25,
+          "durationMs": 25,
+          "referencePhase": 0.21,
+          "joints": {
+            "pelvis": [
+              17.687,
+              22.577
+            ],
+            "chest": [
+              15.52,
+              18.18
+            ],
+            "neck": [
+              15.037,
+              15.663
+            ],
+            "head": [
+              14.427,
+              10.96
+            ],
+            "foreShoulder": [
+              12.037,
+              18.273
+            ],
+            "foreElbow": [
+              10.236,
+              20.577
+            ],
+            "foreHand": [
+              10.61,
+              20.721
+            ],
+            "backShoulder": [
+              18.817,
+              18.57
+            ],
+            "backElbow": [
+              18.049,
+              22.357
+            ],
+            "backHand": [
+              17.301,
+              20.764
+            ],
+            "nearHip": [
+              15.39,
+              23.187
+            ],
+            "nearKnee": [
+              13.78,
+              24.594
+            ],
+            "nearAnkle": [
+              12.857,
+              26.297
+            ],
+            "nearToe": [
+              11.154,
+              27.0
+            ],
+            "farHip": [
+              19.687,
+              23.187
+            ],
+            "farKnee": [
+              21.077,
+              24.594
+            ],
+            "farAnkle": [
+              20.984,
+              26.297
+            ],
+            "farToe": [
+              19.891,
+              27.0
+            ],
+            "clothTip": [
+              16.037,
+              24.663
+            ],
+            "weaponTip": [
+              6.575,
+              19.872
+            ],
+            "backWeaponTip": [
+              20.301,
+              7.764
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.857,
+              28
+            ],
+            "farFoot": [
+              20.984,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_hurt_left_02",
+          "startMs": 50,
+          "durationMs": 25,
+          "referencePhase": 0.08,
+          "joints": {
+            "pelvis": [
+              17.378,
+              21.378
+            ],
+            "chest": [
+              15.814,
+              16.724
+            ],
+            "neck": [
+              15.057,
+              14.481
+            ],
+            "head": [
+              14.436,
+              9.481
+            ],
+            "foreShoulder": [
+              12.057,
+              17.103
+            ],
+            "foreElbow": [
+              10.865,
+              19.378
+            ],
+            "foreHand": [
+              10.622,
+              19.865
+            ],
+            "backShoulder": [
+              18.814,
+              17.103
+            ],
+            "backElbow": [
+              19.865,
+              21.135
+            ],
+            "backHand": [
+              20.353,
+              20.135
+            ],
+            "nearHip": [
+              15.378,
+              22.0
+            ],
+            "nearKnee": [
+              13.756,
+              24.0
+            ],
+            "nearAnkle": [
+              12.513,
+              26.0
+            ],
+            "nearToe": [
+              10.513,
+              27.0
+            ],
+            "farHip": [
+              19.378,
+              22.0
+            ],
+            "farKnee": [
+              20.756,
+              24.0
+            ],
+            "farAnkle": [
+              20.378,
+              26.0
+            ],
+            "farToe": [
+              19.0,
+              27.0
+            ],
+            "clothTip": [
+              16.057,
+              23.481
+            ],
+            "weaponTip": [
+              6.608,
+              18.923
+            ],
+            "backWeaponTip": [
+              23.353,
+              7.135
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.513,
+              28
+            ],
+            "farFoot": [
+              20.378,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_hurt_left_03",
+          "startMs": 75,
+          "durationMs": 25,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              17,
+              21
+            ],
+            "chest": [
+              16,
+              16
+            ],
+            "neck": [
+              16,
+              13
+            ],
+            "head": [
+              15,
+              8
+            ],
+            "foreShoulder": [
+              13,
+              16
+            ],
+            "foreElbow": [
+              12,
+              19
+            ],
+            "foreHand": [
+              11,
+              21
+            ],
+            "backShoulder": [
+              19,
+              16
+            ],
+            "backElbow": [
+              21,
+              20
+            ],
+            "backHand": [
+              23,
+              19
+            ],
+            "nearHip": [
+              15,
+              22
+            ],
+            "nearKnee": [
+              13,
+              24
+            ],
+            "nearAnkle": [
+              11,
+              26
+            ],
+            "nearToe": [
+              9,
+              27
+            ],
+            "farHip": [
+              19,
+              22
+            ],
+            "farKnee": [
+              20,
+              24
+            ],
+            "farAnkle": [
+              20,
+              26
+            ],
+            "farToe": [
+              19,
+              27
+            ],
+            "clothTip": [
+              17,
+              22
+            ],
+            "weaponTip": [
+              7,
+              20
+            ],
+            "backWeaponTip": [
+              26,
+              6
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              11,
+              28
+            ],
+            "farFoot": [
+              20,
+              28
+            ]
+          }
+        }
+      ]
+    },
+    "dead": {
+      "referenceState": "Defeated",
+      "loop": false,
+      "frames": [
+        {
+          "sprite": "goblin_guard_dead_left_00",
+          "startMs": 0,
+          "durationMs": 30,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              17,
+              21
+            ],
+            "chest": [
+              16,
+              16
+            ],
+            "neck": [
+              16,
+              13
+            ],
+            "head": [
+              15,
+              8
+            ],
+            "foreShoulder": [
+              13,
+              16
+            ],
+            "foreElbow": [
+              12,
+              19
+            ],
+            "foreHand": [
+              11,
+              21
+            ],
+            "backShoulder": [
+              19,
+              16
+            ],
+            "backElbow": [
+              21,
+              20
+            ],
+            "backHand": [
+              23,
+              19
+            ],
+            "nearHip": [
+              15,
+              22
+            ],
+            "nearKnee": [
+              13,
+              24
+            ],
+            "nearAnkle": [
+              11,
+              26
+            ],
+            "nearToe": [
+              9,
+              27
+            ],
+            "farHip": [
+              19,
+              22
+            ],
+            "farKnee": [
+              20,
+              24
+            ],
+            "farAnkle": [
+              20,
+              26
+            ],
+            "farToe": [
+              19,
+              27
+            ],
+            "clothTip": [
+              17,
+              22
+            ],
+            "weaponTip": [
+              7,
+              20
+            ],
+            "backWeaponTip": [
+              26,
+              6
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              11,
+              28
+            ],
+            "farFoot": [
+              20,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_dead_left_01",
+          "startMs": 30,
+          "durationMs": 40,
+          "referencePhase": 0.22,
+          "joints": {
+            "pelvis": [
+              17.71,
+              22.671
+            ],
+            "chest": [
+              14.97,
+              18.381
+            ],
+            "neck": [
+              14.51,
+              15.841
+            ],
+            "head": [
+              13.9,
+              11.161
+            ],
+            "foreShoulder": [
+              11.51,
+              18.451
+            ],
+            "foreElbow": [
+              10.19,
+              20.671
+            ],
+            "foreHand": [
+              10.61,
+              20.79
+            ],
+            "backShoulder": [
+              18.29,
+              18.771
+            ],
+            "backElbow": [
+              17.909,
+              22.451
+            ],
+            "backHand": [
+              17.069,
+              20.81
+            ],
+            "nearHip": [
+              15.39,
+              23.281
+            ],
+            "nearKnee": [
+              13.78,
+              24.64
+            ],
+            "nearAnkle": [
+              12.88,
+              26.32
+            ],
+            "nearToe": [
+              11.2,
+              27.0
+            ],
+            "farHip": [
+              19.71,
+              23.281
+            ],
+            "farKnee": [
+              21.1,
+              24.64
+            ],
+            "farAnkle": [
+              21.03,
+              26.32
+            ],
+            "farToe": [
+              19.96,
+              27.0
+            ],
+            "clothTip": [
+              15.51,
+              24.841
+            ],
+            "weaponTip": [
+              6.731,
+              19.391
+            ],
+            "backWeaponTip": [
+              19.494,
+              7.691
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              12.88,
+              28
+            ],
+            "farFoot": [
+              21.03,
+              28
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_dead_left_02",
+          "startMs": 70,
+          "durationMs": 40,
+          "referencePhase": 0.62,
+          "joints": {
+            "pelvis": [
+              19.34,
+              24.178
+            ],
+            "chest": [
+              13.212,
+              22.026
+            ],
+            "neck": [
+              11.71,
+              20.976
+            ],
+            "head": [
+              9.54,
+              17.321
+            ],
+            "foreShoulder": [
+              9.042,
+              22.026
+            ],
+            "foreElbow": [
+              7.262,
+              23.855
+            ],
+            "foreHand": [
+              6.373,
+              26
+            ],
+            "backShoulder": [
+              16.992,
+              22.747
+            ],
+            "backElbow": [
+              15.15,
+              25.85
+            ],
+            "backHand": [
+              14.361,
+              26
+            ],
+            "nearHip": [
+              16.95,
+              24.788
+            ],
+            "nearKnee": [
+              16.51,
+              24.838
+            ],
+            "nearAnkle": [
+              16.46,
+              26.117
+            ],
+            "nearToe": [
+              14.402,
+              26.668
+            ],
+            "farHip": [
+              22.12,
+              24.788
+            ],
+            "farKnee": [
+              24.29,
+              25.56
+            ],
+            "farAnkle": [
+              25.577,
+              26.78
+            ],
+            "farToe": [
+              24.967,
+              27.0
+            ],
+            "clothTip": [
+              12.71,
+              29.976
+            ],
+            "weaponTip": [
+              2.816,
+              23.915
+            ],
+            "backWeaponTip": [
+              15.731,
+              12.729
+            ]
+          },
+          "contacts": {
+            "backPalm": [
+              14.361,
+              26
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_guard_dead_left_03",
+          "startMs": 110,
+          "durationMs": 40,
+          "referencePhase": 1,
+          "joints": {
+            "pelvis": [
+              19.34,
+              24.51
+            ],
+            "chest": [
+              12.88,
+              23.02
+            ],
+            "neck": [
+              11.71,
+              21.97
+            ],
+            "head": [
+              9.54,
+              19.31
+            ],
+            "foreShoulder": [
+              8.71,
+              23.02
+            ],
+            "foreElbow": [
+              6.93,
+              24.85
+            ],
+            "foreHand": [
+              5.71,
+              26
+            ],
+            "backShoulder": [
+              16.66,
+              23.41
+            ],
+            "backElbow": [
+              15.15,
+              25.85
+            ],
+            "backHand": [
+              14.03,
+              26
+            ],
+            "nearHip": [
+              16.95,
+              25.12
+            ],
+            "nearKnee": [
+              16.51,
+              25.17
+            ],
+            "nearAnkle": [
+              16.46,
+              26.78
+            ],
+            "nearToe": [
+              14.07,
+              27.0
+            ],
+            "farHip": [
+              22.12,
+              25.12
+            ],
+            "farKnee": [
+              24.29,
+              25.56
+            ],
+            "farAnkle": [
+              26.24,
+              26.78
+            ],
+            "farToe": [
+              25.63,
+              27.0
+            ],
+            "clothTip": [
+              12.71,
+              30.97
+            ],
+            "weaponTip": [
+              2.57,
+              23.328
+            ],
+            "backWeaponTip": [
+              14.387,
+              12.663
+            ]
+          },
+          "contacts": {
+            "backPalm": [
+              14.03,
+              26
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "attackContact": {
+    "sprite": "goblin_guard_attack_left_03",
+    "startMs": 275,
+    "joint": "backWeaponTip",
+    "tipTopLeftPx": [
+      1.459,
+      13.612
+    ]
+  }
+}

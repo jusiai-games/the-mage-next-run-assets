@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 128,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "ef12d1fb465daf794365315b78add01588652638bd813ded7aa38537e5855be4",
+  "sprites": [
+    {
+      "name": "goblin_guard_hurt_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "goblin_guard_hurt_left_01",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "goblin_guard_hurt_left_02",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "goblin_guard_hurt_left_03",
+      "x": 96,
+      "y": 0
+    }
+  ]
+}

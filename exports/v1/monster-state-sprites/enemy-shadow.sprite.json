@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 32,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "0a30288bd960d103993dc6083b92a7938f96dc72d4a309658bba5f31945c48a6",
+  "sprites": [
+    {
+      "name": "enemy_shadow_left_00",
+      "x": 0,
+      "y": 0
+    }
+  ]
+}

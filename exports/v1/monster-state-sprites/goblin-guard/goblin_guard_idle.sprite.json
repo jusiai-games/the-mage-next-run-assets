@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 96,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "96820a3734e03dbaf8273558fb70eed31fed4d28721e4eb13e7cff50afe54c08",
+  "sprites": [
+    {
+      "name": "goblin_guard_idle_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "goblin_guard_idle_left_01",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "goblin_guard_idle_left_02",
+      "x": 64,
+      "y": 0
+    }
+  ]
+}

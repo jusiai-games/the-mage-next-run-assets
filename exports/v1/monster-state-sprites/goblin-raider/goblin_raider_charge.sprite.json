@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 256,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "659c4360a9d734b7caf450825416d577195f191691dc861dec61c3a586e0f62d",
+  "sprites": [
+    {
+      "name": "goblin_raider_charge_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "goblin_raider_charge_left_01",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "goblin_raider_charge_left_02",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "goblin_raider_charge_left_03",
+      "x": 96,
+      "y": 0
+    },
+    {
+      "name": "goblin_raider_charge_left_04",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "goblin_raider_charge_left_05",
+      "x": 160,
+      "y": 0
+    },
+    {
+      "name": "goblin_raider_charge_left_06",
+      "x": 192,
+      "y": 0
+    },
+    {
+      "name": "goblin_raider_charge_left_07",
+      "x": 224,
+      "y": 0
+    }
+  ]
+}

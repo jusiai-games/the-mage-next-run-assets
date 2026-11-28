@@ -1,0 +1,401 @@
+{
+  "frame_size": [
+    32,
+    32
+  ],
+  "pivot_top_left": [
+    16,
+    28
+  ],
+  "ppu": 32,
+  "facing": "front_left",
+  "enemy_state": {
+    "advance": 0,
+    "charge": 1,
+    "attack": 2,
+    "dead": 3
+  },
+  "auxiliary_clips": [
+    "idle",
+    "hurt"
+  ],
+  "attack_visual_impact": {
+    "zero_based_frame": 3,
+    "time_ms": 275
+  },
+  "death_end": {
+    "hide_body": true,
+    "hide_shadow": true
+  },
+  "shadow": {
+    "file": "enemy-shadow.png",
+    "slicing": "enemy-shadow.sprite.json",
+    "pivot_top_left": [
+      16,
+      28
+    ],
+    "layer": "below body"
+  },
+  "monsters": {
+    "goblin-raider": {
+      "label": "고블린 정찰병",
+      "frame_size": [
+        32,
+        32
+      ],
+      "pivot_top_left": [
+        16,
+        28
+      ],
+      "body_scale_baked": 1,
+      "shadow_display_scale": 1,
+      "palette": {
+        "outline_hex": "#22231B",
+        "allowed_hex": [
+          "#22231B",
+          "#362720",
+          "#363123",
+          "#373B26",
+          "#3C4328",
+          "#454D2C",
+          "#4F5932",
+          "#523629",
+          "#552723",
+          "#5A3F2C",
+          "#5A5B3C",
+          "#5D6739",
+          "#604B33",
+          "#626F3C",
+          "#6B372C",
+          "#6C7442",
+          "#7D3A2F",
+          "#814F36",
+          "#848650",
+          "#86944C",
+          "#914133",
+          "#93725B",
+          "#A4A365",
+          "#AF513D"
+        ]
+      },
+      "clips": {
+        "idle": {
+          "sheet": "goblin-raider/goblin_raider_idle.png",
+          "slicing": "goblin-raider/goblin_raider_idle.sprite.json",
+          "duration_ms": [
+            230,
+            240,
+            220
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "goblin-raider/goblin_raider_advance.png",
+          "slicing": "goblin-raider/goblin_raider_advance.sprite.json",
+          "duration_ms": [
+            70,
+            60,
+            70,
+            70,
+            70,
+            60,
+            70,
+            70
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "goblin-raider/goblin_raider_charge.png",
+          "slicing": "goblin-raider/goblin_raider_charge.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25,
+            30,
+            30,
+            30,
+            25
+          ],
+          "loop": true
+        },
+        "attack": {
+          "sheet": "goblin-raider/goblin_raider_attack.png",
+          "slicing": "goblin-raider/goblin_raider_attack.sprite.json",
+          "duration_ms": [
+            65,
+            105,
+            105,
+            80,
+            85,
+            70
+          ],
+          "loop": false
+        },
+        "hurt": {
+          "sheet": "goblin-raider/goblin_raider_hurt.png",
+          "slicing": "goblin-raider/goblin_raider_hurt.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "goblin-raider/goblin_raider_dead.png",
+          "slicing": "goblin-raider/goblin_raider_dead.sprite.json",
+          "duration_ms": [
+            30,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        }
+      },
+      "skeleton": "goblin-raider/skeleton-poses.json"
+    },
+    "goblin-guard": {
+      "label": "고블린 방패병",
+      "frame_size": [
+        32,
+        32
+      ],
+      "pivot_top_left": [
+        16,
+        28
+      ],
+      "body_scale_baked": 1,
+      "shadow_display_scale": 1,
+      "palette": {
+        "outline_hex": "#1C1319",
+        "allowed_hex": [
+          "#1C1319",
+          "#291B1E",
+          "#2D2429",
+          "#31312C",
+          "#382422",
+          "#3B4636",
+          "#422826",
+          "#47302F",
+          "#512E2A",
+          "#53352E",
+          "#556241",
+          "#563D3E",
+          "#57443C",
+          "#5B342D",
+          "#5D704E",
+          "#623A2F",
+          "#687F55",
+          "#6E4033",
+          "#704A38",
+          "#7F4637",
+          "#824D39",
+          "#8C5E41",
+          "#A17350",
+          "#BB925D"
+        ]
+      },
+      "clips": {
+        "idle": {
+          "sheet": "goblin-guard/goblin_guard_idle.png",
+          "slicing": "goblin-guard/goblin_guard_idle.sprite.json",
+          "duration_ms": [
+            230,
+            240,
+            220
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "goblin-guard/goblin_guard_advance.png",
+          "slicing": "goblin-guard/goblin_guard_advance.sprite.json",
+          "duration_ms": [
+            70,
+            60,
+            70,
+            70,
+            70,
+            60,
+            70,
+            70
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "goblin-guard/goblin_guard_charge.png",
+          "slicing": "goblin-guard/goblin_guard_charge.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25,
+            30,
+            30,
+            30,
+            25
+          ],
+          "loop": true
+        },
+        "attack": {
+          "sheet": "goblin-guard/goblin_guard_attack.png",
+          "slicing": "goblin-guard/goblin_guard_attack.sprite.json",
+          "duration_ms": [
+            65,
+            105,
+            105,
+            80,
+            85,
+            70
+          ],
+          "loop": false
+        },
+        "hurt": {
+          "sheet": "goblin-guard/goblin_guard_hurt.png",
+          "slicing": "goblin-guard/goblin_guard_hurt.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "goblin-guard/goblin_guard_dead.png",
+          "slicing": "goblin-guard/goblin_guard_dead.sprite.json",
+          "duration_ms": [
+            30,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        }
+      },
+      "skeleton": "goblin-guard/skeleton-poses.json"
+    },
+    "slime-crown": {
+      "label": "왕관 슬라임",
+      "frame_size": [
+        64,
+        64
+      ],
+      "pivot_top_left": [
+        32,
+        56
+      ],
+      "body_scale_baked": 2,
+      "shadow_display_scale": 2,
+      "palette": {
+        "outline_hex": "#0F2B2B",
+        "allowed_hex": [
+          "#0F2B2B",
+          "#183E3D",
+          "#205050",
+          "#29605F",
+          "#2D6765",
+          "#2E6967",
+          "#2F6B68",
+          "#33716D",
+          "#3B7B75",
+          "#418980",
+          "#4A4232",
+          "#4C9B90",
+          "#4E9D92",
+          "#4F9F93",
+          "#52A194",
+          "#57A092",
+          "#5F8773",
+          "#5FA998",
+          "#91512F",
+          "#B17A44",
+          "#C8D196",
+          "#CB9044",
+          "#E1AC53"
+        ]
+      },
+      "clips": {
+        "idle": {
+          "sheet": "slime-crown/slime_crown_idle.png",
+          "slicing": "slime-crown/slime_crown_idle.sprite.json",
+          "duration_ms": [
+            230,
+            240,
+            220
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "slime-crown/slime_crown_advance.png",
+          "slicing": "slime-crown/slime_crown_advance.sprite.json",
+          "duration_ms": [
+            60,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            60,
+            70
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "slime-crown/slime_crown_charge.png",
+          "slicing": "slime-crown/slime_crown_charge.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25,
+            30,
+            30,
+            30,
+            25
+          ],
+          "loop": true
+        },
+        "attack": {
+          "sheet": "slime-crown/slime_crown_attack.png",
+          "slicing": "slime-crown/slime_crown_attack.sprite.json",
+          "duration_ms": [
+            65,
+            105,
+            105,
+            80,
+            85,
+            70
+          ],
+          "loop": false
+        },
+        "hurt": {
+          "sheet": "slime-crown/slime_crown_hurt.png",
+          "slicing": "slime-crown/slime_crown_hurt.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "slime-crown/slime_crown_dead.png",
+          "slicing": "slime-crown/slime_crown_dead.sprite.json",
+          "duration_ms": [
+            30,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        }
+      }
+    }
+  }
+}

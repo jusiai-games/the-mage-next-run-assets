@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 96,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "6337c608d67806b497bfdc4a165799b7ebb0e39fc23204d9841e73ba68067c45",
+  "sprites": [
+    {
+      "name": "goblin_raider_idle_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "goblin_raider_idle_left_01",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "goblin_raider_idle_left_02",
+      "x": 64,
+      "y": 0
+    }
+  ]
+}
