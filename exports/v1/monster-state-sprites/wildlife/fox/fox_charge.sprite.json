@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 256,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "2bfc640ec55d2ceb84443b941e9e00af2ec1e8d4d2dc87bdd944261d32ef1d94",
+  "sprites": [
+    {
+      "name": "fox_charge_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "fox_charge_left_01",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "fox_charge_left_02",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "fox_charge_left_03",
+      "x": 96,
+      "y": 0
+    },
+    {
+      "name": "fox_charge_left_04",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "fox_charge_left_05",
+      "x": 160,
+      "y": 0
+    },
+    {
+      "name": "fox_charge_left_06",
+      "x": 192,
+      "y": 0
+    },
+    {
+      "name": "fox_charge_left_07",
+      "x": 224,
+      "y": 0
+    }
+  ]
+}

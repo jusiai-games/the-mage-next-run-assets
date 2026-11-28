@@ -37,6 +37,334 @@
     "layer": "below body"
   },
   "monsters": {
+    "boar": {
+      "label": "돌엄니 멧돼지",
+      "frame_size": [
+        32,
+        32
+      ],
+      "pivot_top_left": [
+        16,
+        28
+      ],
+      "body_scale_baked": 1,
+      "palette": {
+        "outline_hex": "#322B26",
+        "allowed_hex": [
+          "#322B26",
+          "#513D33",
+          "#6B503E",
+          "#8B674A",
+          "#AA8259",
+          "#AC987B",
+          "#CCB898",
+          "#E2CEAC"
+        ]
+      },
+      "skeleton": "wildlife/boar/skeleton-poses.json",
+      "clips": {
+        "idle": {
+          "sheet": "wildlife/boar/boar_idle.png",
+          "slicing": "wildlife/boar/boar_idle.sprite.json",
+          "duration_ms": [
+            230,
+            240,
+            220
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "wildlife/boar/boar_advance.png",
+          "slicing": "wildlife/boar/boar_advance.sprite.json",
+          "duration_ms": [
+            70,
+            60,
+            70,
+            70,
+            70,
+            60,
+            70,
+            70
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "wildlife/boar/boar_charge.png",
+          "slicing": "wildlife/boar/boar_charge.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25,
+            30,
+            30,
+            30,
+            25
+          ],
+          "loop": true
+        },
+        "attack": {
+          "sheet": "wildlife/boar/boar_attack.png",
+          "slicing": "wildlife/boar/boar_attack.sprite.json",
+          "duration_ms": [
+            65,
+            105,
+            105,
+            80,
+            85,
+            70
+          ],
+          "loop": false,
+          "attack_contact_px": [
+            1.91,
+            20.77
+          ]
+        },
+        "hurt": {
+          "sheet": "wildlife/boar/boar_hurt.png",
+          "slicing": "wildlife/boar/boar_hurt.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "wildlife/boar/boar_dead.png",
+          "slicing": "wildlife/boar/boar_dead.sprite.json",
+          "duration_ms": [
+            30,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        }
+      },
+      "shadow_display_scale": 0.83,
+      "rig": "wildlife/quadruped-rig.json"
+    },
+    "wolf": {
+      "label": "갈기늑대",
+      "frame_size": [
+        32,
+        32
+      ],
+      "pivot_top_left": [
+        16,
+        28
+      ],
+      "body_scale_baked": 1,
+      "palette": {
+        "outline_hex": "#302D2B",
+        "allowed_hex": [
+          "#302D2B",
+          "#49443E",
+          "#66645C",
+          "#827F70",
+          "#9A907B",
+          "#C1B297",
+          "#E0D3B7"
+        ]
+      },
+      "skeleton": "wildlife/wolf/skeleton-poses.json",
+      "clips": {
+        "idle": {
+          "sheet": "wildlife/wolf/wolf_idle.png",
+          "slicing": "wildlife/wolf/wolf_idle.sprite.json",
+          "duration_ms": [
+            230,
+            240,
+            220
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "wildlife/wolf/wolf_advance.png",
+          "slicing": "wildlife/wolf/wolf_advance.sprite.json",
+          "duration_ms": [
+            70,
+            60,
+            70,
+            70,
+            70,
+            60,
+            70,
+            70
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "wildlife/wolf/wolf_charge.png",
+          "slicing": "wildlife/wolf/wolf_charge.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25,
+            30,
+            30,
+            30,
+            25
+          ],
+          "loop": true
+        },
+        "attack": {
+          "sheet": "wildlife/wolf/wolf_attack.png",
+          "slicing": "wildlife/wolf/wolf_attack.sprite.json",
+          "duration_ms": [
+            65,
+            105,
+            105,
+            80,
+            85,
+            70
+          ],
+          "loop": false,
+          "attack_contact_px": [
+            1.42,
+            16.97
+          ]
+        },
+        "hurt": {
+          "sheet": "wildlife/wolf/wolf_hurt.png",
+          "slicing": "wildlife/wolf/wolf_hurt.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "wildlife/wolf/wolf_dead.png",
+          "slicing": "wildlife/wolf/wolf_dead.sprite.json",
+          "duration_ms": [
+            30,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        }
+      },
+      "shadow_display_scale": 0.74,
+      "rig": "wildlife/quadruped-rig.json"
+    },
+    "fox": {
+      "label": "붉은꼬리 여우",
+      "frame_size": [
+        32,
+        32
+      ],
+      "pivot_top_left": [
+        16,
+        28
+      ],
+      "body_scale_baked": 1,
+      "palette": {
+        "outline_hex": "#352821",
+        "allowed_hex": [
+          "#352821",
+          "#52382C",
+          "#694738",
+          "#894F3B",
+          "#AC6446",
+          "#BD7650",
+          "#A48A6A",
+          "#C3A885",
+          "#DFC39C",
+          "#EFDBB6"
+        ]
+      },
+      "skeleton": "wildlife/fox/skeleton-poses.json",
+      "clips": {
+        "idle": {
+          "sheet": "wildlife/fox/fox_idle.png",
+          "slicing": "wildlife/fox/fox_idle.sprite.json",
+          "duration_ms": [
+            230,
+            240,
+            220
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "wildlife/fox/fox_advance.png",
+          "slicing": "wildlife/fox/fox_advance.sprite.json",
+          "duration_ms": [
+            70,
+            60,
+            70,
+            70,
+            70,
+            60,
+            70,
+            70
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "wildlife/fox/fox_charge.png",
+          "slicing": "wildlife/fox/fox_charge.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25,
+            30,
+            30,
+            30,
+            25
+          ],
+          "loop": true
+        },
+        "attack": {
+          "sheet": "wildlife/fox/fox_attack.png",
+          "slicing": "wildlife/fox/fox_attack.sprite.json",
+          "duration_ms": [
+            65,
+            105,
+            105,
+            80,
+            85,
+            70
+          ],
+          "loop": false,
+          "attack_contact_px": [
+            3.15,
+            16.08
+          ]
+        },
+        "hurt": {
+          "sheet": "wildlife/fox/fox_hurt.png",
+          "slicing": "wildlife/fox/fox_hurt.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "wildlife/fox/fox_dead.png",
+          "slicing": "wildlife/fox/fox_dead.sprite.json",
+          "duration_ms": [
+            30,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        }
+      },
+      "shadow_display_scale": 0.65,
+      "rig": "wildlife/quadruped-rig.json"
+    },
     "goblin-raider": {
       "label": "고블린 정찰병",
       "frame_size": [

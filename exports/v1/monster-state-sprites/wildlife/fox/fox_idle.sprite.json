@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 96,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "af3038f70ad3d2fb9b1ebeb4fcfe60b774f25a46976add3221e00bdb43a2c234",
+  "sprites": [
+    {
+      "name": "fox_idle_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "fox_idle_left_01",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "fox_idle_left_02",
+      "x": 64,
+      "y": 0
+    }
+  ]
+}

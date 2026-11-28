@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 128,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "1b4c16a927c85be3237b635da592436a855d40543db36e1de25324f0a2b84773",
+  "sprites": [
+    {
+      "name": "fox_hurt_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "fox_hurt_left_01",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "fox_hurt_left_02",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "fox_hurt_left_03",
+      "x": 96,
+      "y": 0
+    }
+  ]
+}

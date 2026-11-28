@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 256,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "15b9f16bbc9c220a1429a0d58dfb8dc3b2fa15d213bc1c027fba9e6d74ead113",
+  "sprites": [
+    {
+      "name": "fox_advance_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "fox_advance_left_01",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "fox_advance_left_02",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "fox_advance_left_03",
+      "x": 96,
+      "y": 0
+    },
+    {
+      "name": "fox_advance_left_04",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "fox_advance_left_05",
+      "x": 160,
+      "y": 0
+    },
+    {
+      "name": "fox_advance_left_06",
+      "x": 192,
+      "y": 0
+    },
+    {
+      "name": "fox_advance_left_07",
+      "x": 224,
+      "y": 0
+    }
+  ]
+}

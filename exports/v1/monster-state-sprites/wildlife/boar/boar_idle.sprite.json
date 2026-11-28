@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 96,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "9812ed445f686b78cbf071d42b5d3bb236315223e964e910a9f3cb84055c5b4d",
+  "sprites": [
+    {
+      "name": "boar_idle_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "boar_idle_left_01",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "boar_idle_left_02",
+      "x": 64,
+      "y": 0
+    }
+  ]
+}

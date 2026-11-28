@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 128,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "09e8df038849fd05c0fecfb856b9a39a7ff6ad0a850183594db337a3b0289726",
+  "sprites": [
+    {
+      "name": "wolf_hurt_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "wolf_hurt_left_01",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "wolf_hurt_left_02",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "wolf_hurt_left_03",
+      "x": 96,
+      "y": 0
+    }
+  ]
+}

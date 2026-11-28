@@ -29,6 +29,11 @@
 
 방패병은 골반에 체중을 싣고 가슴을 뒤로 2.2px 물렸다가 타격 키에서 앞으로 3.7px 내민다. 곤봉은 손에서 끝까지 약 13.3px이며, 굵기가 불규칙한 머리와 옹이를 기존 나무색으로 그렸다. 네 번째 공격 프레임(275ms)의 곤봉 끝은 좌상단 기준 약 (1.5, 13.6)에 온다. [방패병 골격](goblin-guard/skeleton-poses.json)의 `attackContact`에 해당 키와 접점을 기록했다. 초원 배경 미리보기에서는 마법사와 방패병의 발 피벗을 19px 간격으로 놓았다.
 
+## 초원 야생 동물
+
+[돌엄니 멧돼지·갈기늑대·붉은꼬리 여우](wildlife/README.md)는 일반 몬스터로 쓰는 32×32px 확정본이다. 종마다 상태별 시트 6개와 골격 시트 6개가 있다. [공통 네 발 골격](wildlife/quadruped-rig.json)에 보행·질주의 발 디딤 순서를 정의했다. 몬스터별 좌표, 타이밍과 시트는 위 매니페스트의 boar, wolf, fox에서 찾는다.
+
+
 ## Unity 연결
 
 - PNG와 `.sprite.json`을 같은 이름으로 `Assets/Art/` 아래에 복사하면 게임의 `PixelArtImporter`가 분할, 피벗, 32 PPU, Point 필터를 설정한다. 현재 `EnemyController`는 텍스처 픽셀을 읽어 상태 이펙트 위치를 정하므로 몸체 텍스처에 **Read/Write Enabled**를 켠다.

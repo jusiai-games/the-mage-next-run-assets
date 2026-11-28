@@ -1,0 +1,67 @@
+{
+  "frame_size": [
+    32,
+    32
+  ],
+  "pivot_top_left": [
+    16,
+    28
+  ],
+  "facing": "front_left",
+  "chain_joint_order": {
+    "spine": [
+      "shoulder",
+      "pelvis"
+    ],
+    "neck": [
+      "shoulder",
+      "neck",
+      "muzzle"
+    ],
+    "tail": [
+      "pelvis",
+      "tail_base",
+      "tail_tip"
+    ],
+    "fore": [
+      "shoulder",
+      "elbow",
+      "wrist",
+      "toe"
+    ],
+    "hind": [
+      "hip",
+      "knee",
+      "hock",
+      "toe"
+    ]
+  },
+  "leg_order": [
+    "near_fore",
+    "far_fore",
+    "near_hind",
+    "far_hind"
+  ],
+  "ground_y": {
+    "near_fore": 28,
+    "far_fore": 26,
+    "near_hind": 28,
+    "far_hind": 26
+  },
+  "advance_touchdown_frames": {
+    "near_fore": 2,
+    "far_fore": 6,
+    "near_hind": 0,
+    "far_hind": 4
+  },
+  "charge_touchdown_frames": {
+    "near_fore": 2,
+    "far_fore": 1,
+    "near_hind": 5,
+    "far_hind": 4
+  },
+  "charge_suspension_frames": [
+    0,
+    7
+  ]
+}
