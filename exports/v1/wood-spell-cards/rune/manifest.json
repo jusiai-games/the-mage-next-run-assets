@@ -1,0 +1,35 @@
+{
+  "pathRoot": "exports/v1",
+  "sprite": "wood-spell-cards/rune/slate-rune.png",
+  "design": "석판 룬",
+  "sizePx": [
+    11,
+    11
+  ],
+  "cardSizePx": [
+    44,
+    64
+  ],
+  "originPx": [
+    3,
+    3
+  ],
+  "pivot": "top-left",
+  "valueArea": {
+    "rectXYWHPx": [
+      5,
+      5,
+      7,
+      7
+    ],
+    "centerPx": [
+      8,
+      8
+    ],
+    "note": "카드 기준 좌표. 룬 안쪽 어두운 면(x=5–11, y=5–11)의 중앙에 한 자리 숫자를 그린다."
+  },
+  "valueColor": "#EFD4A4",
+  "faceColor": "#31394A",
+  "filter": "Point",
+  "drawOrder": "카드 앞면과 주문 삽화 위, 숫자 아래"
+}

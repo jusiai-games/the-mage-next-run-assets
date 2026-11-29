@@ -48,6 +48,7 @@
 | spells-to-go-ui · `package/Reference/ui-tiles-12px.png` | Tiled 등에서 UI를 직접 조립할 때 쓰는 12px 타일 배열 |
 | [wood-spell-cards](v1/wood-spell-cards/README.md) · `Card{Fire,Lightning,Ice}.png`, `SlotEmpty.png`, `SlotFlash.png`, `Charge{Track,Fill}.png` | 손패·장착·전투 카드 원소별 앞면, 빈 장착 슬롯, 발동 강조, 충전 게이지 |
 | wood-spell-cards · [기본 주문 카드 삽화 5종](v1/wood-spell-cards/skill-art/basic/manifest.json) | 기본 전투 주문 다섯 장은 이 매핑의 art와 frame을 합성한다. 매직 미사일는 푸른 화살, 차지드 볼트는 큰 번개 조각과 두 작은 파편 삽화를 쓴다. |
+| wood-spell-cards · `rune/slate-rune.png` | 주문 카드 왼쪽 위 (3, 3)에 놓는 11×11px 석판 룬. 게임 UI가 안쪽 면 중앙에 한 자리 숫자를 그린다. [배치 정보](v1/wood-spell-cards/rune/manifest.json) |
 | wood-spell-cards · `sacrifice/embers-{mask,overlay}.png` | 선택한 카드를 희생할 때 카드와 글씨가 타들어 가는 마스크와 불씨 |
 | wood-spell-cards · `number-change/scan-{mask,overlay}.png` | 희생 후 다른 카드의 이전 숫자만 스캔해 지우는 마스크와 불티 |
 | [health-bars](v1/health-bars/README.md) · `hp-frame.png`, `hp-{fill,chip}.png`, `wizard-fill.png`, `shield-{fill,chip}.png` | 머리 위 24×6px 공용 프레임. 적색 몬스터 체력, 청록색 마법사 체력, 마법사 체력바 2px 위에 표시하는 연보라색 매직 실드 흡수량 |
