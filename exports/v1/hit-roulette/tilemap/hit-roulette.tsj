@@ -1,0 +1,15 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "tiledversion": "1.11.2",
+  "name": "hit-roulette",
+  "columns": 16,
+  "image": "hit-roulette-tiles.png",
+  "imagewidth": 128,
+  "imageheight": 400,
+  "margin": 0,
+  "spacing": 0,
+  "tilecount": 786,
+  "tilewidth": 8,
+  "tileheight": 8
+}

@@ -61,6 +61,7 @@
 | [wave-notices/rune-slot](v1/wave-notices/rune-slot/README.md) · `tilemap/rune-slot.tmj`, `sprites/*.png`, `icons/`, `motifs/` | 초원 웨이브 시작 때 효과 하나씩 공개하는 룬 슬롯. Tiled 조립 맵, 상태별 슬롯 스프라이트와 클래스별 24×24px 아이콘 |
 | [wave-notices/burst-platform](v1/wave-notices/burst-platform/README.md) · `tilemap/burst-platform.tmj`, `sprites/*.png` | 웨이브 준비 중 손패 위의 목표 합계 HUD. 합계가 일치하면 칩이 목표선에 맞물리고, 초과하면 발판이 기울며 칩이 내려간다. |
 | [앤티크 룰렛 외장](v1/hit-roulette/antique-cabinet/README.md) · `antique-cabinet.png` | 웨이브 준비 화면에서 숫자 릴과 레버 뒤에 놓는 130×85px 목재 외장. 룰렛과 함께 내려간다. |
+| [hit-roulette](v1/hit-roulette/README.md) · `tilemap/*.tmj`, `sprites/*.png` | 룰렛을 쓰는 웨이브 준비 화면. 고정 합계 숫자, 이동하는 썸, 숫자·주문 릴, 레버, 웨이브 시작 UI와 전투 중 유지되는 획득 카드 패널 |
 
 ## 검토 이미지와 제작 자료
 

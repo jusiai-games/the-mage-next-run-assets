@@ -1,0 +1,1014 @@
+{
+  "version": 1,
+  "viewportPx": [
+    160,
+    352
+  ],
+  "origin": "top-left",
+  "pixelsPerUnit": 32,
+  "filter": "Point",
+  "unity": {
+    "mesh": "FullRect",
+    "compression": "None",
+    "mipmaps": false
+  },
+  "tilemap": {
+    "map": "tilemap/hit-roulette.tmj",
+    "tileset": "tilemap/hit-roulette.tsj",
+    "tilePx": [
+      8,
+      8
+    ],
+    "states": {
+      "ready": "tilemap/ready.tmj",
+      "rolling": "tilemap/rolling.tmj",
+      "stopped": "tilemap/stopped.tmj",
+      "results": "tilemap/results.tmj",
+      "shutter-closed": "tilemap/shutter-closed.tmj",
+      "refreshed": "tilemap/refreshed.tmj",
+      "wave-start": "tilemap/wave-start.tmj",
+      "battle": "tilemap/battle.tmj"
+    },
+    "components": {
+      "sum-gauge": "tilemap/sum-gauge.tmj",
+      "reels": "tilemap/reels.tmj",
+      "lever": "tilemap/lever.tmj",
+      "wave-start-button": "tilemap/wave-start-button.tmj",
+      "acquired-cards": "tilemap/acquired-cards.tmj",
+      "wave-start-notice": "tilemap/wave-start-notice.tmj"
+    }
+  },
+  "layout": {
+    "reels": [
+      {
+        "id": "number",
+        "openClipPx": [
+          21,
+          213,
+          33,
+          42
+        ],
+        "narrowClipPx": [
+          21,
+          226,
+          33,
+          16
+        ],
+        "topShutterMaxPx": 21,
+        "bottomShutterMaxPx": 21,
+        "candidatePitchPx": 14,
+        "candidateCentersPx": [
+          [
+            37,
+            220
+          ],
+          [
+            37,
+            234
+          ],
+          [
+            37,
+            248
+          ]
+        ]
+      },
+      {
+        "id": "spell",
+        "openClipPx": [
+          59,
+          213,
+          42,
+          42
+        ],
+        "narrowClipPx": [
+          59,
+          226,
+          42,
+          16
+        ],
+        "topShutterMaxPx": 21,
+        "bottomShutterMaxPx": 21,
+        "candidatePitchPx": 14,
+        "candidateCentersPx": [
+          [
+            80,
+            220
+          ],
+          [
+            80,
+            234
+          ],
+          [
+            80,
+            248
+          ]
+        ]
+      }
+    ],
+    "gauge": {
+      "originPx": [
+        8,
+        160
+      ],
+      "frameSizePx": [
+        144,
+        39
+      ],
+      "sourceSizePx": [
+        144,
+        56
+      ],
+      "originalComponentOffsetYPx": -7,
+      "badgeSizePx": [
+        22,
+        13
+      ],
+      "sumBadgeCenterPx": [
+        44,
+        170
+      ],
+      "targetBadgeCenterPx": [
+        135,
+        170
+      ],
+      "numericTextOnly": true,
+      "usesOriginalTrackThumbPlatformAndVfx": true
+    },
+    "actions": {
+      "hit": {
+        "type": "pull-down",
+        "hitRectPx": [
+          120,
+          202,
+          39,
+          62
+        ],
+        "knobPathLocalPx": [
+          [
+            19,
+            14
+          ],
+          [
+            24,
+            22
+          ],
+          [
+            27,
+            32
+          ],
+          [
+            25,
+            43
+          ],
+          [
+            20,
+            52
+          ]
+        ],
+        "pivotLocalPx": [
+          10,
+          45
+        ],
+        "downwardThresholdPx": 28,
+        "trigger": "release after drag threshold",
+        "keyboardOrAssistiveActivation": true,
+        "accessibleLabelKo": "뽑기 레버"
+      },
+      "stand": {
+        "type": "tap",
+        "buttonRectPx": [
+          24,
+          271,
+          112,
+          26
+        ],
+        "iconCenterPx": [
+          49,
+          283
+        ],
+        "textCenterPx": [
+          92,
+          283
+        ],
+        "labelKo": "웨이브 시작",
+        "icon": "icon-stand",
+        "accessibleLabelKo": "웨이브 시작"
+      }
+    },
+    "waveStartNotice": {
+      "rectPx": [
+        26,
+        54,
+        108,
+        26
+      ],
+      "textCenterPx": [
+        80,
+        66
+      ],
+      "labelPatternKo": "웨이브 {wave} 시작"
+    },
+    "acquiredCards": {
+      "dockOriginPx": [
+        0,
+        303
+      ],
+      "clipRectPx": [
+        8,
+        306,
+        144,
+        42
+      ],
+      "cardSizePx": [
+        28,
+        38
+      ],
+      "firstCardCenterPx": [
+        23,
+        327
+      ],
+      "pitchXPx": 32,
+      "scroll": "horizontal",
+      "scrollToNewCard": true,
+      "showCardsDuringBattle": true,
+      "showDockDuringBattle": true
+    },
+    "planningClipRectPx": [
+      0,
+      156,
+      160,
+      147
+    ],
+    "drawOrder": [
+      "planning-backboard",
+      "gauge",
+      "housing-and-crest",
+      "start-button",
+      "lever",
+      "clipped-reels",
+      "shutters",
+      "stop-indicator",
+      "acquired-cards-dock",
+      "acquired-cards",
+      "result-transfers-and-text"
+    ]
+  },
+  "animation": {
+    "shutter": {
+      "closeForResetStartMs": 1320,
+      "closedMs": 1400,
+      "candidateSwapMs": 1450,
+      "openStartMs": 1520,
+      "openEndMs": 1720,
+      "clipHeightKeyframesPx": [
+        [
+          0,
+          42
+        ],
+        [
+          180,
+          16
+        ],
+        [
+          1320,
+          16
+        ],
+        [
+          1400,
+          0
+        ],
+        [
+          1520,
+          0
+        ],
+        [
+          1720,
+          42
+        ]
+      ],
+      "contact": {
+        "timeMs": 1400,
+        "frameMs": 30,
+        "sprites": [
+          "shutter-impact-00",
+          "shutter-impact-01",
+          "shutter-impact-02"
+        ],
+        "reelOffsetYPx": [
+          1,
+          -1,
+          0
+        ]
+      }
+    },
+    "spin": {
+      "startMs": 90,
+      "numberStopMs": 700,
+      "spellStopMs": 870,
+      "ease": "easeOutCubic"
+    },
+    "transfer": {
+      "number": {
+        "startMs": 940,
+        "commitMs": 1140,
+        "fromPx": [
+          37,
+          234
+        ],
+        "toPx": [
+          44,
+          170
+        ],
+        "thumbTravelMs": 160
+      },
+      "spell": {
+        "startMs": 990,
+        "unfoldMs": 1070,
+        "commitMs": 1250,
+        "fromPx": [
+          80,
+          234
+        ],
+        "demoToPx": [
+          87,
+          327
+        ],
+        "pathSideOffsetPx": 31
+      }
+    },
+    "planningPanel": {
+      "collapseMs": 240,
+      "collapseEase": "easeInQuad",
+      "expandMs": 280,
+      "expandEase": "easeOutQuad",
+      "translationYPx": 147,
+      "clipAtScreenYPx": 303,
+      "collapseTrigger": "stand",
+      "expandTrigger": "waveEnd",
+      "acceptInput": "fully expanded"
+    },
+    "lever": {
+      "returnMs": 120,
+      "pullFrameCount": 5,
+      "returnWithoutRollIfCanceled": true
+    },
+    "waveStartNotice": {
+      "trigger": "planning collapse complete",
+      "durationMs": 660,
+      "enterMs": 100,
+      "enterFromYPx": -8
+    },
+    "hitInputLockMs": [
+      0,
+      1720
+    ]
+  },
+  "sources": {
+    "gauge": "../wave-notices/burst-platform/manifest.json",
+    "orderArt": "../wood-spell-cards/skill-art/basic/manifest.json"
+  },
+  "example": {
+    "candidates": [
+      {
+        "numbers": [
+          1,
+          2,
+          5
+        ],
+        "spellIds": [
+          "fire-bolt",
+          "ice-bolt",
+          "magic-shield"
+        ]
+      },
+      {
+        "numbers": [
+          3,
+          4,
+          6
+        ],
+        "spellIds": [
+          "charged-bolt",
+          "magic-bolt",
+          "ice-bolt"
+        ]
+      },
+      {
+        "numbers": [
+          2,
+          5,
+          7
+        ],
+        "spellIds": [
+          "fire-bolt",
+          "magic-shield",
+          "charged-bolt"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "number": 5,
+        "spellId": "magic-shield"
+      },
+      {
+        "number": 3,
+        "spellId": "magic-bolt"
+      }
+    ],
+    "sumBefore": 5,
+    "target": 10
+  },
+  "sprites": {
+    "planning-backboard": {
+      "file": "sprites/planning-backboard.png",
+      "sizePx": [
+        160,
+        147
+      ],
+      "originPx": [
+        0,
+        156
+      ]
+    },
+    "gauge-frame-compact": {
+      "file": "sprites/gauge-frame-compact.png",
+      "sizePx": [
+        144,
+        39
+      ],
+      "originPx": [
+        8,
+        160
+      ]
+    },
+    "gauge-track": {
+      "file": "sprites/gauge-track.png",
+      "sizePx": [
+        128,
+        18
+      ],
+      "originPx": null
+    },
+    "gauge-fill": {
+      "file": "sprites/gauge-fill.png",
+      "sizePx": [
+        1,
+        3
+      ],
+      "originPx": null
+    },
+    "gauge-goal": {
+      "file": "sprites/gauge-goal.png",
+      "sizePx": [
+        8,
+        20
+      ],
+      "originPx": null
+    },
+    "gauge-goal-exact": {
+      "file": "sprites/gauge-goal-exact.png",
+      "sizePx": [
+        8,
+        20
+      ],
+      "originPx": null
+    },
+    "gauge-thumb-travel": {
+      "file": "sprites/gauge-thumb-travel.png",
+      "sizePx": [
+        16,
+        12
+      ],
+      "originPx": null
+    },
+    "gauge-thumb-exact": {
+      "file": "sprites/gauge-thumb-exact.png",
+      "sizePx": [
+        16,
+        12
+      ],
+      "originPx": null
+    },
+    "gauge-thumb-burst": {
+      "file": "sprites/gauge-thumb-burst.png",
+      "sizePx": [
+        16,
+        12
+      ],
+      "originPx": null
+    },
+    "gauge-platform-closed": {
+      "file": "sprites/gauge-platform-closed.png",
+      "sizePx": [
+        28,
+        16
+      ],
+      "originPx": null
+    },
+    "gauge-platform-tilt-1": {
+      "file": "sprites/gauge-platform-tilt-1.png",
+      "sizePx": [
+        28,
+        16
+      ],
+      "originPx": null
+    },
+    "gauge-platform-tilt-2": {
+      "file": "sprites/gauge-platform-tilt-2.png",
+      "sizePx": [
+        28,
+        16
+      ],
+      "originPx": null
+    },
+    "gauge-platform-tilt-3": {
+      "file": "sprites/gauge-platform-tilt-3.png",
+      "sizePx": [
+        28,
+        16
+      ],
+      "originPx": null
+    },
+    "gauge-platform-open": {
+      "file": "sprites/gauge-platform-open.png",
+      "sizePx": [
+        28,
+        16
+      ],
+      "originPx": null
+    },
+    "gauge-exact-00": {
+      "file": "sprites/gauge-exact-00.png",
+      "sizePx": [
+        32,
+        24
+      ],
+      "originPx": null
+    },
+    "gauge-exact-01": {
+      "file": "sprites/gauge-exact-01.png",
+      "sizePx": [
+        32,
+        24
+      ],
+      "originPx": null
+    },
+    "gauge-exact-02": {
+      "file": "sprites/gauge-exact-02.png",
+      "sizePx": [
+        32,
+        24
+      ],
+      "originPx": null
+    },
+    "gauge-exact-03": {
+      "file": "sprites/gauge-exact-03.png",
+      "sizePx": [
+        32,
+        24
+      ],
+      "originPx": null
+    },
+    "gauge-exact-04": {
+      "file": "sprites/gauge-exact-04.png",
+      "sizePx": [
+        32,
+        24
+      ],
+      "originPx": null
+    },
+    "gauge-burst-00": {
+      "file": "sprites/gauge-burst-00.png",
+      "sizePx": [
+        32,
+        24
+      ],
+      "originPx": null
+    },
+    "gauge-burst-01": {
+      "file": "sprites/gauge-burst-01.png",
+      "sizePx": [
+        32,
+        24
+      ],
+      "originPx": null
+    },
+    "gauge-burst-02": {
+      "file": "sprites/gauge-burst-02.png",
+      "sizePx": [
+        32,
+        24
+      ],
+      "originPx": null
+    },
+    "gauge-burst-03": {
+      "file": "sprites/gauge-burst-03.png",
+      "sizePx": [
+        32,
+        24
+      ],
+      "originPx": null
+    },
+    "gauge-burst-04": {
+      "file": "sprites/gauge-burst-04.png",
+      "sizePx": [
+        32,
+        24
+      ],
+      "originPx": null
+    },
+    "drum-housing": {
+      "file": "sprites/drum-housing.png",
+      "sizePx": [
+        106,
+        62
+      ],
+      "originPx": [
+        8,
+        204
+      ]
+    },
+    "drum-crest": {
+      "file": "sprites/drum-crest.png",
+      "sizePx": [
+        54,
+        14
+      ],
+      "originPx": [
+        34,
+        200
+      ]
+    },
+    "number-chip": {
+      "file": "sprites/number-chip.png",
+      "sizePx": [
+        22,
+        12
+      ],
+      "originPx": null
+    },
+    "stop-indicator": {
+      "file": "sprites/stop-indicator.png",
+      "sizePx": [
+        104,
+        18
+      ],
+      "originPx": [
+        10,
+        225
+      ]
+    },
+    "lever-base": {
+      "file": "sprites/lever-base.png",
+      "sizePx": [
+        39,
+        62
+      ],
+      "originPx": [
+        120,
+        202
+      ]
+    },
+    "lever-arm-00": {
+      "file": "sprites/lever-arm-00.png",
+      "sizePx": [
+        39,
+        62
+      ],
+      "originPx": [
+        120,
+        202
+      ]
+    },
+    "lever-arm-01": {
+      "file": "sprites/lever-arm-01.png",
+      "sizePx": [
+        39,
+        62
+      ],
+      "originPx": [
+        120,
+        202
+      ]
+    },
+    "lever-arm-02": {
+      "file": "sprites/lever-arm-02.png",
+      "sizePx": [
+        39,
+        62
+      ],
+      "originPx": [
+        120,
+        202
+      ]
+    },
+    "lever-arm-03": {
+      "file": "sprites/lever-arm-03.png",
+      "sizePx": [
+        39,
+        62
+      ],
+      "originPx": [
+        120,
+        202
+      ]
+    },
+    "lever-arm-04": {
+      "file": "sprites/lever-arm-04.png",
+      "sizePx": [
+        39,
+        62
+      ],
+      "originPx": [
+        120,
+        202
+      ]
+    },
+    "lever-arm-disabled": {
+      "file": "sprites/lever-arm-disabled.png",
+      "sizePx": [
+        39,
+        62
+      ],
+      "originPx": [
+        120,
+        202
+      ]
+    },
+    "acquired-cards-dock": {
+      "file": "sprites/acquired-cards-dock.png",
+      "sizePx": [
+        160,
+        49
+      ],
+      "originPx": [
+        0,
+        303
+      ]
+    },
+    "button-normal": {
+      "file": "sprites/button-normal.png",
+      "sizePx": [
+        112,
+        26
+      ],
+      "originPx": null
+    },
+    "button-highlighted": {
+      "file": "sprites/button-highlighted.png",
+      "sizePx": [
+        112,
+        26
+      ],
+      "originPx": null
+    },
+    "button-pressed": {
+      "file": "sprites/button-pressed.png",
+      "sizePx": [
+        112,
+        26
+      ],
+      "originPx": null
+    },
+    "button-disabled": {
+      "file": "sprites/button-disabled.png",
+      "sizePx": [
+        112,
+        26
+      ],
+      "originPx": null
+    },
+    "icon-stand": {
+      "file": "sprites/icon-stand.png",
+      "sizePx": [
+        13,
+        15
+      ],
+      "originPx": null
+    },
+    "icon-stand-disabled": {
+      "file": "sprites/icon-stand-disabled.png",
+      "sizePx": [
+        13,
+        15
+      ],
+      "originPx": null
+    },
+    "wave-start-notice": {
+      "file": "sprites/wave-start-notice.png",
+      "sizePx": [
+        108,
+        26
+      ],
+      "originPx": [
+        26,
+        54
+      ]
+    },
+    "card-fire-bolt": {
+      "file": "sprites/card-fire-bolt.png",
+      "sizePx": [
+        28,
+        38
+      ],
+      "originPx": null
+    },
+    "card-ice-bolt": {
+      "file": "sprites/card-ice-bolt.png",
+      "sizePx": [
+        28,
+        38
+      ],
+      "originPx": null
+    },
+    "card-charged-bolt": {
+      "file": "sprites/card-charged-bolt.png",
+      "sizePx": [
+        28,
+        38
+      ],
+      "originPx": null
+    },
+    "card-magic-bolt": {
+      "file": "sprites/card-magic-bolt.png",
+      "sizePx": [
+        28,
+        38
+      ],
+      "originPx": null
+    },
+    "card-magic-shield": {
+      "file": "sprites/card-magic-shield.png",
+      "sizePx": [
+        28,
+        38
+      ],
+      "originPx": null
+    },
+    "reel-fire-bolt": {
+      "file": "sprites/reel-fire-bolt.png",
+      "sizePx": [
+        16,
+        12
+      ],
+      "originPx": null
+    },
+    "reel-ice-bolt": {
+      "file": "sprites/reel-ice-bolt.png",
+      "sizePx": [
+        13,
+        12
+      ],
+      "originPx": null
+    },
+    "reel-charged-bolt": {
+      "file": "sprites/reel-charged-bolt.png",
+      "sizePx": [
+        13,
+        12
+      ],
+      "originPx": null
+    },
+    "reel-magic-bolt": {
+      "file": "sprites/reel-magic-bolt.png",
+      "sizePx": [
+        15,
+        12
+      ],
+      "originPx": null
+    },
+    "reel-magic-shield": {
+      "file": "sprites/reel-magic-shield.png",
+      "sizePx": [
+        13,
+        12
+      ],
+      "originPx": null
+    },
+    "reel-cell-number": {
+      "file": "sprites/reel-cell-number.png",
+      "sizePx": [
+        33,
+        14
+      ],
+      "originPx": null
+    },
+    "shutter-number-top": {
+      "file": "sprites/shutter-number-top.png",
+      "sizePx": [
+        33,
+        21
+      ],
+      "originPx": null
+    },
+    "shutter-number-bottom": {
+      "file": "sprites/shutter-number-bottom.png",
+      "sizePx": [
+        33,
+        21
+      ],
+      "originPx": null
+    },
+    "reel-cell-spell": {
+      "file": "sprites/reel-cell-spell.png",
+      "sizePx": [
+        42,
+        14
+      ],
+      "originPx": null
+    },
+    "shutter-spell-top": {
+      "file": "sprites/shutter-spell-top.png",
+      "sizePx": [
+        42,
+        21
+      ],
+      "originPx": null
+    },
+    "shutter-spell-bottom": {
+      "file": "sprites/shutter-spell-bottom.png",
+      "sizePx": [
+        42,
+        21
+      ],
+      "originPx": null
+    },
+    "shutter-impact-00": {
+      "file": "sprites/shutter-impact-00.png",
+      "sizePx": [
+        104,
+        22
+      ],
+      "originPx": [
+        10,
+        224
+      ]
+    },
+    "shutter-impact-01": {
+      "file": "sprites/shutter-impact-01.png",
+      "sizePx": [
+        104,
+        22
+      ],
+      "originPx": [
+        10,
+        224
+      ]
+    },
+    "shutter-impact-02": {
+      "file": "sprites/shutter-impact-02.png",
+      "sizePx": [
+        104,
+        22
+      ],
+      "originPx": [
+        10,
+        224
+      ]
+    },
+    "gauge-badge-sum": {
+      "file": "sprites/gauge-badge-sum.png",
+      "sizePx": [
+        22,
+        13
+      ],
+      "originPx": null
+    },
+    "gauge-badge-target": {
+      "file": "sprites/gauge-badge-target.png",
+      "sizePx": [
+        22,
+        13
+      ],
+      "originPx": null
+    },
+    "gauge-badge-exact": {
+      "file": "sprites/gauge-badge-exact.png",
+      "sizePx": [
+        22,
+        13
+      ],
+      "originPx": null
+    },
+    "gauge-badge-over": {
+      "file": "sprites/gauge-badge-over.png",
+      "sizePx": [
+        22,
+        13
+      ],
+      "originPx": null
+    },
+    "gauge-target-link": {
+      "file": "sprites/gauge-target-link.png",
+      "sizePx": [
+        18,
+        7
+      ],
+      "originPx": [
+        118,
+        170
+      ]
+    }
+  }
+}
