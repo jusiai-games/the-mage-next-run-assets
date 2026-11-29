@@ -1532,6 +1532,247 @@
           "loop": false
         }
       }
+    },
+    "hobgoblin-warlord": {
+      "label": "홉고블린 전쟁대장",
+      "frame_size": [
+        64,
+        64
+      ],
+      "logical_pixel_grid": [
+        64,
+        64
+      ],
+      "pivot_top_left": [
+        32,
+        56
+      ],
+      "body_scale_baked": 2,
+      "shadow_display_scale": 2,
+      "palette": {
+        "outline_hex": "#2C2426",
+        "allowed_hex": [
+          "#211F23",
+          "#2C2426",
+          "#2F3137",
+          "#3B2925",
+          "#484C55",
+          "#493231",
+          "#54372D",
+          "#613A32",
+          "#646771",
+          "#674F35",
+          "#75443A",
+          "#894439",
+          "#898986",
+          "#936B48",
+          "#A35647",
+          "#A75E49",
+          "#ACA89B",
+          "#C87859",
+          "#CE8964"
+        ]
+      },
+      "skeleton": "hobgoblin-warlord/skeleton-poses.json",
+      "clips": {
+        "idle": {
+          "sheet": "hobgoblin-warlord/hobgoblin_warlord_idle.png",
+          "slicing": "hobgoblin-warlord/hobgoblin_warlord_idle.sprite.json",
+          "duration_ms": [
+            230,
+            240,
+            220
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "hobgoblin-warlord/hobgoblin_warlord_advance.png",
+          "slicing": "hobgoblin-warlord/hobgoblin_warlord_advance.sprite.json",
+          "duration_ms": [
+            70,
+            60,
+            70,
+            70,
+            70,
+            60,
+            70,
+            70
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "hobgoblin-warlord/hobgoblin_warlord_charge.png",
+          "slicing": "hobgoblin-warlord/hobgoblin_warlord_charge.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25,
+            30,
+            30,
+            30,
+            25
+          ],
+          "loop": true
+        },
+        "attack": {
+          "sheet": "hobgoblin-warlord/hobgoblin_warlord_attack.png",
+          "slicing": "hobgoblin-warlord/hobgoblin_warlord_attack.sprite.json",
+          "duration_ms": [
+            65,
+            105,
+            105,
+            80,
+            85,
+            70
+          ],
+          "loop": false
+        },
+        "hurt": {
+          "sheet": "hobgoblin-warlord/hobgoblin_warlord_hurt.png",
+          "slicing": "hobgoblin-warlord/hobgoblin_warlord_hurt.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "hobgoblin-warlord/hobgoblin_warlord_dead.png",
+          "slicing": "hobgoblin-warlord/hobgoblin_warlord_dead.sprite.json",
+          "duration_ms": [
+            30,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        }
+      }
+    },
+    "goblin-elder": {
+      "label": "고블린 족장",
+      "frame_size": [
+        64,
+        64
+      ],
+      "logical_pixel_grid": [
+        64,
+        64
+      ],
+      "pivot_top_left": [
+        32,
+        56
+      ],
+      "body_scale_baked": 2,
+      "shadow_display_scale": 2,
+      "palette": {
+        "outline_hex": "#27262C",
+        "allowed_hex": [
+          "#27262C",
+          "#352C42",
+          "#382926",
+          "#424C51",
+          "#465238",
+          "#523C2F",
+          "#57405A",
+          "#627172",
+          "#687955",
+          "#6A503C",
+          "#775872",
+          "#909C96",
+          "#926943",
+          "#929E6B",
+          "#99768A",
+          "#B68C5E",
+          "#B8BA86",
+          "#BFC5AB",
+          "#D2A661",
+          "#E5DABD",
+          "#F1C46F",
+          "#FFE1A0"
+        ]
+      },
+      "skeleton": "goblin-elder/skeleton-poses.json",
+      "clips": {
+        "idle": {
+          "sheet": "goblin-elder/goblin_elder_idle.png",
+          "slicing": "goblin-elder/goblin_elder_idle.sprite.json",
+          "duration_ms": [
+            230,
+            240,
+            220
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "goblin-elder/goblin_elder_advance.png",
+          "slicing": "goblin-elder/goblin_elder_advance.sprite.json",
+          "duration_ms": [
+            70,
+            60,
+            70,
+            70,
+            70,
+            60,
+            70,
+            70
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "goblin-elder/goblin_elder_charge.png",
+          "slicing": "goblin-elder/goblin_elder_charge.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25,
+            30,
+            30,
+            30,
+            25
+          ],
+          "loop": true
+        },
+        "attack": {
+          "sheet": "goblin-elder/goblin_elder_attack.png",
+          "slicing": "goblin-elder/goblin_elder_attack.sprite.json",
+          "duration_ms": [
+            65,
+            105,
+            105,
+            80,
+            85,
+            70
+          ],
+          "loop": false
+        },
+        "hurt": {
+          "sheet": "goblin-elder/goblin_elder_hurt.png",
+          "slicing": "goblin-elder/goblin_elder_hurt.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "goblin-elder/goblin_elder_dead.png",
+          "slicing": "goblin-elder/goblin_elder_dead.sprite.json",
+          "duration_ms": [
+            30,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        }
+      }
     }
   }
 }

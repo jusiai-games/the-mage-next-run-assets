@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 256,
+  "height": 64,
+  "cell": 64,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "45ec2e805054c560608c88d2261693a9de9cc4b3ff8925098bcaecee077d8c77",
+  "sprites": [
+    {
+      "name": "goblin_elder_dead_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "goblin_elder_dead_left_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "goblin_elder_dead_left_02",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "goblin_elder_dead_left_03",
+      "x": 192,
+      "y": 0
+    }
+  ]
+}

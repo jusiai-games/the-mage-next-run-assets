@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 192,
+  "height": 64,
+  "cell": 64,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "8d8d30a6005c981e7e7aaba877d866c334da5a6f17610d6a4d9d7863218fdf06",
+  "sprites": [
+    {
+      "name": "hobgoblin_warlord_idle_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_idle_left_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_idle_left_02",
+      "x": 128,
+      "y": 0
+    }
+  ]
+}

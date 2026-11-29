@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 256,
+  "height": 64,
+  "cell": 64,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "0f35fa453d907fce542572fc0657e5c09f210dc1db297ae34738c7a5cec8b71e",
+  "sprites": [
+    {
+      "name": "hobgoblin_warlord_hurt_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_hurt_left_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_hurt_left_02",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_hurt_left_03",
+      "x": 192,
+      "y": 0
+    }
+  ]
+}

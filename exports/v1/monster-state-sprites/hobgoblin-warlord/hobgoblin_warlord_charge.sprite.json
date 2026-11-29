@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 512,
+  "height": 64,
+  "cell": 64,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "0d736eb69e6ce0dcaae005d11d0453a3edd582d4fb87261d39e684ab29c6a28d",
+  "sprites": [
+    {
+      "name": "hobgoblin_warlord_charge_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_charge_left_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_charge_left_02",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_charge_left_03",
+      "x": 192,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_charge_left_04",
+      "x": 256,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_charge_left_05",
+      "x": 320,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_charge_left_06",
+      "x": 384,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_charge_left_07",
+      "x": 448,
+      "y": 0
+    }
+  ]
+}

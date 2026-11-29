@@ -1,0 +1,3658 @@
+{
+  "version": 1,
+  "cellPx": [
+    64,
+    64
+  ],
+  "pivotTopLeftPx": [
+    32,
+    56
+  ],
+  "facing": "front_left",
+  "groundY": 56,
+  "reference": "../../wizard/body-motion/skeleton-poses.json",
+  "referenceSha256": "740948d16ac934b13e0de8011118ad4b0e7102a2550b17e46d7c553dce08073d",
+  "parentJoints": {
+    "pelvis": null,
+    "chest": "pelvis",
+    "neck": "chest",
+    "head": "neck",
+    "foreShoulder": "chest",
+    "foreElbow": "foreShoulder",
+    "foreHand": "foreElbow",
+    "backShoulder": "chest",
+    "backElbow": "backShoulder",
+    "backHand": "backElbow",
+    "nearHip": "pelvis",
+    "nearKnee": "nearHip",
+    "nearAnkle": "nearKnee",
+    "nearToe": "nearAnkle",
+    "farHip": "pelvis",
+    "farKnee": "farHip",
+    "farAnkle": "farKnee",
+    "farToe": "farAnkle",
+    "weaponTip": "foreHand",
+    "weaponHeel": "foreHand",
+    "clothBase": "backShoulder",
+    "clothTip": "clothBase"
+  },
+  "bindJoints": {
+    "pelvis": [
+      36,
+      44
+    ],
+    "chest": [
+      35,
+      33
+    ],
+    "neck": [
+      32,
+      27
+    ],
+    "head": [
+      29,
+      22
+    ],
+    "foreShoulder": [
+      25,
+      33
+    ],
+    "foreElbow": [
+      21,
+      39
+    ],
+    "foreHand": [
+      26,
+      44
+    ],
+    "backShoulder": [
+      48,
+      33
+    ],
+    "backElbow": [
+      53,
+      37
+    ],
+    "backHand": [
+      44,
+      41
+    ],
+    "nearHip": [
+      31,
+      45
+    ],
+    "nearKnee": [
+      30,
+      49
+    ],
+    "nearAnkle": [
+      28,
+      53
+    ],
+    "nearToe": [
+      25,
+      55
+    ],
+    "farHip": [
+      41,
+      45
+    ],
+    "farKnee": [
+      46,
+      49
+    ],
+    "farAnkle": [
+      47,
+      53
+    ],
+    "farToe": [
+      43,
+      55
+    ],
+    "weaponTip": [
+      12,
+      47
+    ],
+    "weaponHeel": [
+      13,
+      54
+    ],
+    "clothBase": [
+      39,
+      26
+    ],
+    "clothTip": [
+      46,
+      5
+    ]
+  },
+  "layerBones": {
+    "banner": [
+      "clothBase",
+      "clothTip"
+    ],
+    "farThigh": [
+      "farHip",
+      "farKnee"
+    ],
+    "farShin": [
+      "farKnee",
+      "farAnkle"
+    ],
+    "farBoot": [
+      "farAnkle",
+      "farToe"
+    ],
+    "backUpper": [
+      "backShoulder",
+      "backElbow"
+    ],
+    "backLower": [
+      "backElbow",
+      "backHand"
+    ],
+    "torso": [
+      "pelvis",
+      "chest"
+    ],
+    "nearThigh": [
+      "nearHip",
+      "nearKnee"
+    ],
+    "nearShin": [
+      "nearKnee",
+      "nearAnkle"
+    ],
+    "nearBoot": [
+      "nearAnkle",
+      "nearToe"
+    ],
+    "foreUpper": [
+      "foreShoulder",
+      "foreElbow"
+    ],
+    "foreLower": [
+      "foreElbow",
+      "foreHand"
+    ],
+    "head": [
+      "neck",
+      "head"
+    ],
+    "weapon": [
+      "foreHand",
+      "weaponTip"
+    ],
+    "backPalm": [
+      "backHand",
+      "backElbow"
+    ],
+    "forePalm": [
+      "foreHand",
+      "foreElbow"
+    ]
+  },
+  "attackContact": {
+    "sprite": "hobgoblin_warlord_attack_left_03",
+    "startMs": 275,
+    "joint": "weaponTip",
+    "tipTopLeftPx": [
+      9.802,
+      47.458
+    ],
+    "kind": "hammer_contact"
+  },
+  "states": {
+    "idle": {
+      "referenceState": "Idle",
+      "loop": true,
+      "frames": [
+        {
+          "sprite": "hobgoblin_warlord_idle_left_00",
+          "startMs": 0,
+          "durationMs": 230,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              36,
+              44
+            ],
+            "chest": [
+              35,
+              33
+            ],
+            "neck": [
+              32,
+              27
+            ],
+            "head": [
+              29,
+              22
+            ],
+            "foreShoulder": [
+              25,
+              33
+            ],
+            "foreElbow": [
+              21,
+              39
+            ],
+            "foreHand": [
+              26,
+              44
+            ],
+            "backShoulder": [
+              48,
+              33
+            ],
+            "backElbow": [
+              53,
+              37
+            ],
+            "backHand": [
+              44,
+              41
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              12,
+              47
+            ],
+            "weaponHeel": [
+              13,
+              54
+            ],
+            "clothBase": [
+              39,
+              26
+            ],
+            "clothTip": [
+              46,
+              5
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_idle_left_01",
+          "startMs": 230,
+          "durationMs": 240,
+          "referencePhase": 0.42,
+          "joints": {
+            "pelvis": [
+              36.0,
+              44.0
+            ],
+            "chest": [
+              35,
+              32.15
+            ],
+            "neck": [
+              32,
+              26.15
+            ],
+            "head": [
+              29,
+              21.15
+            ],
+            "foreShoulder": [
+              25,
+              32.15
+            ],
+            "foreElbow": [
+              21.0,
+              39.0
+            ],
+            "foreHand": [
+              26,
+              44.0
+            ],
+            "backShoulder": [
+              48,
+              32.15
+            ],
+            "backElbow": [
+              49.0,
+              37.575
+            ],
+            "backHand": [
+              44.0,
+              41.0
+            ],
+            "nearHip": [
+              31.0,
+              45.0
+            ],
+            "nearKnee": [
+              30.0,
+              49.0
+            ],
+            "nearAnkle": [
+              28.0,
+              53.0
+            ],
+            "nearToe": [
+              25.0,
+              55.0
+            ],
+            "farHip": [
+              41.0,
+              45.0
+            ],
+            "farKnee": [
+              46.0,
+              49.0
+            ],
+            "farAnkle": [
+              47.0,
+              53.0
+            ],
+            "farToe": [
+              43.0,
+              55.0
+            ],
+            "weaponTip": [
+              12.0,
+              47.0
+            ],
+            "weaponHeel": [
+              13.0,
+              54.0
+            ],
+            "clothBase": [
+              39,
+              25.15
+            ],
+            "clothTip": [
+              46.504,
+              4.325
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_idle_left_02",
+          "startMs": 470,
+          "durationMs": 220,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              36,
+              44
+            ],
+            "chest": [
+              35,
+              33
+            ],
+            "neck": [
+              32,
+              27
+            ],
+            "head": [
+              29,
+              22
+            ],
+            "foreShoulder": [
+              25,
+              33
+            ],
+            "foreElbow": [
+              21,
+              39
+            ],
+            "foreHand": [
+              26,
+              44
+            ],
+            "backShoulder": [
+              48,
+              33
+            ],
+            "backElbow": [
+              53,
+              37
+            ],
+            "backHand": [
+              44,
+              41
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              12,
+              47
+            ],
+            "weaponHeel": [
+              13,
+              54
+            ],
+            "clothBase": [
+              39,
+              26
+            ],
+            "clothTip": [
+              46,
+              5
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        }
+      ]
+    },
+    "advance": {
+      "referenceState": "Walk",
+      "loop": true,
+      "frames": [
+        {
+          "sprite": "hobgoblin_warlord_advance_left_00",
+          "startMs": 0,
+          "durationMs": 70,
+          "referencePhase": 0.0,
+          "joints": {
+            "pelvis": [
+              36,
+              44
+            ],
+            "chest": [
+              35,
+              33
+            ],
+            "neck": [
+              32,
+              27
+            ],
+            "head": [
+              29,
+              22
+            ],
+            "foreShoulder": [
+              25,
+              33
+            ],
+            "foreElbow": [
+              21,
+              39
+            ],
+            "foreHand": [
+              26,
+              44
+            ],
+            "backShoulder": [
+              48,
+              33
+            ],
+            "backElbow": [
+              53,
+              37
+            ],
+            "backHand": [
+              44,
+              41
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              12,
+              47
+            ],
+            "weaponHeel": [
+              13,
+              54
+            ],
+            "clothBase": [
+              39,
+              26
+            ],
+            "clothTip": [
+              46,
+              5
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_advance_left_01",
+          "startMs": 70,
+          "durationMs": 60,
+          "referencePhase": 0.1296,
+          "joints": {
+            "pelvis": [
+              36.0,
+              45.0
+            ],
+            "chest": [
+              35.0,
+              34.0
+            ],
+            "neck": [
+              32.0,
+              28.0
+            ],
+            "head": [
+              29.0,
+              23.0
+            ],
+            "foreShoulder": [
+              25.0,
+              34.0
+            ],
+            "foreElbow": [
+              21.0,
+              40.0
+            ],
+            "foreHand": [
+              24.545,
+              43.924
+            ],
+            "backShoulder": [
+              48.0,
+              34.0
+            ],
+            "backElbow": [
+              48.374,
+              39.319
+            ],
+            "backHand": [
+              42.748,
+              42.637
+            ],
+            "nearHip": [
+              31.0,
+              46.0
+            ],
+            "nearKnee": [
+              27.703,
+              50.5
+            ],
+            "nearAnkle": [
+              29.606,
+              53.0
+            ],
+            "nearToe": [
+              27.206,
+              55
+            ],
+            "farHip": [
+              41.675,
+              46.0
+            ],
+            "farKnee": [
+              41.415,
+              49.412
+            ],
+            "farAnkle": [
+              48.356,
+              50.824
+            ],
+            "farToe": [
+              45.956,
+              52.824
+            ],
+            "weaponTip": [
+              10.325,
+              45.589
+            ],
+            "weaponHeel": [
+              10.659,
+              52.652
+            ],
+            "clothBase": [
+              39.0,
+              27.0
+            ],
+            "clothTip": [
+              46.759,
+              6.268
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_advance_left_02",
+          "startMs": 130,
+          "durationMs": 70,
+          "referencePhase": 0.2407,
+          "joints": {
+            "pelvis": [
+              36.0,
+              44.758
+            ],
+            "chest": [
+              35.0,
+              33.758
+            ],
+            "neck": [
+              32.0,
+              27.758
+            ],
+            "head": [
+              29.0,
+              22.758
+            ],
+            "foreShoulder": [
+              25.0,
+              33.758
+            ],
+            "foreElbow": [
+              21.0,
+              39.758
+            ],
+            "foreHand": [
+              24.003,
+              42.709
+            ],
+            "backShoulder": [
+              48.0,
+              33.758
+            ],
+            "backElbow": [
+              48.12,
+              38.911
+            ],
+            "backHand": [
+              42.24,
+              42.064
+            ],
+            "nearHip": [
+              31.0,
+              45.758
+            ],
+            "nearKnee": [
+              28.129,
+              50.379
+            ],
+            "nearAnkle": [
+              30.457,
+              53.0
+            ],
+            "nearToe": [
+              28.057,
+              55
+            ],
+            "farHip": [
+              41.675,
+              45.758
+            ],
+            "farKnee": [
+              40.855,
+              49.129
+            ],
+            "farAnkle": [
+              47.235,
+              50.5
+            ],
+            "farToe": [
+              44.835,
+              52.5
+            ],
+            "weaponTip": [
+              9.733,
+              43.872
+            ],
+            "weaponHeel": [
+              9.819,
+              50.942
+            ],
+            "clothBase": [
+              39.0,
+              26.758
+            ],
+            "clothTip": [
+              47.039,
+              6.134
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              26,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_advance_left_03",
+          "startMs": 200,
+          "durationMs": 70,
+          "referencePhase": 0.3704,
+          "joints": {
+            "pelvis": [
+              36.0,
+              44.0
+            ],
+            "chest": [
+              35.0,
+              33.0
+            ],
+            "neck": [
+              32.0,
+              27.0
+            ],
+            "head": [
+              29.0,
+              22.0
+            ],
+            "foreShoulder": [
+              25.0,
+              33.0
+            ],
+            "foreElbow": [
+              21.0,
+              39.0
+            ],
+            "foreHand": [
+              24.545,
+              43.924
+            ],
+            "backShoulder": [
+              48.0,
+              33.0
+            ],
+            "backElbow": [
+              48.374,
+              38.819
+            ],
+            "backHand": [
+              42.748,
+              42.637
+            ],
+            "nearHip": [
+              31.0,
+              45.0
+            ],
+            "nearKnee": [
+              28.744,
+              50.0
+            ],
+            "nearAnkle": [
+              31.689,
+              53.0
+            ],
+            "nearToe": [
+              29.289,
+              55
+            ],
+            "farHip": [
+              41.675,
+              45.0
+            ],
+            "farKnee": [
+              39.721,
+              49.074
+            ],
+            "farAnkle": [
+              44.967,
+              51.148
+            ],
+            "farToe": [
+              42.567,
+              53.148
+            ],
+            "weaponTip": [
+              10.325,
+              45.589
+            ],
+            "weaponHeel": [
+              10.659,
+              52.652
+            ],
+            "clothBase": [
+              39.0,
+              26.0
+            ],
+            "clothTip": [
+              46.759,
+              5.268
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              28,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_advance_left_04",
+          "startMs": 270,
+          "durationMs": 70,
+          "referencePhase": 0.5,
+          "joints": {
+            "pelvis": [
+              36.0,
+              44.0
+            ],
+            "chest": [
+              35.0,
+              33.0
+            ],
+            "neck": [
+              32.0,
+              27.0
+            ],
+            "head": [
+              29.0,
+              22.0
+            ],
+            "foreShoulder": [
+              25.0,
+              33.0
+            ],
+            "foreElbow": [
+              21.0,
+              39.0
+            ],
+            "foreHand": [
+              26.0,
+              44.0
+            ],
+            "backShoulder": [
+              48.0,
+              33.0
+            ],
+            "backElbow": [
+              49.0,
+              38.0
+            ],
+            "backHand": [
+              44.0,
+              41.0
+            ],
+            "nearHip": [
+              31.0,
+              45.0
+            ],
+            "nearKnee": [
+              28.3,
+              49.25
+            ],
+            "nearAnkle": [
+              32.8,
+              51.5
+            ],
+            "nearToe": [
+              30.4,
+              53.5
+            ],
+            "farHip": [
+              41.675,
+              45.0
+            ],
+            "farKnee": [
+              39.887,
+              50.0
+            ],
+            "farAnkle": [
+              43.3,
+              53.0
+            ],
+            "farToe": [
+              40.9,
+              55
+            ],
+            "weaponTip": [
+              12.0,
+              47.0
+            ],
+            "weaponHeel": [
+              13.0,
+              54.0
+            ],
+            "clothBase": [
+              39.0,
+              26.0
+            ],
+            "clothTip": [
+              46.0,
+              5.0
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              40,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_advance_left_05",
+          "startMs": 340,
+          "durationMs": 60,
+          "referencePhase": 0.6296,
+          "joints": {
+            "pelvis": [
+              36.0,
+              45.0
+            ],
+            "chest": [
+              35.0,
+              34.0
+            ],
+            "neck": [
+              32.0,
+              28.0
+            ],
+            "head": [
+              29.0,
+              23.0
+            ],
+            "foreShoulder": [
+              25.0,
+              34.0
+            ],
+            "foreElbow": [
+              21.0,
+              40.0
+            ],
+            "foreHand": [
+              27.455,
+              42.727
+            ],
+            "backShoulder": [
+              48.0,
+              34.0
+            ],
+            "backElbow": [
+              49.546,
+              37.021
+            ],
+            "backHand": [
+              45.091,
+              38.041
+            ],
+            "nearHip": [
+              31.0,
+              46.0
+            ],
+            "nearKnee": [
+              28.578,
+              49.412
+            ],
+            "nearAnkle": [
+              33.356,
+              50.824
+            ],
+            "nearToe": [
+              30.956,
+              52.824
+            ],
+            "farHip": [
+              41.675,
+              46.0
+            ],
+            "farKnee": [
+              40.165,
+              50.5
+            ],
+            "farAnkle": [
+              43.856,
+              53.0
+            ],
+            "farToe": [
+              41.456,
+              55
+            ],
+            "weaponTip": [
+              13.801,
+              47.036
+            ],
+            "weaponHeel": [
+              15.457,
+              53.91
+            ],
+            "clothBase": [
+              39.0,
+              27.0
+            ],
+            "clothTip": [
+              45.232,
+              5.759
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              41,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_advance_left_06",
+          "startMs": 400,
+          "durationMs": 70,
+          "referencePhase": 0.7407,
+          "joints": {
+            "pelvis": [
+              36.0,
+              44.758
+            ],
+            "chest": [
+              35.0,
+              33.758
+            ],
+            "neck": [
+              32.0,
+              27.758
+            ],
+            "head": [
+              29.0,
+              22.758
+            ],
+            "foreShoulder": [
+              25.0,
+              33.758
+            ],
+            "foreElbow": [
+              21.0,
+              39.758
+            ],
+            "foreHand": [
+              27.997,
+              42.281
+            ],
+            "backShoulder": [
+              48.0,
+              33.758
+            ],
+            "backElbow": [
+              49.728,
+              36.367
+            ],
+            "backHand": [
+              45.457,
+              36.976
+            ],
+            "nearHip": [
+              31.0,
+              45.758
+            ],
+            "nearKnee": [
+              28.018,
+              49.129
+            ],
+            "nearAnkle": [
+              32.235,
+              50.5
+            ],
+            "nearToe": [
+              29.835,
+              52.5
+            ],
+            "farHip": [
+              41.675,
+              45.758
+            ],
+            "farKnee": [
+              40.591,
+              50.379
+            ],
+            "farAnkle": [
+              44.707,
+              53.0
+            ],
+            "farToe": [
+              42.307,
+              55
+            ],
+            "weaponTip": [
+              14.503,
+              47.067
+            ],
+            "weaponHeel": [
+              16.4,
+              53.879
+            ],
+            "clothBase": [
+              39.0,
+              26.758
+            ],
+            "clothTip": [
+              44.943,
+              5.435
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              42,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_advance_left_07",
+          "startMs": 470,
+          "durationMs": 70,
+          "referencePhase": 0.8704,
+          "joints": {
+            "pelvis": [
+              36.0,
+              44.0
+            ],
+            "chest": [
+              35.0,
+              33.0
+            ],
+            "neck": [
+              32.0,
+              27.0
+            ],
+            "head": [
+              29.0,
+              22.0
+            ],
+            "foreShoulder": [
+              25.0,
+              33.0
+            ],
+            "foreElbow": [
+              21.0,
+              39.0
+            ],
+            "foreHand": [
+              27.455,
+              42.727
+            ],
+            "backShoulder": [
+              48.0,
+              33.0
+            ],
+            "backElbow": [
+              49.546,
+              36.521
+            ],
+            "backHand": [
+              45.091,
+              38.041
+            ],
+            "nearHip": [
+              31.0,
+              45.0
+            ],
+            "nearKnee": [
+              26.981,
+              49.074
+            ],
+            "nearAnkle": [
+              30.161,
+              51.148
+            ],
+            "nearToe": [
+              27.761,
+              53.148
+            ],
+            "farHip": [
+              41.675,
+              45.0
+            ],
+            "farKnee": [
+              41.304,
+              50.0
+            ],
+            "farAnkle": [
+              46.133,
+              53.0
+            ],
+            "farToe": [
+              43.733,
+              55
+            ],
+            "weaponTip": [
+              13.801,
+              47.036
+            ],
+            "weaponHeel": [
+              15.457,
+              53.91
+            ],
+            "clothBase": [
+              39.0,
+              26.0
+            ],
+            "clothTip": [
+              45.232,
+              4.759
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              43,
+              56
+            ]
+          }
+        }
+      ]
+    },
+    "charge": {
+      "referenceState": "Advance",
+      "loop": true,
+      "frames": [
+        {
+          "sprite": "hobgoblin_warlord_charge_left_00",
+          "startMs": 0,
+          "durationMs": 25,
+          "referencePhase": 0.0,
+          "joints": {
+            "pelvis": [
+              36,
+              44
+            ],
+            "chest": [
+              35,
+              33
+            ],
+            "neck": [
+              32,
+              27
+            ],
+            "head": [
+              29,
+              22
+            ],
+            "foreShoulder": [
+              25,
+              33
+            ],
+            "foreElbow": [
+              21,
+              39
+            ],
+            "foreHand": [
+              26,
+              44
+            ],
+            "backShoulder": [
+              48,
+              33
+            ],
+            "backElbow": [
+              53,
+              37
+            ],
+            "backHand": [
+              44,
+              41
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              12,
+              47
+            ],
+            "weaponHeel": [
+              13,
+              54
+            ],
+            "clothBase": [
+              39,
+              26
+            ],
+            "clothTip": [
+              46,
+              5
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_charge_left_01",
+          "startMs": 25,
+          "durationMs": 25,
+          "referencePhase": 0.1163,
+          "joints": {
+            "pelvis": [
+              34.65,
+              44.785
+            ],
+            "chest": [
+              29.3,
+              34.785
+            ],
+            "neck": [
+              26.3,
+              28.785
+            ],
+            "head": [
+              23.3,
+              23.785
+            ],
+            "foreShoulder": [
+              19.3,
+              34.785
+            ],
+            "foreElbow": [
+              18.3,
+              39.785
+            ],
+            "foreHand": [
+              24.665,
+              44.142
+            ],
+            "backShoulder": [
+              42.3,
+              34.785
+            ],
+            "backElbow": [
+              45.579,
+              39.749
+            ],
+            "backHand": [
+              42.858,
+              42.713
+            ],
+            "nearHip": [
+              31.0,
+              45.785
+            ],
+            "nearKnee": [
+              27.159,
+              50.392
+            ],
+            "nearAnkle": [
+              28.517,
+              53.0
+            ],
+            "nearToe": [
+              26.117,
+              55
+            ],
+            "farHip": [
+              41.675,
+              45.785
+            ],
+            "farKnee": [
+              42.687,
+              49.404
+            ],
+            "farAnkle": [
+              50.899,
+              51.023
+            ],
+            "farToe": [
+              48.499,
+              53.023
+            ],
+            "weaponTip": [
+              10.458,
+              45.918
+            ],
+            "weaponHeel": [
+              10.848,
+              52.978
+            ],
+            "clothBase": [
+              33.3,
+              27.785
+            ],
+            "clothTip": [
+              41.134,
+              7.082
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              26,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_charge_left_02",
+          "startMs": 50,
+          "durationMs": 25,
+          "referencePhase": 0.2326,
+          "joints": {
+            "pelvis": [
+              34.65,
+              45.02
+            ],
+            "chest": [
+              29.3,
+              35.02
+            ],
+            "neck": [
+              26.3,
+              29.02
+            ],
+            "head": [
+              23.3,
+              24.02
+            ],
+            "foreShoulder": [
+              19.3,
+              35.02
+            ],
+            "foreElbow": [
+              18.3,
+              40.02
+            ],
+            "foreHand": [
+              24.012,
+              42.731
+            ],
+            "backShoulder": [
+              42.3,
+              35.02
+            ],
+            "backElbow": [
+              45.274,
+              39.548
+            ],
+            "backHand": [
+              42.249,
+              42.076
+            ],
+            "nearHip": [
+              31.0,
+              46.02
+            ],
+            "nearKnee": [
+              27.921,
+              50.51
+            ],
+            "nearAnkle": [
+              30.042,
+              53.0
+            ],
+            "nearToe": [
+              27.642,
+              55
+            ],
+            "farHip": [
+              41.675,
+              46.02
+            ],
+            "farKnee": [
+              42.085,
+              49.108
+            ],
+            "farAnkle": [
+              49.695,
+              50.195
+            ],
+            "farToe": [
+              47.295,
+              52.195
+            ],
+            "weaponTip": [
+              9.742,
+              43.902
+            ],
+            "weaponHeel": [
+              9.832,
+              50.973
+            ],
+            "clothBase": [
+              33.3,
+              28.02
+            ],
+            "clothTip": [
+              44.714,
+              9.054
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              26,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_charge_left_03",
+          "startMs": 75,
+          "durationMs": 25,
+          "referencePhase": 0.3488,
+          "joints": {
+            "pelvis": [
+              34.65,
+              44.0
+            ],
+            "chest": [
+              29.3,
+              34.0
+            ],
+            "neck": [
+              26.3,
+              28.0
+            ],
+            "head": [
+              23.3,
+              23.0
+            ],
+            "foreShoulder": [
+              19.3,
+              34.0
+            ],
+            "foreElbow": [
+              18.3,
+              39.0
+            ],
+            "foreHand": [
+              24.373,
+              43.58
+            ],
+            "backShoulder": [
+              42.3,
+              34.0
+            ],
+            "backElbow": [
+              45.445,
+              39.248
+            ],
+            "backHand": [
+              42.59,
+              42.497
+            ],
+            "nearHip": [
+              31.0,
+              45.0
+            ],
+            "nearKnee": [
+              28.95,
+              50.0
+            ],
+            "nearAnkle": [
+              32.101,
+              53.0
+            ],
+            "nearToe": [
+              29.701,
+              55
+            ],
+            "farHip": [
+              41.675,
+              45.0
+            ],
+            "farKnee": [
+              39.317,
+              48.299
+            ],
+            "farAnkle": [
+              44.159,
+              49.599
+            ],
+            "farToe": [
+              41.759,
+              51.599
+            ],
+            "weaponTip": [
+              10.135,
+              45.086
+            ],
+            "weaponHeel": [
+              10.391,
+              52.153
+            ],
+            "clothBase": [
+              33.3,
+              27.0
+            ],
+            "clothTip": [
+              35.108,
+              4.938
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              28,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_charge_left_04",
+          "startMs": 100,
+          "durationMs": 30,
+          "referencePhase": 0.4651,
+          "joints": {
+            "pelvis": [
+              34.65,
+              44.0
+            ],
+            "chest": [
+              29.3,
+              34.0
+            ],
+            "neck": [
+              26.3,
+              28.0
+            ],
+            "head": [
+              23.3,
+              23.0
+            ],
+            "foreShoulder": [
+              19.3,
+              34.0
+            ],
+            "foreElbow": [
+              18.3,
+              39.0
+            ],
+            "foreHand": [
+              25.565,
+              44.23
+            ],
+            "backShoulder": [
+              42.3,
+              34.0
+            ],
+            "backElbow": [
+              45.971,
+              38.87
+            ],
+            "backHand": [
+              43.643,
+              41.74
+            ],
+            "nearHip": [
+              31.0,
+              45.0
+            ],
+            "nearKnee": [
+              30.154,
+              50.0
+            ],
+            "nearAnkle": [
+              34.508,
+              53.0
+            ],
+            "nearToe": [
+              32.108,
+              55
+            ],
+            "farHip": [
+              41.675,
+              45.0
+            ],
+            "farKnee": [
+              38.114,
+              49.25
+            ],
+            "farAnkle": [
+              41.752,
+              51.5
+            ],
+            "farToe": [
+              39.352,
+              53.5
+            ],
+            "weaponTip": [
+              11.486,
+              46.834
+            ],
+            "weaponHeel": [
+              12.288,
+              53.859
+            ],
+            "clothBase": [
+              33.3,
+              27.0
+            ],
+            "clothTip": [
+              41.134,
+              6.297
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              32,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_charge_left_05",
+          "startMs": 130,
+          "durationMs": 30,
+          "referencePhase": 0.6047,
+          "joints": {
+            "pelvis": [
+              34.65,
+              44.706
+            ],
+            "chest": [
+              29.3,
+              34.706
+            ],
+            "neck": [
+              26.3,
+              28.706
+            ],
+            "head": [
+              23.3,
+              23.706
+            ],
+            "foreShoulder": [
+              19.3,
+              34.706
+            ],
+            "foreElbow": [
+              18.3,
+              39.706
+            ],
+            "foreHand": [
+              27.222,
+              42.924
+            ],
+            "backShoulder": [
+              42.3,
+              34.706
+            ],
+            "backElbow": [
+              46.614,
+              37.605
+            ],
+            "backHand": [
+              44.927,
+              38.504
+            ],
+            "nearHip": [
+              31.0,
+              45.706
+            ],
+            "nearKnee": [
+              29.816,
+              49.401
+            ],
+            "nearAnkle": [
+              35.832,
+              51.096
+            ],
+            "nearToe": [
+              33.432,
+              53.096
+            ],
+            "farHip": [
+              41.675,
+              45.706
+            ],
+            "farKnee": [
+              39.354,
+              50.353
+            ],
+            "farAnkle": [
+              42.233,
+              53.0
+            ],
+            "farToe": [
+              39.833,
+              55
+            ],
+            "weaponTip": [
+              13.505,
+              47.025
+            ],
+            "weaponHeel": [
+              15.057,
+              53.924
+            ],
+            "clothBase": [
+              33.3,
+              27.706
+            ],
+            "clothTip": [
+              44.714,
+              8.74
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              39,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_charge_left_06",
+          "startMs": 160,
+          "durationMs": 30,
+          "referencePhase": 0.7442,
+          "joints": {
+            "pelvis": [
+              34.65,
+              44.903
+            ],
+            "chest": [
+              29.3,
+              34.903
+            ],
+            "neck": [
+              26.3,
+              28.903
+            ],
+            "head": [
+              23.3,
+              23.903
+            ],
+            "foreShoulder": [
+              19.3,
+              34.903
+            ],
+            "foreElbow": [
+              18.3,
+              39.903
+            ],
+            "foreHand": [
+              27.999,
+              42.279
+            ],
+            "backShoulder": [
+              42.3,
+              34.903
+            ],
+            "backElbow": [
+              46.879,
+              36.938
+            ],
+            "backHand": [
+              45.458,
+              36.972
+            ],
+            "nearHip": [
+              31.0,
+              45.903
+            ],
+            "nearKnee": [
+              29.137,
+              48.994
+            ],
+            "nearAnkle": [
+              34.474,
+              50.086
+            ],
+            "nearToe": [
+              32.074,
+              52.086
+            ],
+            "farHip": [
+              41.675,
+              45.903
+            ],
+            "farKnee": [
+              40.474,
+              50.451
+            ],
+            "farAnkle": [
+              44.473,
+              53.0
+            ],
+            "farToe": [
+              42.073,
+              55
+            ],
+            "weaponTip": [
+              14.505,
+              47.067
+            ],
+            "weaponHeel": [
+              16.404,
+              53.879
+            ],
+            "clothBase": [
+              33.3,
+              27.903
+            ],
+            "clothTip": [
+              35.108,
+              5.841
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              42,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_charge_left_07",
+          "startMs": 190,
+          "durationMs": 25,
+          "referencePhase": 0.8837,
+          "joints": {
+            "pelvis": [
+              34.65,
+              44.0
+            ],
+            "chest": [
+              29.3,
+              34.0
+            ],
+            "neck": [
+              26.3,
+              28.0
+            ],
+            "head": [
+              23.3,
+              23.0
+            ],
+            "foreShoulder": [
+              19.3,
+              34.0
+            ],
+            "foreElbow": [
+              18.3,
+              39.0
+            ],
+            "foreHand": [
+              27.335,
+              42.828
+            ],
+            "backShoulder": [
+              42.3,
+              34.0
+            ],
+            "backElbow": [
+              46.654,
+              37.14
+            ],
+            "backHand": [
+              45.007,
+              38.28
+            ],
+            "nearHip": [
+              31.0,
+              45.0
+            ],
+            "nearKnee": [
+              26.693,
+              48.692
+            ],
+            "nearAnkle": [
+              29.587,
+              50.384
+            ],
+            "nearToe": [
+              27.187,
+              52.384
+            ],
+            "farHip": [
+              41.675,
+              45.0
+            ],
+            "farKnee": [
+              42.149,
+              50.0
+            ],
+            "farAnkle": [
+              47.823,
+              53.0
+            ],
+            "farToe": [
+              45.423,
+              55
+            ],
+            "weaponTip": [
+              13.647,
+              47.03
+            ],
+            "weaponHeel": [
+              15.25,
+              53.917
+            ],
+            "clothBase": [
+              33.3,
+              27.0
+            ],
+            "clothTip": [
+              41.134,
+              6.297
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              45,
+              56
+            ]
+          }
+        }
+      ]
+    },
+    "attack": {
+      "referenceState": "Cast",
+      "loop": false,
+      "frames": [
+        {
+          "sprite": "hobgoblin_warlord_attack_left_00",
+          "startMs": 0,
+          "durationMs": 65,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              36,
+              44
+            ],
+            "chest": [
+              35,
+              33
+            ],
+            "neck": [
+              32,
+              27
+            ],
+            "head": [
+              29,
+              22
+            ],
+            "foreShoulder": [
+              25,
+              33
+            ],
+            "foreElbow": [
+              21,
+              39
+            ],
+            "foreHand": [
+              26,
+              44
+            ],
+            "backShoulder": [
+              48,
+              33
+            ],
+            "backElbow": [
+              53,
+              37
+            ],
+            "backHand": [
+              44,
+              41
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              12,
+              47
+            ],
+            "weaponHeel": [
+              13,
+              54
+            ],
+            "clothBase": [
+              39,
+              26
+            ],
+            "clothTip": [
+              46,
+              5
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_attack_left_01",
+          "startMs": 65,
+          "durationMs": 105,
+          "referencePhase": 0.14,
+          "joints": {
+            "pelvis": [
+              35.909,
+              44.0
+            ],
+            "chest": [
+              37,
+              32
+            ],
+            "neck": [
+              34,
+              26
+            ],
+            "head": [
+              31,
+              21
+            ],
+            "foreShoulder": [
+              27,
+              32
+            ],
+            "foreElbow": [
+              24.5,
+              36.0
+            ],
+            "foreHand": [
+              30,
+              38
+            ],
+            "backShoulder": [
+              50,
+              32
+            ],
+            "backElbow": [
+              51.491,
+              39.341
+            ],
+            "backHand": [
+              46.981,
+              44.681
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              16.45,
+              33.375
+            ],
+            "weaponHeel": [
+              13.708,
+              39.893
+            ],
+            "clothBase": [
+              39.323,
+              25
+            ],
+            "clothTip": [
+              47.127,
+              4.285
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_attack_left_02",
+          "startMs": 170,
+          "durationMs": 105,
+          "referencePhase": 0.28,
+          "joints": {
+            "pelvis": [
+              35.486,
+              44.0
+            ],
+            "chest": [
+              38,
+              30
+            ],
+            "neck": [
+              35,
+              24
+            ],
+            "head": [
+              32,
+              19
+            ],
+            "foreShoulder": [
+              28,
+              30
+            ],
+            "foreElbow": [
+              26.5,
+              28.5
+            ],
+            "foreHand": [
+              33,
+              25
+            ],
+            "backShoulder": [
+              51,
+              30
+            ],
+            "backElbow": [
+              48.519,
+              36.918
+            ],
+            "backHand": [
+              40.038,
+              41.836
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              26.877,
+              12.057
+            ],
+            "weaponHeel": [
+              20.291,
+              14.632
+            ],
+            "clothBase": [
+              39.143,
+              23.678
+            ],
+            "clothTip": [
+              47.165,
+              3.047
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_attack_left_03",
+          "startMs": 275,
+          "durationMs": 80,
+          "referencePhase": 0.42,
+          "joints": {
+            "pelvis": [
+              35.325,
+              44.0
+            ],
+            "chest": [
+              30,
+              36
+            ],
+            "neck": [
+              27,
+              30
+            ],
+            "head": [
+              24,
+              25
+            ],
+            "foreShoulder": [
+              20,
+              36
+            ],
+            "foreElbow": [
+              17.0,
+              40.0
+            ],
+            "foreHand": [
+              22,
+              39.961
+            ],
+            "backShoulder": [
+              43,
+              36
+            ],
+            "backElbow": [
+              43.485,
+              34.565
+            ],
+            "backHand": [
+              37.969,
+              31.13
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              9.802,
+              47.458
+            ],
+            "weaponHeel": [
+              13.079,
+              53.724
+            ],
+            "clothBase": [
+              34,
+              29
+            ],
+            "clothTip": [
+              41.504,
+              8.175
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_attack_left_04",
+          "startMs": 355,
+          "durationMs": 85,
+          "referencePhase": 0.68,
+          "joints": {
+            "pelvis": [
+              36.0,
+              44.0
+            ],
+            "chest": [
+              33,
+              35
+            ],
+            "neck": [
+              30,
+              29
+            ],
+            "head": [
+              27,
+              24
+            ],
+            "foreShoulder": [
+              23,
+              35
+            ],
+            "foreElbow": [
+              19.5,
+              39.5
+            ],
+            "foreHand": [
+              24,
+              42
+            ],
+            "backShoulder": [
+              46,
+              35
+            ],
+            "backElbow": [
+              46.756,
+              36.933
+            ],
+            "backHand": [
+              41.511,
+              36.867
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              10.46,
+              46.654
+            ],
+            "weaponHeel": [
+              12.291,
+              53.484
+            ],
+            "clothBase": [
+              37,
+              28
+            ],
+            "clothTip": [
+              43.043,
+              6.705
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_attack_left_05",
+          "startMs": 440,
+          "durationMs": 70,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              36,
+              44
+            ],
+            "chest": [
+              35,
+              33
+            ],
+            "neck": [
+              32,
+              27
+            ],
+            "head": [
+              29,
+              22
+            ],
+            "foreShoulder": [
+              25,
+              33
+            ],
+            "foreElbow": [
+              21,
+              39
+            ],
+            "foreHand": [
+              26,
+              44
+            ],
+            "backShoulder": [
+              48,
+              33
+            ],
+            "backElbow": [
+              53,
+              37
+            ],
+            "backHand": [
+              44,
+              41
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              12,
+              47
+            ],
+            "weaponHeel": [
+              13,
+              54
+            ],
+            "clothBase": [
+              39,
+              26
+            ],
+            "clothTip": [
+              46,
+              5
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        }
+      ]
+    },
+    "hurt": {
+      "referenceState": "Defeated",
+      "loop": false,
+      "frames": [
+        {
+          "sprite": "hobgoblin_warlord_hurt_left_00",
+          "startMs": 0,
+          "durationMs": 25,
+          "referencePhase": 0.14,
+          "joints": {
+            "pelvis": [
+              36.907,
+              45.602
+            ],
+            "chest": [
+              37.3,
+              32.655
+            ],
+            "neck": [
+              34.3,
+              26.655
+            ],
+            "head": [
+              31.3,
+              21.655
+            ],
+            "foreShoulder": [
+              27.3,
+              32.655
+            ],
+            "foreElbow": [
+              23.3,
+              38.655
+            ],
+            "foreHand": [
+              26.805,
+              42.76
+            ],
+            "backShoulder": [
+              50.3,
+              32.655
+            ],
+            "backElbow": [
+              50.377,
+              36.387
+            ],
+            "backHand": [
+              44.453,
+              38.119
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              13.14,
+              47.034
+            ],
+            "weaponHeel": [
+              14.779,
+              53.912
+            ],
+            "clothBase": [
+              39.323,
+              25.655
+            ],
+            "clothTip": [
+              47.127,
+              4.94
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_hurt_left_01",
+          "startMs": 25,
+          "durationMs": 25,
+          "referencePhase": 0.22,
+          "joints": {
+            "pelvis": [
+              37.229,
+              46.891
+            ],
+            "chest": [
+              39.4,
+              32.34
+            ],
+            "neck": [
+              36.4,
+              26.34
+            ],
+            "head": [
+              33.4,
+              21.34
+            ],
+            "foreShoulder": [
+              29.4,
+              32.34
+            ],
+            "foreElbow": [
+              25.4,
+              38.34
+            ],
+            "foreHand": [
+              27.54,
+              41.719
+            ],
+            "backShoulder": [
+              52.4,
+              32.34
+            ],
+            "backElbow": [
+              51.568,
+              34.977
+            ],
+            "backHand": [
+              44.737,
+              35.613
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              14.282,
+              47.124
+            ],
+            "weaponHeel": [
+              16.492,
+              53.84
+            ],
+            "clothBase": [
+              39.143,
+              25.34
+            ],
+            "clothTip": [
+              47.165,
+              4.709
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_hurt_left_02",
+          "startMs": 50,
+          "durationMs": 25,
+          "referencePhase": 0.1,
+          "joints": {
+            "pelvis": [
+              36.746,
+              44.957
+            ],
+            "chest": [
+              37.3,
+              32.655
+            ],
+            "neck": [
+              34.3,
+              26.655
+            ],
+            "head": [
+              31.3,
+              21.655
+            ],
+            "foreShoulder": [
+              27.3,
+              32.655
+            ],
+            "foreElbow": [
+              23.3,
+              38.655
+            ],
+            "foreHand": [
+              26.805,
+              42.76
+            ],
+            "backShoulder": [
+              50.3,
+              32.655
+            ],
+            "backElbow": [
+              50.377,
+              36.387
+            ],
+            "backHand": [
+              44.453,
+              38.119
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              13.14,
+              47.034
+            ],
+            "weaponHeel": [
+              14.779,
+              53.912
+            ],
+            "clothBase": [
+              39.481,
+              25.655
+            ],
+            "clothTip": [
+              47.095,
+              4.87
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_hurt_left_03",
+          "startMs": 75,
+          "durationMs": 25,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              36,
+              44
+            ],
+            "chest": [
+              35,
+              33
+            ],
+            "neck": [
+              32,
+              27
+            ],
+            "head": [
+              29,
+              22
+            ],
+            "foreShoulder": [
+              25,
+              33
+            ],
+            "foreElbow": [
+              21,
+              39
+            ],
+            "foreHand": [
+              26,
+              44
+            ],
+            "backShoulder": [
+              48,
+              33
+            ],
+            "backElbow": [
+              53,
+              37
+            ],
+            "backHand": [
+              44,
+              41
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              12,
+              47
+            ],
+            "weaponHeel": [
+              13,
+              54
+            ],
+            "clothBase": [
+              39,
+              26
+            ],
+            "clothTip": [
+              46,
+              5
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        }
+      ]
+    },
+    "dead": {
+      "referenceState": "Defeated",
+      "loop": false,
+      "frames": [
+        {
+          "sprite": "hobgoblin_warlord_dead_left_00",
+          "startMs": 0,
+          "durationMs": 30,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              36,
+              44
+            ],
+            "chest": [
+              35,
+              33
+            ],
+            "neck": [
+              32,
+              27
+            ],
+            "head": [
+              29,
+              22
+            ],
+            "foreShoulder": [
+              25,
+              33
+            ],
+            "foreElbow": [
+              21,
+              39
+            ],
+            "foreHand": [
+              26,
+              44
+            ],
+            "backShoulder": [
+              48,
+              33
+            ],
+            "backElbow": [
+              53,
+              37
+            ],
+            "backHand": [
+              44,
+              41
+            ],
+            "nearHip": [
+              31,
+              45
+            ],
+            "nearKnee": [
+              30,
+              49
+            ],
+            "nearAnkle": [
+              28,
+              53
+            ],
+            "nearToe": [
+              25,
+              55
+            ],
+            "farHip": [
+              41,
+              45
+            ],
+            "farKnee": [
+              46,
+              49
+            ],
+            "farAnkle": [
+              47,
+              53
+            ],
+            "farToe": [
+              43,
+              55
+            ],
+            "weaponTip": [
+              12,
+              47
+            ],
+            "weaponHeel": [
+              13,
+              54
+            ],
+            "clothBase": [
+              39,
+              26
+            ],
+            "clothTip": [
+              46,
+              5
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              25,
+              55
+            ],
+            "farFoot": [
+              43,
+              55
+            ]
+          }
+        },
+        {
+          "sprite": "hobgoblin_warlord_dead_left_01",
+          "startMs": 30,
+          "durationMs": 40,
+          "referencePhase": 0.25,
+          "joints": {
+            "pelvis": [
+              39,
+              46
+            ],
+            "chest": [
+              32,
+              37
+            ],
+            "neck": [
+              29,
+              31
+            ],
+            "head": [
+              26,
+              26
+            ],
+            "foreShoulder": [
+              22,
+              37
+            ],
+            "foreElbow": [
+              18.99,
+              40.4
+            ],
+            "foreHand": [
+              25.25,
+              42.916
+            ],
+            "backShoulder": [
+              45,
+              37
+            ],
+            "backElbow": [
+              46.976,
+              38.744
+            ],
+            "backHand": [
+              42.953,
+              38.488
+            ],
+            "nearHip": [
+              31.92,
+              48.68
+            ],
+            "nearKnee": [
+              31.84,
+              50.84
+            ],
+            "nearAnkle": [
+              32.6,
+              53.92
+            ],
+            "nearToe": [
+              30.52,
+              55.0
+            ],
+            "farHip": [
+              42.84,
+              48.68
+            ],
+            "farKnee": [
+              48.76,
+              50.84
+            ],
+            "farAnkle": [
+              49.76,
+              53.92
+            ],
+            "farToe": [
+              45.76,
+              55.0
+            ],
+            "weaponTip": [
+              11.535,
+              47.026
+            ],
+            "weaponHeel": [
+              13.091,
+              53.923
+            ],
+            "clothBase": [
+              36,
+              30
+            ],
+            "clothTip": [
+              38.688,
+              8.028
+            ]
+          },
+          "contacts": {}
+        },
+        {
+          "sprite": "hobgoblin_warlord_dead_left_02",
+          "startMs": 70,
+          "durationMs": 40,
+          "referencePhase": 0.65,
+          "joints": {
+            "pelvis": [
+              39,
+              48
+            ],
+            "chest": [
+              26,
+              45
+            ],
+            "neck": [
+              23,
+              39
+            ],
+            "head": [
+              20,
+              34
+            ],
+            "foreShoulder": [
+              16,
+              45
+            ],
+            "foreElbow": [
+              14.97,
+              43.2
+            ],
+            "foreHand": [
+              23.75,
+              41.91
+            ],
+            "backShoulder": [
+              39,
+              45
+            ],
+            "backElbow": [
+              43.021,
+              41.54
+            ],
+            "backHand": [
+              41.042,
+              36.081
+            ],
+            "nearHip": [
+              35.6,
+              51.688
+            ],
+            "nearKnee": [
+              38.28,
+              51.088
+            ],
+            "nearAnkle": [
+              40.88,
+              53.497
+            ],
+            "nearToe": [
+              37.632,
+              54.328
+            ],
+            "farHip": [
+              48.36,
+              51.688
+            ],
+            "farKnee": [
+              56.12,
+              52.68
+            ],
+            "farAnkle": [
+              60.377,
+              54.84
+            ],
+            "farToe": [
+              57.297,
+              55.0
+            ],
+            "weaponTip": [
+              10.407,
+              47.102
+            ],
+            "weaponHeel": [
+              12.509,
+              53.853
+            ],
+            "clothBase": [
+              30,
+              38
+            ],
+            "clothTip": [
+              24.347,
+              16.598
+            ]
+          },
+          "contacts": {}
+        },
+        {
+          "sprite": "hobgoblin_warlord_dead_left_03",
+          "startMs": 110,
+          "durationMs": 40,
+          "referencePhase": 1,
+          "joints": {
+            "pelvis": [
+              39,
+              50
+            ],
+            "chest": [
+              21,
+              50
+            ],
+            "neck": [
+              18,
+              44
+            ],
+            "head": [
+              15,
+              39
+            ],
+            "foreShoulder": [
+              11,
+              50
+            ],
+            "foreElbow": [
+              11.62,
+              44.95
+            ],
+            "foreHand": [
+              22.5,
+              40.987
+            ],
+            "backShoulder": [
+              34,
+              50
+            ],
+            "backElbow": [
+              39.635,
+              42.897
+            ],
+            "backHand": [
+              39.271,
+              33.795
+            ],
+            "nearHip": [
+              35.6,
+              52.36
+            ],
+            "nearKnee": [
+              38.28,
+              51.76
+            ],
+            "nearAnkle": [
+              40.88,
+              54.84
+            ],
+            "nearToe": [
+              36.96,
+              55.0
+            ],
+            "farHip": [
+              48.36,
+              52.36
+            ],
+            "farKnee": [
+              56.12,
+              52.68
+            ],
+            "farAnkle": [
+              61.72,
+              54.84
+            ],
+            "farToe": [
+              58.64,
+              55.0
+            ],
+            "weaponTip": [
+              9.614,
+              47.229
+            ],
+            "weaponHeel": [
+              12.25,
+              53.791
+            ],
+            "clothBase": [
+              25,
+              43
+            ],
+            "clothTip": [
+              13.652,
+              23.994
+            ]
+          },
+          "contacts": {}
+        }
+      ]
+    }
+  }
+}

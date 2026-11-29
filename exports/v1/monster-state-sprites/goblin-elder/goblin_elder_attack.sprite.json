@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 384,
+  "height": 64,
+  "cell": 64,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "5152b8e08c2a6741f3651e16089978b7a2d3b1749e294c7f06b9a698e1a1f291",
+  "sprites": [
+    {
+      "name": "goblin_elder_attack_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "goblin_elder_attack_left_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "goblin_elder_attack_left_02",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "goblin_elder_attack_left_03",
+      "x": 192,
+      "y": 0
+    },
+    {
+      "name": "goblin_elder_attack_left_04",
+      "x": 256,
+      "y": 0
+    },
+    {
+      "name": "goblin_elder_attack_left_05",
+      "x": 320,
+      "y": 0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 256,
+  "height": 64,
+  "cell": 64,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "2831b5b2a57ceb7ee5e8a21fe8da93b2946097fe740c997994f73366b76b9b9c",
+  "sprites": [
+    {
+      "name": "hobgoblin_warlord_dead_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_dead_left_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_dead_left_02",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "hobgoblin_warlord_dead_left_03",
+      "x": 192,
+      "y": 0
+    }
+  ]
+}

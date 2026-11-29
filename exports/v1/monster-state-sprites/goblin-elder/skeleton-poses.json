@@ -1,0 +1,3718 @@
+{
+  "version": 1,
+  "cellPx": [
+    64,
+    64
+  ],
+  "pivotTopLeftPx": [
+    32,
+    56
+  ],
+  "facing": "front_left",
+  "groundY": 56,
+  "reference": "../../wizard/body-motion/skeleton-poses.json",
+  "referenceSha256": "740948d16ac934b13e0de8011118ad4b0e7102a2550b17e46d7c553dce08073d",
+  "parentJoints": {
+    "pelvis": null,
+    "chest": "pelvis",
+    "neck": "chest",
+    "head": "neck",
+    "foreShoulder": "chest",
+    "foreElbow": "foreShoulder",
+    "foreHand": "foreElbow",
+    "backShoulder": "chest",
+    "backElbow": "backShoulder",
+    "backHand": "backElbow",
+    "nearHip": "pelvis",
+    "nearKnee": "nearHip",
+    "nearAnkle": "nearKnee",
+    "nearToe": "nearAnkle",
+    "farHip": "pelvis",
+    "farKnee": "farHip",
+    "farAnkle": "farKnee",
+    "farToe": "farAnkle",
+    "weaponTip": "foreHand",
+    "weaponHeel": "foreHand",
+    "clothBase": "backShoulder",
+    "clothTip": "clothBase"
+  },
+  "bindJoints": {
+    "pelvis": [
+      30,
+      45
+    ],
+    "chest": [
+      30,
+      34
+    ],
+    "neck": [
+      27,
+      24
+    ],
+    "head": [
+      25,
+      18
+    ],
+    "foreShoulder": [
+      25,
+      29
+    ],
+    "foreElbow": [
+      19,
+      36
+    ],
+    "foreHand": [
+      12,
+      29
+    ],
+    "backShoulder": [
+      36,
+      30
+    ],
+    "backElbow": [
+      36,
+      36
+    ],
+    "backHand": [
+      28,
+      30
+    ],
+    "nearHip": [
+      24,
+      46
+    ],
+    "nearKnee": [
+      22,
+      50
+    ],
+    "nearAnkle": [
+      19,
+      53
+    ],
+    "nearToe": [
+      16,
+      55
+    ],
+    "farHip": [
+      33,
+      46
+    ],
+    "farKnee": [
+      34,
+      50
+    ],
+    "farAnkle": [
+      35,
+      53
+    ],
+    "farToe": [
+      32,
+      55
+    ],
+    "weaponTip": [
+      9,
+      8
+    ],
+    "weaponHeel": [
+      9,
+      55
+    ],
+    "clothBase": [
+      33,
+      23
+    ],
+    "clothTip": [
+      44,
+      44
+    ]
+  },
+  "layerBones": {
+    "banner": [
+      "clothBase",
+      "clothTip"
+    ],
+    "farThigh": [
+      "farHip",
+      "farKnee"
+    ],
+    "farShin": [
+      "farKnee",
+      "farAnkle"
+    ],
+    "farBoot": [
+      "farAnkle",
+      "farToe"
+    ],
+    "backUpper": [
+      "backShoulder",
+      "backElbow"
+    ],
+    "backLower": [
+      "backElbow",
+      "backHand"
+    ],
+    "torso": [
+      "pelvis",
+      "chest"
+    ],
+    "nearThigh": [
+      "nearHip",
+      "nearKnee"
+    ],
+    "nearShin": [
+      "nearKnee",
+      "nearAnkle"
+    ],
+    "nearBoot": [
+      "nearAnkle",
+      "nearToe"
+    ],
+    "foreUpper": [
+      "foreShoulder",
+      "foreElbow"
+    ],
+    "foreLower": [
+      "foreElbow",
+      "foreHand"
+    ],
+    "head": [
+      "neck",
+      "head"
+    ],
+    "weapon": [
+      "foreHand",
+      "weaponTip"
+    ],
+    "backPalm": [
+      "backHand",
+      "backElbow"
+    ],
+    "forePalm": [
+      "foreHand",
+      "foreElbow"
+    ]
+  },
+  "attackContact": {
+    "sprite": "goblin_elder_attack_left_03",
+    "startMs": 275,
+    "joint": "weaponTip",
+    "tipTopLeftPx": [
+      7.463,
+      15.557
+    ],
+    "kind": "staff_spell_origin"
+  },
+  "states": {
+    "idle": {
+      "referenceState": "Idle",
+      "loop": true,
+      "frames": [
+        {
+          "sprite": "goblin_elder_idle_left_00",
+          "startMs": 0,
+          "durationMs": 230,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              30,
+              45
+            ],
+            "chest": [
+              30,
+              34
+            ],
+            "neck": [
+              27,
+              24
+            ],
+            "head": [
+              25,
+              18
+            ],
+            "foreShoulder": [
+              25,
+              29
+            ],
+            "foreElbow": [
+              19,
+              36
+            ],
+            "foreHand": [
+              12,
+              29
+            ],
+            "backShoulder": [
+              36,
+              30
+            ],
+            "backElbow": [
+              36,
+              36
+            ],
+            "backHand": [
+              28,
+              30
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              9,
+              8
+            ],
+            "weaponHeel": [
+              9,
+              55
+            ],
+            "clothBase": [
+              33,
+              23
+            ],
+            "clothTip": [
+              44,
+              44
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ],
+            "staff": [
+              9,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_idle_left_01",
+          "startMs": 230,
+          "durationMs": 240,
+          "referencePhase": 0.42,
+          "joints": {
+            "pelvis": [
+              30.0,
+              45.0
+            ],
+            "chest": [
+              30,
+              33.15
+            ],
+            "neck": [
+              27,
+              23.15
+            ],
+            "head": [
+              25,
+              17.15
+            ],
+            "foreShoulder": [
+              25,
+              28.15
+            ],
+            "foreElbow": [
+              19.0,
+              36.0
+            ],
+            "foreHand": [
+              12,
+              29.0
+            ],
+            "backShoulder": [
+              36,
+              29.15
+            ],
+            "backElbow": [
+              36.0,
+              36.0
+            ],
+            "backHand": [
+              28.0,
+              30.0
+            ],
+            "nearHip": [
+              24.0,
+              46.0
+            ],
+            "nearKnee": [
+              22.0,
+              50.0
+            ],
+            "nearAnkle": [
+              19.0,
+              53.0
+            ],
+            "nearToe": [
+              16.0,
+              55.0
+            ],
+            "farHip": [
+              33.0,
+              46.0
+            ],
+            "farKnee": [
+              34.0,
+              50.0
+            ],
+            "farAnkle": [
+              35.0,
+              53.0
+            ],
+            "farToe": [
+              32.0,
+              55.0
+            ],
+            "weaponTip": [
+              9.0,
+              8.0
+            ],
+            "weaponHeel": [
+              9.0,
+              55.0
+            ],
+            "clothBase": [
+              33,
+              22.15
+            ],
+            "clothTip": [
+              43.644,
+              43.332
+            ]
+          },
+          "contacts": {
+            "staff": [
+              9,
+              56
+            ],
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_idle_left_02",
+          "startMs": 470,
+          "durationMs": 220,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              30,
+              45
+            ],
+            "chest": [
+              30,
+              34
+            ],
+            "neck": [
+              27,
+              24
+            ],
+            "head": [
+              25,
+              18
+            ],
+            "foreShoulder": [
+              25,
+              29
+            ],
+            "foreElbow": [
+              19,
+              36
+            ],
+            "foreHand": [
+              12,
+              29
+            ],
+            "backShoulder": [
+              36,
+              30
+            ],
+            "backElbow": [
+              36,
+              36
+            ],
+            "backHand": [
+              28,
+              30
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              9,
+              8
+            ],
+            "weaponHeel": [
+              9,
+              55
+            ],
+            "clothBase": [
+              33,
+              23
+            ],
+            "clothTip": [
+              44,
+              44
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ],
+            "staff": [
+              9,
+              56
+            ]
+          }
+        }
+      ]
+    },
+    "advance": {
+      "referenceState": "Walk",
+      "loop": true,
+      "frames": [
+        {
+          "sprite": "goblin_elder_advance_left_00",
+          "startMs": 0,
+          "durationMs": 70,
+          "referencePhase": 0.0,
+          "joints": {
+            "pelvis": [
+              30,
+              45
+            ],
+            "chest": [
+              30,
+              34
+            ],
+            "neck": [
+              27,
+              24
+            ],
+            "head": [
+              25,
+              18
+            ],
+            "foreShoulder": [
+              25,
+              29
+            ],
+            "foreElbow": [
+              19,
+              36
+            ],
+            "foreHand": [
+              12,
+              29
+            ],
+            "backShoulder": [
+              36,
+              30
+            ],
+            "backElbow": [
+              36,
+              36
+            ],
+            "backHand": [
+              28,
+              30
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              9,
+              8
+            ],
+            "weaponHeel": [
+              9,
+              55
+            ],
+            "clothBase": [
+              33,
+              23
+            ],
+            "clothTip": [
+              44,
+              44
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ],
+            "staff": [
+              9,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_advance_left_01",
+          "startMs": 70,
+          "durationMs": 60,
+          "referencePhase": 0.1296,
+          "joints": {
+            "pelvis": [
+              30.0,
+              45.778
+            ],
+            "chest": [
+              30.0,
+              34.778
+            ],
+            "neck": [
+              27.0,
+              24.778
+            ],
+            "head": [
+              25.0,
+              18.778
+            ],
+            "foreShoulder": [
+              25.0,
+              29.778
+            ],
+            "foreElbow": [
+              19.0,
+              36.778
+            ],
+            "foreHand": [
+              13.018,
+              29
+            ],
+            "backShoulder": [
+              36.0,
+              30.778
+            ],
+            "backElbow": [
+              36.0,
+              36.778
+            ],
+            "backHand": [
+              28.0,
+              30.778
+            ],
+            "nearHip": [
+              24.0,
+              46.778
+            ],
+            "nearKnee": [
+              20.838,
+              50.889
+            ],
+            "nearAnkle": [
+              22.876,
+              53.0
+            ],
+            "nearToe": [
+              20.476,
+              55
+            ],
+            "farHip": [
+              33.525,
+              46.778
+            ],
+            "farKnee": [
+              32.338,
+              49.801
+            ],
+            "farAnkle": [
+              38.351,
+              50.824
+            ],
+            "farToe": [
+              35.951,
+              52.824
+            ],
+            "weaponTip": [
+              10.544,
+              7.932
+            ],
+            "weaponHeel": [
+              9.369,
+              54.917
+            ],
+            "clothBase": [
+              33.0,
+              23.778
+            ],
+            "clothTip": [
+              43.462,
+              45.051
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              20,
+              56
+            ],
+            "staff": [
+              9,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_advance_left_02",
+          "startMs": 130,
+          "durationMs": 70,
+          "referencePhase": 0.2407,
+          "joints": {
+            "pelvis": [
+              30.0,
+              45.59
+            ],
+            "chest": [
+              30.0,
+              34.59
+            ],
+            "neck": [
+              27.0,
+              24.59
+            ],
+            "head": [
+              25.0,
+              18.59
+            ],
+            "foreShoulder": [
+              25.0,
+              29.59
+            ],
+            "foreElbow": [
+              19.0,
+              36.59
+            ],
+            "foreHand": [
+              13.398,
+              26.67
+            ],
+            "backShoulder": [
+              36.0,
+              30.59
+            ],
+            "backElbow": [
+              36.0,
+              36.59
+            ],
+            "backHand": [
+              28.0,
+              30.59
+            ],
+            "nearHip": [
+              24.0,
+              46.59
+            ],
+            "nearKnee": [
+              21.119,
+              50.795
+            ],
+            "nearAnkle": [
+              23.438,
+              53.0
+            ],
+            "nearToe": [
+              21.038,
+              55
+            ],
+            "farHip": [
+              33.525,
+              46.59
+            ],
+            "farKnee": [
+              31.968,
+              49.545
+            ],
+            "farAnkle": [
+              37.611,
+              50.5
+            ],
+            "farToe": [
+              35.211,
+              52.5
+            ],
+            "weaponTip": [
+              8.316,
+              6.075
+            ],
+            "weaponHeel": [
+              13.008,
+              52.84
+            ],
+            "clothBase": [
+              33.0,
+              23.59
+            ],
+            "clothTip": [
+              43.26,
+              44.961
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              21,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_advance_left_03",
+          "startMs": 200,
+          "durationMs": 70,
+          "referencePhase": 0.3704,
+          "joints": {
+            "pelvis": [
+              30.0,
+              45.0
+            ],
+            "chest": [
+              30.0,
+              34.0
+            ],
+            "neck": [
+              27.0,
+              24.0
+            ],
+            "head": [
+              25.0,
+              18.0
+            ],
+            "foreShoulder": [
+              25.0,
+              29.0
+            ],
+            "foreElbow": [
+              19.0,
+              36.0
+            ],
+            "foreHand": [
+              13.018,
+              26.67
+            ],
+            "backShoulder": [
+              36.0,
+              30.0
+            ],
+            "backElbow": [
+              36.0,
+              36.0
+            ],
+            "backHand": [
+              28.0,
+              30.0
+            ],
+            "nearHip": [
+              24.0,
+              46.0
+            ],
+            "nearKnee": [
+              21.525,
+              50.5
+            ],
+            "nearAnkle": [
+              24.251,
+              53.0
+            ],
+            "nearToe": [
+              21.851,
+              55
+            ],
+            "farHip": [
+              33.525,
+              46.0
+            ],
+            "farKnee": [
+              31.22,
+              49.574
+            ],
+            "farAnkle": [
+              36.114,
+              51.148
+            ],
+            "farToe": [
+              33.714,
+              53.148
+            ],
+            "weaponTip": [
+              7.937,
+              6.075
+            ],
+            "weaponHeel": [
+              12.629,
+              52.84
+            ],
+            "clothBase": [
+              33.0,
+              23.0
+            ],
+            "clothTip": [
+              43.462,
+              44.273
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              22,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_advance_left_04",
+          "startMs": 270,
+          "durationMs": 70,
+          "referencePhase": 0.5,
+          "joints": {
+            "pelvis": [
+              30.0,
+              45.0
+            ],
+            "chest": [
+              30.0,
+              34.0
+            ],
+            "neck": [
+              27.0,
+              24.0
+            ],
+            "head": [
+              25.0,
+              18.0
+            ],
+            "foreShoulder": [
+              25.0,
+              29.0
+            ],
+            "foreElbow": [
+              19.0,
+              36.0
+            ],
+            "foreHand": [
+              12.0,
+              29
+            ],
+            "backShoulder": [
+              36.0,
+              30.0
+            ],
+            "backElbow": [
+              36.0,
+              36.0
+            ],
+            "backHand": [
+              28.0,
+              30.0
+            ],
+            "nearHip": [
+              24.0,
+              46.0
+            ],
+            "nearKnee": [
+              20.892,
+              49.75
+            ],
+            "nearAnkle": [
+              24.984,
+              51.5
+            ],
+            "nearToe": [
+              22.584,
+              53.5
+            ],
+            "farHip": [
+              33.525,
+              46.0
+            ],
+            "farKnee": [
+              31.669,
+              50.5
+            ],
+            "farAnkle": [
+              35.014,
+              53.0
+            ],
+            "farToe": [
+              32.614,
+              55
+            ],
+            "weaponTip": [
+              9.526,
+              7.932
+            ],
+            "weaponHeel": [
+              8.351,
+              54.917
+            ],
+            "clothBase": [
+              33.0,
+              23.0
+            ],
+            "clothTip": [
+              44.0,
+              44.0
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              33,
+              56
+            ],
+            "staff": [
+              8,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_advance_left_05",
+          "startMs": 340,
+          "durationMs": 60,
+          "referencePhase": 0.6296,
+          "joints": {
+            "pelvis": [
+              30.0,
+              45.778
+            ],
+            "chest": [
+              30.0,
+              34.778
+            ],
+            "neck": [
+              27.0,
+              24.778
+            ],
+            "head": [
+              25.0,
+              18.778
+            ],
+            "foreShoulder": [
+              25.0,
+              29.778
+            ],
+            "foreElbow": [
+              19.0,
+              36.778
+            ],
+            "foreHand": [
+              10.982,
+              29
+            ],
+            "backShoulder": [
+              36.0,
+              30.778
+            ],
+            "backElbow": [
+              36.0,
+              36.778
+            ],
+            "backHand": [
+              28.0,
+              30.778
+            ],
+            "nearHip": [
+              24.0,
+              46.778
+            ],
+            "nearKnee": [
+              21.075,
+              49.801
+            ],
+            "nearAnkle": [
+              25.351,
+              50.824
+            ],
+            "nearToe": [
+              22.951,
+              52.824
+            ],
+            "farHip": [
+              33.525,
+              46.778
+            ],
+            "farKnee": [
+              31.853,
+              50.889
+            ],
+            "farAnkle": [
+              35.381,
+              53.0
+            ],
+            "farToe": [
+              32.981,
+              55
+            ],
+            "weaponTip": [
+              8.508,
+              7.932
+            ],
+            "weaponHeel": [
+              7.333,
+              54.917
+            ],
+            "clothBase": [
+              33.0,
+              23.778
+            ],
+            "clothTip": [
+              44.531,
+              44.491
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              33,
+              56
+            ],
+            "staff": [
+              7,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_advance_left_06",
+          "startMs": 400,
+          "durationMs": 70,
+          "referencePhase": 0.7407,
+          "joints": {
+            "pelvis": [
+              30.0,
+              45.59
+            ],
+            "chest": [
+              30.0,
+              34.59
+            ],
+            "neck": [
+              27.0,
+              24.59
+            ],
+            "head": [
+              25.0,
+              18.59
+            ],
+            "foreShoulder": [
+              25.0,
+              29.59
+            ],
+            "foreElbow": [
+              19.0,
+              36.59
+            ],
+            "foreHand": [
+              12.052,
+              26.67
+            ],
+            "backShoulder": [
+              36.0,
+              30.59
+            ],
+            "backElbow": [
+              36.0,
+              36.59
+            ],
+            "backHand": [
+              28.0,
+              30.59
+            ],
+            "nearHip": [
+              24.0,
+              46.59
+            ],
+            "nearKnee": [
+              20.706,
+              49.545
+            ],
+            "nearAnkle": [
+              24.611,
+              50.5
+            ],
+            "nearToe": [
+              22.211,
+              52.5
+            ],
+            "farHip": [
+              33.525,
+              46.59
+            ],
+            "farKnee": [
+              32.134,
+              50.795
+            ],
+            "farAnkle": [
+              35.943,
+              53.0
+            ],
+            "farToe": [
+              33.543,
+              55
+            ],
+            "weaponTip": [
+              6.97,
+              6.075
+            ],
+            "weaponHeel": [
+              11.662,
+              52.84
+            ],
+            "clothBase": [
+              33.0,
+              23.59
+            ],
+            "clothTip": [
+              44.727,
+              44.193
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              34,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_advance_left_07",
+          "startMs": 470,
+          "durationMs": 70,
+          "referencePhase": 0.8704,
+          "joints": {
+            "pelvis": [
+              30.0,
+              45.0
+            ],
+            "chest": [
+              30.0,
+              34.0
+            ],
+            "neck": [
+              27.0,
+              24.0
+            ],
+            "head": [
+              25.0,
+              18.0
+            ],
+            "foreShoulder": [
+              25.0,
+              29.0
+            ],
+            "foreElbow": [
+              19.0,
+              36.0
+            ],
+            "foreHand": [
+              12.052,
+              26.67
+            ],
+            "backShoulder": [
+              36.0,
+              30.0
+            ],
+            "backElbow": [
+              36.0,
+              36.0
+            ],
+            "backHand": [
+              28.0,
+              30.0
+            ],
+            "nearHip": [
+              24.0,
+              46.0
+            ],
+            "nearKnee": [
+              20.021,
+              49.574
+            ],
+            "nearAnkle": [
+              23.242,
+              51.148
+            ],
+            "nearToe": [
+              20.842,
+              53.148
+            ],
+            "farHip": [
+              33.525,
+              46.0
+            ],
+            "farKnee": [
+              32.605,
+              50.5
+            ],
+            "farAnkle": [
+              36.884,
+              53.0
+            ],
+            "farToe": [
+              34.484,
+              55
+            ],
+            "weaponTip": [
+              6.97,
+              6.075
+            ],
+            "weaponHeel": [
+              11.662,
+              52.84
+            ],
+            "clothBase": [
+              33.0,
+              23.0
+            ],
+            "clothTip": [
+              44.531,
+              43.713
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              34,
+              56
+            ]
+          }
+        }
+      ]
+    },
+    "charge": {
+      "referenceState": "Advance",
+      "loop": true,
+      "frames": [
+        {
+          "sprite": "goblin_elder_charge_left_00",
+          "startMs": 0,
+          "durationMs": 25,
+          "referencePhase": 0.0,
+          "joints": {
+            "pelvis": [
+              30,
+              45
+            ],
+            "chest": [
+              30,
+              34
+            ],
+            "neck": [
+              27,
+              24
+            ],
+            "head": [
+              25,
+              18
+            ],
+            "foreShoulder": [
+              25,
+              29
+            ],
+            "foreElbow": [
+              19,
+              36
+            ],
+            "foreHand": [
+              12,
+              29
+            ],
+            "backShoulder": [
+              36,
+              30
+            ],
+            "backElbow": [
+              36,
+              36
+            ],
+            "backHand": [
+              28,
+              30
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              9,
+              8
+            ],
+            "weaponHeel": [
+              9,
+              55
+            ],
+            "clothBase": [
+              33,
+              23
+            ],
+            "clothTip": [
+              44,
+              44
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ],
+            "staff": [
+              9,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_charge_left_01",
+          "startMs": 25,
+          "durationMs": 25,
+          "referencePhase": 0.1163,
+          "joints": {
+            "pelvis": [
+              28.95,
+              45.61
+            ],
+            "chest": [
+              26.5,
+              35.61
+            ],
+            "neck": [
+              23.5,
+              25.61
+            ],
+            "head": [
+              21.5,
+              19.61
+            ],
+            "foreShoulder": [
+              21.5,
+              30.61
+            ],
+            "foreElbow": [
+              16.9,
+              36.61
+            ],
+            "foreHand": [
+              12.934,
+              29
+            ],
+            "backShoulder": [
+              32.5,
+              31.61
+            ],
+            "backElbow": [
+              33.9,
+              36.61
+            ],
+            "backHand": [
+              26.95,
+              30.61
+            ],
+            "nearHip": [
+              24.0,
+              46.61
+            ],
+            "nearKnee": [
+              20.479,
+              50.805
+            ],
+            "nearAnkle": [
+              22.157,
+              53.0
+            ],
+            "nearToe": [
+              19.757,
+              55
+            ],
+            "farHip": [
+              33.525,
+              46.61
+            ],
+            "farKnee": [
+              33.177,
+              49.817
+            ],
+            "farAnkle": [
+              40.029,
+              51.023
+            ],
+            "farToe": [
+              37.629,
+              53.023
+            ],
+            "weaponTip": [
+              10.46,
+              7.932
+            ],
+            "weaponHeel": [
+              9.285,
+              54.917
+            ],
+            "clothBase": [
+              29.5,
+              24.61
+            ],
+            "clothTip": [
+              40.007,
+              45.862
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              20,
+              56
+            ],
+            "staff": [
+              9,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_charge_left_02",
+          "startMs": 50,
+          "durationMs": 25,
+          "referencePhase": 0.2326,
+          "joints": {
+            "pelvis": [
+              28.95,
+              45.794
+            ],
+            "chest": [
+              26.5,
+              35.794
+            ],
+            "neck": [
+              23.5,
+              25.794
+            ],
+            "head": [
+              21.5,
+              19.794
+            ],
+            "foreShoulder": [
+              21.5,
+              30.794
+            ],
+            "foreElbow": [
+              16.9,
+              36.794
+            ],
+            "foreHand": [
+              13.392,
+              26.67
+            ],
+            "backShoulder": [
+              32.5,
+              31.794
+            ],
+            "backElbow": [
+              33.9,
+              36.794
+            ],
+            "backHand": [
+              26.95,
+              30.794
+            ],
+            "nearHip": [
+              24.0,
+              46.794
+            ],
+            "nearKnee": [
+              20.982,
+              50.897
+            ],
+            "nearAnkle": [
+              23.163,
+              53.0
+            ],
+            "nearToe": [
+              20.763,
+              55
+            ],
+            "farHip": [
+              33.525,
+              46.794
+            ],
+            "farKnee": [
+              32.78,
+              49.494
+            ],
+            "farAnkle": [
+              39.235,
+              50.195
+            ],
+            "farToe": [
+              36.835,
+              52.195
+            ],
+            "weaponTip": [
+              8.31,
+              6.075
+            ],
+            "weaponHeel": [
+              13.002,
+              52.84
+            ],
+            "clothBase": [
+              29.5,
+              24.794
+            ],
+            "clothTip": [
+              39.763,
+              46.164
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              21,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_charge_left_03",
+          "startMs": 75,
+          "durationMs": 25,
+          "referencePhase": 0.3488,
+          "joints": {
+            "pelvis": [
+              28.95,
+              45.0
+            ],
+            "chest": [
+              26.5,
+              35.0
+            ],
+            "neck": [
+              23.5,
+              25.0
+            ],
+            "head": [
+              21.5,
+              19.0
+            ],
+            "foreShoulder": [
+              21.5,
+              30.0
+            ],
+            "foreElbow": [
+              16.9,
+              36.0
+            ],
+            "foreHand": [
+              13.139,
+              26.67
+            ],
+            "backShoulder": [
+              32.5,
+              31.0
+            ],
+            "backElbow": [
+              33.9,
+              36.0
+            ],
+            "backHand": [
+              26.95,
+              30.0
+            ],
+            "nearHip": [
+              24.0,
+              46.0
+            ],
+            "nearKnee": [
+              21.661,
+              50.5
+            ],
+            "nearAnkle": [
+              24.523,
+              53.0
+            ],
+            "nearToe": [
+              22.123,
+              55
+            ],
+            "farHip": [
+              33.525,
+              46.0
+            ],
+            "farKnee": [
+              30.953,
+              48.799
+            ],
+            "farAnkle": [
+              35.581,
+              49.599
+            ],
+            "farToe": [
+              33.181,
+              51.599
+            ],
+            "weaponTip": [
+              8.057,
+              6.075
+            ],
+            "weaponHeel": [
+              12.749,
+              52.84
+            ],
+            "clothBase": [
+              29.5,
+              24.0
+            ],
+            "clothTip": [
+              39.898,
+              45.305
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              22,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_charge_left_04",
+          "startMs": 100,
+          "durationMs": 30,
+          "referencePhase": 0.4651,
+          "joints": {
+            "pelvis": [
+              28.95,
+              45.0
+            ],
+            "chest": [
+              26.5,
+              35.0
+            ],
+            "neck": [
+              23.5,
+              25.0
+            ],
+            "head": [
+              21.5,
+              19.0
+            ],
+            "foreShoulder": [
+              21.5,
+              30.0
+            ],
+            "foreElbow": [
+              16.9,
+              36.0
+            ],
+            "foreHand": [
+              12.304,
+              29
+            ],
+            "backShoulder": [
+              32.5,
+              31.0
+            ],
+            "backElbow": [
+              33.9,
+              36.0
+            ],
+            "backHand": [
+              26.95,
+              30.0
+            ],
+            "nearHip": [
+              24.0,
+              46.0
+            ],
+            "nearKnee": [
+              22.456,
+              50.5
+            ],
+            "nearAnkle": [
+              26.111,
+              53.0
+            ],
+            "nearToe": [
+              23.711,
+              55
+            ],
+            "farHip": [
+              33.525,
+              46.0
+            ],
+            "farKnee": [
+              30.159,
+              49.75
+            ],
+            "farAnkle": [
+              33.992,
+              51.5
+            ],
+            "farToe": [
+              31.592,
+              53.5
+            ],
+            "weaponTip": [
+              9.83,
+              7.932
+            ],
+            "weaponHeel": [
+              8.655,
+              54.917
+            ],
+            "clothBase": [
+              29.5,
+              24.0
+            ],
+            "clothTip": [
+              40.34,
+              45.083
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              24,
+              56
+            ],
+            "staff": [
+              9,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_charge_left_05",
+          "startMs": 130,
+          "durationMs": 30,
+          "referencePhase": 0.6047,
+          "joints": {
+            "pelvis": [
+              28.95,
+              45.549
+            ],
+            "chest": [
+              26.5,
+              35.549
+            ],
+            "neck": [
+              23.5,
+              25.549
+            ],
+            "head": [
+              21.5,
+              19.549
+            ],
+            "foreShoulder": [
+              21.5,
+              30.549
+            ],
+            "foreElbow": [
+              16.9,
+              36.549
+            ],
+            "foreHand": [
+              11.144,
+              29
+            ],
+            "backShoulder": [
+              32.5,
+              31.549
+            ],
+            "backElbow": [
+              33.9,
+              36.549
+            ],
+            "backHand": [
+              26.95,
+              30.549
+            ],
+            "nearHip": [
+              24.0,
+              46.549
+            ],
+            "nearKnee": [
+              21.892,
+              49.823
+            ],
+            "nearAnkle": [
+              26.985,
+              51.096
+            ],
+            "nearToe": [
+              24.585,
+              53.096
+            ],
+            "farHip": [
+              33.525,
+              46.549
+            ],
+            "farKnee": [
+              31.318,
+              50.775
+            ],
+            "farAnkle": [
+              34.31,
+              53.0
+            ],
+            "farToe": [
+              31.91,
+              55
+            ],
+            "weaponTip": [
+              8.67,
+              7.932
+            ],
+            "weaponHeel": [
+              7.495,
+              54.917
+            ],
+            "clothBase": [
+              29.5,
+              24.549
+            ],
+            "clothTip": [
+              40.947,
+              45.309
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              32,
+              56
+            ],
+            "staff": [
+              7,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_charge_left_06",
+          "startMs": 160,
+          "durationMs": 30,
+          "referencePhase": 0.7442,
+          "joints": {
+            "pelvis": [
+              28.95,
+              45.702
+            ],
+            "chest": [
+              26.5,
+              35.702
+            ],
+            "neck": [
+              23.5,
+              25.702
+            ],
+            "head": [
+              21.5,
+              19.702
+            ],
+            "foreShoulder": [
+              21.5,
+              30.702
+            ],
+            "foreElbow": [
+              16.9,
+              36.702
+            ],
+            "foreHand": [
+              12.052,
+              26.67
+            ],
+            "backShoulder": [
+              32.5,
+              31.702
+            ],
+            "backElbow": [
+              33.9,
+              36.702
+            ],
+            "backHand": [
+              26.95,
+              30.702
+            ],
+            "nearHip": [
+              24.0,
+              46.702
+            ],
+            "nearKnee": [
+              21.445,
+              49.394
+            ],
+            "nearAnkle": [
+              26.089,
+              50.086
+            ],
+            "nearToe": [
+              23.689,
+              52.086
+            ],
+            "farHip": [
+              33.525,
+              46.702
+            ],
+            "farKnee": [
+              32.057,
+              50.851
+            ],
+            "farAnkle": [
+              35.788,
+              53.0
+            ],
+            "farToe": [
+              33.388,
+              55
+            ],
+            "weaponTip": [
+              6.97,
+              6.075
+            ],
+            "weaponHeel": [
+              11.662,
+              52.84
+            ],
+            "clothBase": [
+              29.5,
+              24.702
+            ],
+            "clothTip": [
+              41.228,
+              45.305
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              33,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_charge_left_07",
+          "startMs": 190,
+          "durationMs": 25,
+          "referencePhase": 0.8837,
+          "joints": {
+            "pelvis": [
+              28.95,
+              45.0
+            ],
+            "chest": [
+              26.5,
+              35.0
+            ],
+            "neck": [
+              23.5,
+              25.0
+            ],
+            "head": [
+              21.5,
+              19.0
+            ],
+            "foreShoulder": [
+              21.5,
+              30.0
+            ],
+            "foreElbow": [
+              16.9,
+              36.0
+            ],
+            "foreHand": [
+              12.052,
+              26.67
+            ],
+            "backShoulder": [
+              32.5,
+              31.0
+            ],
+            "backElbow": [
+              33.9,
+              36.0
+            ],
+            "backHand": [
+              26.95,
+              30.0
+            ],
+            "nearHip": [
+              24.0,
+              46.0
+            ],
+            "nearKnee": [
+              19.832,
+              49.192
+            ],
+            "nearAnkle": [
+              22.863,
+              50.384
+            ],
+            "nearToe": [
+              20.463,
+              52.384
+            ],
+            "farHip": [
+              33.525,
+              46.0
+            ],
+            "farKnee": [
+              33.162,
+              50.5
+            ],
+            "farAnkle": [
+              37.999,
+              53.0
+            ],
+            "farToe": [
+              35.599,
+              55
+            ],
+            "weaponTip": [
+              6.97,
+              6.075
+            ],
+            "weaponHeel": [
+              11.662,
+              52.84
+            ],
+            "clothBase": [
+              29.5,
+              24.0
+            ],
+            "clothTip": [
+              40.987,
+              44.737
+            ]
+          },
+          "contacts": {
+            "farFoot": [
+              36,
+              56
+            ]
+          }
+        }
+      ]
+    },
+    "attack": {
+      "referenceState": "Cast",
+      "loop": false,
+      "frames": [
+        {
+          "sprite": "goblin_elder_attack_left_00",
+          "startMs": 0,
+          "durationMs": 65,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              30,
+              45
+            ],
+            "chest": [
+              30,
+              34
+            ],
+            "neck": [
+              27,
+              24
+            ],
+            "head": [
+              25,
+              18
+            ],
+            "foreShoulder": [
+              25,
+              29
+            ],
+            "foreElbow": [
+              19,
+              36
+            ],
+            "foreHand": [
+              12,
+              29
+            ],
+            "backShoulder": [
+              36,
+              30
+            ],
+            "backElbow": [
+              36,
+              36
+            ],
+            "backHand": [
+              28,
+              30
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              9,
+              8
+            ],
+            "weaponHeel": [
+              9,
+              55
+            ],
+            "clothBase": [
+              33,
+              23
+            ],
+            "clothTip": [
+              44,
+              44
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ],
+            "staff": [
+              9,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_attack_left_01",
+          "startMs": 65,
+          "durationMs": 105,
+          "referencePhase": 0.14,
+          "joints": {
+            "pelvis": [
+              29.929,
+              45.0
+            ],
+            "chest": [
+              30,
+              33
+            ],
+            "neck": [
+              27,
+              23
+            ],
+            "head": [
+              25,
+              17
+            ],
+            "foreShoulder": [
+              25,
+              28
+            ],
+            "foreElbow": [
+              15.0,
+              28.5
+            ],
+            "foreHand": [
+              13,
+              27
+            ],
+            "backShoulder": [
+              36,
+              29
+            ],
+            "backElbow": [
+              35,
+              34
+            ],
+            "backHand": [
+              28,
+              24
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              7.508,
+              6.51
+            ],
+            "weaponHeel": [
+              13.134,
+              53.172
+            ],
+            "clothBase": [
+              33,
+              22
+            ],
+            "clothTip": [
+              43.43,
+              43.289
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_attack_left_02",
+          "startMs": 170,
+          "durationMs": 105,
+          "referencePhase": 0.28,
+          "joints": {
+            "pelvis": [
+              29.6,
+              45.0
+            ],
+            "chest": [
+              31,
+              32
+            ],
+            "neck": [
+              28,
+              22
+            ],
+            "head": [
+              26,
+              16
+            ],
+            "foreShoulder": [
+              26,
+              27
+            ],
+            "foreElbow": [
+              17.5,
+              27.0
+            ],
+            "foreHand": [
+              17,
+              25.779
+            ],
+            "backShoulder": [
+              37,
+              28
+            ],
+            "backElbow": [
+              34,
+              30
+            ],
+            "backHand": [
+              25,
+              20
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              9.094,
+              6.094
+            ],
+            "weaponHeel": [
+              20.266,
+              51.747
+            ],
+            "clothBase": [
+              34,
+              21
+            ],
+            "clothTip": [
+              44.272,
+              42.366
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_attack_left_03",
+          "startMs": 275,
+          "durationMs": 80,
+          "referencePhase": 0.42,
+          "joints": {
+            "pelvis": [
+              29.475,
+              45.0
+            ],
+            "chest": [
+              27,
+              34
+            ],
+            "neck": [
+              24,
+              24
+            ],
+            "head": [
+              22,
+              18
+            ],
+            "foreShoulder": [
+              22,
+              29
+            ],
+            "foreElbow": [
+              18.5,
+              30.5
+            ],
+            "foreHand": [
+              23,
+              30
+            ],
+            "backShoulder": [
+              33,
+              30
+            ],
+            "backElbow": [
+              27,
+              28
+            ],
+            "backHand": [
+              18,
+              25
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              7.463,
+              15.557
+            ],
+            "weaponHeel": [
+              37.016,
+              52.103
+            ],
+            "clothBase": [
+              30,
+              23
+            ],
+            "clothTip": [
+              40.644,
+              44.182
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_attack_left_04",
+          "startMs": 355,
+          "durationMs": 85,
+          "referencePhase": 0.68,
+          "joints": {
+            "pelvis": [
+              30.0,
+              45.0
+            ],
+            "chest": [
+              29,
+              35
+            ],
+            "neck": [
+              26,
+              25
+            ],
+            "head": [
+              24,
+              19
+            ],
+            "foreShoulder": [
+              24,
+              30
+            ],
+            "foreElbow": [
+              16.0,
+              30.0
+            ],
+            "foreHand": [
+              16,
+              28
+            ],
+            "backShoulder": [
+              35,
+              31
+            ],
+            "backElbow": [
+              31,
+              34
+            ],
+            "backHand": [
+              25,
+              28
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              7.12,
+              8.735
+            ],
+            "weaponHeel": [
+              20.56,
+              53.772
+            ],
+            "clothBase": [
+              32,
+              24
+            ],
+            "clothTip": [
+              43.659,
+              44.641
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_attack_left_05",
+          "startMs": 440,
+          "durationMs": 70,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              30,
+              45
+            ],
+            "chest": [
+              30,
+              34
+            ],
+            "neck": [
+              27,
+              24
+            ],
+            "head": [
+              25,
+              18
+            ],
+            "foreShoulder": [
+              25,
+              29
+            ],
+            "foreElbow": [
+              19,
+              36
+            ],
+            "foreHand": [
+              12,
+              29
+            ],
+            "backShoulder": [
+              36,
+              30
+            ],
+            "backElbow": [
+              36,
+              36
+            ],
+            "backHand": [
+              28,
+              30
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              9,
+              8
+            ],
+            "weaponHeel": [
+              9,
+              55
+            ],
+            "clothBase": [
+              33,
+              23
+            ],
+            "clothTip": [
+              44,
+              44
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ],
+            "staff": [
+              9,
+              56
+            ]
+          }
+        }
+      ]
+    },
+    "hurt": {
+      "referenceState": "Defeated",
+      "loop": false,
+      "frames": [
+        {
+          "sprite": "goblin_elder_hurt_left_00",
+          "startMs": 0,
+          "durationMs": 25,
+          "referencePhase": 0.14,
+          "joints": {
+            "pelvis": [
+              30.705,
+              46.246
+            ],
+            "chest": [
+              32.3,
+              33.655
+            ],
+            "neck": [
+              29.3,
+              23.655
+            ],
+            "head": [
+              27.3,
+              17.655
+            ],
+            "foreShoulder": [
+              27.3,
+              28.655
+            ],
+            "foreElbow": [
+              21.3,
+              35.655
+            ],
+            "foreHand": [
+              12.805,
+              28.651
+            ],
+            "backShoulder": [
+              38.3,
+              29.655
+            ],
+            "backElbow": [
+              38.3,
+              35.655
+            ],
+            "backHand": [
+              22.523,
+              31.935
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              7.888,
+              8.015
+            ],
+            "weaponHeel": [
+              12.206,
+              54.816
+            ],
+            "clothBase": [
+              35.3,
+              22.655
+            ],
+            "clothTip": [
+              45.73,
+              43.944
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_hurt_left_01",
+          "startMs": 25,
+          "durationMs": 25,
+          "referencePhase": 0.22,
+          "joints": {
+            "pelvis": [
+              30.956,
+              47.249
+            ],
+            "chest": [
+              34.4,
+              33.34
+            ],
+            "neck": [
+              31.4,
+              23.34
+            ],
+            "head": [
+              29.4,
+              17.34
+            ],
+            "foreShoulder": [
+              29.4,
+              28.34
+            ],
+            "foreElbow": [
+              23.4,
+              35.34
+            ],
+            "foreHand": [
+              13.54,
+              28.526
+            ],
+            "backShoulder": [
+              40.4,
+              29.34
+            ],
+            "backElbow": [
+              40.4,
+              35.34
+            ],
+            "backHand": [
+              20.015,
+              32.437
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              6.909,
+              8.376
+            ],
+            "weaponHeel": [
+              15.139,
+              54.65
+            ],
+            "clothBase": [
+              37.4,
+              22.34
+            ],
+            "clothTip": [
+              47.672,
+              43.706
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_hurt_left_02",
+          "startMs": 50,
+          "durationMs": 25,
+          "referencePhase": 0.1,
+          "joints": {
+            "pelvis": [
+              30.58,
+              45.744
+            ],
+            "chest": [
+              32.3,
+              33.655
+            ],
+            "neck": [
+              29.3,
+              23.655
+            ],
+            "head": [
+              27.3,
+              17.655
+            ],
+            "foreShoulder": [
+              27.3,
+              28.655
+            ],
+            "foreElbow": [
+              21.3,
+              35.655
+            ],
+            "foreHand": [
+              12.805,
+              28.651
+            ],
+            "backShoulder": [
+              38.3,
+              29.655
+            ],
+            "backElbow": [
+              38.3,
+              35.655
+            ],
+            "backHand": [
+              23.776,
+              31.685
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              7.888,
+              8.015
+            ],
+            "weaponHeel": [
+              12.206,
+              54.816
+            ],
+            "clothBase": [
+              35.3,
+              22.655
+            ],
+            "clothTip": [
+              45.866,
+              43.877
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_hurt_left_03",
+          "startMs": 75,
+          "durationMs": 25,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              30,
+              45
+            ],
+            "chest": [
+              30,
+              34
+            ],
+            "neck": [
+              27,
+              24
+            ],
+            "head": [
+              25,
+              18
+            ],
+            "foreShoulder": [
+              25,
+              29
+            ],
+            "foreElbow": [
+              19,
+              36
+            ],
+            "foreHand": [
+              12,
+              29
+            ],
+            "backShoulder": [
+              36,
+              30
+            ],
+            "backElbow": [
+              36,
+              36
+            ],
+            "backHand": [
+              28,
+              30
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              9,
+              8
+            ],
+            "weaponHeel": [
+              9,
+              55
+            ],
+            "clothBase": [
+              33,
+              23
+            ],
+            "clothTip": [
+              44,
+              44
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ],
+            "staff": [
+              9,
+              56
+            ]
+          }
+        }
+      ]
+    },
+    "dead": {
+      "referenceState": "Defeated",
+      "loop": false,
+      "frames": [
+        {
+          "sprite": "goblin_elder_dead_left_00",
+          "startMs": 0,
+          "durationMs": 30,
+          "referencePhase": 0,
+          "joints": {
+            "pelvis": [
+              30,
+              45
+            ],
+            "chest": [
+              30,
+              34
+            ],
+            "neck": [
+              27,
+              24
+            ],
+            "head": [
+              25,
+              18
+            ],
+            "foreShoulder": [
+              25,
+              29
+            ],
+            "foreElbow": [
+              19,
+              36
+            ],
+            "foreHand": [
+              12,
+              29
+            ],
+            "backShoulder": [
+              36,
+              30
+            ],
+            "backElbow": [
+              36,
+              36
+            ],
+            "backHand": [
+              28,
+              30
+            ],
+            "nearHip": [
+              24,
+              46
+            ],
+            "nearKnee": [
+              22,
+              50
+            ],
+            "nearAnkle": [
+              19,
+              53
+            ],
+            "nearToe": [
+              16,
+              55
+            ],
+            "farHip": [
+              33,
+              46
+            ],
+            "farKnee": [
+              34,
+              50
+            ],
+            "farAnkle": [
+              35,
+              53
+            ],
+            "farToe": [
+              32,
+              55
+            ],
+            "weaponTip": [
+              9,
+              8
+            ],
+            "weaponHeel": [
+              9,
+              55
+            ],
+            "clothBase": [
+              33,
+              23
+            ],
+            "clothTip": [
+              44,
+              44
+            ]
+          },
+          "contacts": {
+            "nearFoot": [
+              16,
+              56
+            ],
+            "farFoot": [
+              32,
+              56
+            ],
+            "staff": [
+              9,
+              56
+            ]
+          }
+        },
+        {
+          "sprite": "goblin_elder_dead_left_01",
+          "startMs": 30,
+          "durationMs": 40,
+          "referencePhase": 0.25,
+          "joints": {
+            "pelvis": [
+              33,
+              47
+            ],
+            "chest": [
+              27,
+              38
+            ],
+            "neck": [
+              24,
+              28
+            ],
+            "head": [
+              22,
+              22
+            ],
+            "foreShoulder": [
+              22,
+              33
+            ],
+            "foreElbow": [
+              16.99,
+              37.4
+            ],
+            "foreHand": [
+              16.488,
+              28.821
+            ],
+            "backShoulder": [
+              33,
+              34
+            ],
+            "backElbow": [
+              34.8,
+              37.6
+            ],
+            "backHand": [
+              25.75,
+              34
+            ],
+            "nearHip": [
+              24.92,
+              49.68
+            ],
+            "nearKnee": [
+              23.84,
+              51.84
+            ],
+            "nearAnkle": [
+              23.6,
+              53.92
+            ],
+            "nearToe": [
+              21.52,
+              55.0
+            ],
+            "farHip": [
+              34.84,
+              49.68
+            ],
+            "farKnee": [
+              36.76,
+              51.84
+            ],
+            "farAnkle": [
+              37.76,
+              53.92
+            ],
+            "farToe": [
+              34.76,
+              55.0
+            ],
+            "weaponTip": [
+              6.657,
+              10.024
+            ],
+            "weaponHeel": [
+              22.33,
+              54.333
+            ],
+            "clothBase": [
+              30,
+              27
+            ],
+            "clothTip": [
+              45.318,
+              45.093
+            ]
+          },
+          "contacts": {}
+        },
+        {
+          "sprite": "goblin_elder_dead_left_02",
+          "startMs": 70,
+          "durationMs": 40,
+          "referencePhase": 0.65,
+          "joints": {
+            "pelvis": [
+              33,
+              49
+            ],
+            "chest": [
+              21,
+              46
+            ],
+            "neck": [
+              18,
+              36
+            ],
+            "head": [
+              16,
+              30
+            ],
+            "foreShoulder": [
+              16,
+              41
+            ],
+            "foreElbow": [
+              12.97,
+              40.2
+            ],
+            "foreHand": [
+              21.203,
+              31.639
+            ],
+            "backShoulder": [
+              27,
+              42
+            ],
+            "backElbow": [
+              32.4,
+              40.8
+            ],
+            "backHand": [
+              21.25,
+              42
+            ],
+            "nearHip": [
+              28.6,
+              52.688
+            ],
+            "nearKnee": [
+              30.28,
+              52.088
+            ],
+            "nearAnkle": [
+              31.88,
+              53.497
+            ],
+            "nearToe": [
+              28.632,
+              54.328
+            ],
+            "farHip": [
+              40.36,
+              52.688
+            ],
+            "farKnee": [
+              44.12,
+              53.68
+            ],
+            "farAnkle": [
+              48.377,
+              54.84
+            ],
+            "farToe": [
+              46.297,
+              55.0
+            ],
+            "weaponTip": [
+              5.665,
+              17.196
+            ],
+            "weaponHeel": [
+              35.219,
+              53.742
+            ],
+            "clothBase": [
+              24,
+              33.553
+            ],
+            "clothTip": [
+              42.897,
+              47.868
+            ]
+          },
+          "contacts": {}
+        },
+        {
+          "sprite": "goblin_elder_dead_left_03",
+          "startMs": 110,
+          "durationMs": 40,
+          "referencePhase": 1,
+          "joints": {
+            "pelvis": [
+              33,
+              51
+            ],
+            "chest": [
+              16,
+              51
+            ],
+            "neck": [
+              13,
+              41
+            ],
+            "head": [
+              11,
+              35
+            ],
+            "foreShoulder": [
+              11,
+              46
+            ],
+            "foreElbow": [
+              9.62,
+              41.95
+            ],
+            "foreHand": [
+              24.725,
+              32.91
+            ],
+            "backShoulder": [
+              22,
+              47
+            ],
+            "backElbow": [
+              30.4,
+              42.8
+            ],
+            "backHand": [
+              17.5,
+              47
+            ],
+            "nearHip": [
+              28.6,
+              53.36
+            ],
+            "nearKnee": [
+              30.28,
+              52.76
+            ],
+            "nearAnkle": [
+              31.88,
+              54.84
+            ],
+            "nearToe": [
+              27.96,
+              55.0
+            ],
+            "farHip": [
+              40.36,
+              53.36
+            ],
+            "farKnee": [
+              44.12,
+              53.68
+            ],
+            "farAnkle": [
+              49.72,
+              54.84
+            ],
+            "farToe": [
+              47.64,
+              55.0
+            ],
+            "weaponTip": [
+              5.261,
+              24.476
+            ],
+            "weaponHeel": [
+              45.31,
+              49.074
+            ],
+            "clothBase": [
+              19,
+              37.703
+            ],
+            "clothTip": [
+              40.565,
+              47.548
+            ]
+          },
+          "contacts": {}
+        }
+      ]
+    }
+  }
+}

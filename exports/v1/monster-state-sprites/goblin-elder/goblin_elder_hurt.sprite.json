@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 256,
+  "height": 64,
+  "cell": 64,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "cfd8091f50b50be10a4a3908d6002b7eb8e4695bc588f780d624c6973b0cc175",
+  "sprites": [
+    {
+      "name": "goblin_elder_hurt_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "goblin_elder_hurt_left_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "goblin_elder_hurt_left_02",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "goblin_elder_hurt_left_03",
+      "x": 192,
+      "y": 0
+    }
+  ]
+}
