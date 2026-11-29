@@ -15,12 +15,12 @@
 
 ## 기본 전투 주문 5종 · AI 카드 제작
 
-파이어 볼트, 아이스 볼트, 차지드 볼트, 매직 볼트, 매직 실드 카드를 만들 때는 [기본 주문 매핑](skill-art/basic/manifest.json)을 먼저 읽는다. [다섯 장 비교](skill-art/basic/preview.png)는 매핑 순서대로 배치되어 있다.
+파이어 볼트, 아이스 볼트, 차지드 볼트, 매직 미사일, 매직 실드 카드를 만들 때는 [기본 주문 매핑](skill-art/basic/manifest.json)을 먼저 읽는다. [다섯 장 비교](skill-art/basic/preview.png)는 매핑 순서대로 배치되어 있다.
 
-1. 표시 이름은 `nameKo`, 조회 키는 `id`를 쓴다. 매직 미사일(Magic Missile)은 매직 볼트(`magic-bolt`)로 찾는다. 파일 경로의 기준은 모두 `exports/v1/`이다.
+1. 한글 이름은 `nameKo`, 조회 키는 `id`를 쓴다. `Magic Missile`의 기존 에셋 조회 키는 `magic-bolt`다. 파일 경로의 기준은 모두 `exports/v1/`이다.
 2. `frame`을 열고 투명 PNG `art`를 원래 크기 28×26px로 (8, 8)에 합성한다. 44×64px 카드에 주문명과 게임에서 받은 숫자를 위의 이름 띠와 숫자 칸에 그린다. 배율은 정수배, 필터는 Point를 쓴다.
-3. 새 변형을 그릴 때는 `art`를 구도 기준으로, `motif`와 `effectSheet`를 형태·색상 기준으로 삼는다. 매직 볼트와 매직 실드는 번개 카드와 같은 남색 이름 띠 프레임을 쓴다. 매직 실드의 `blockSheet`는 피격 섬광 참조다.
-4. 파이어 볼트, 아이스 볼트, 매직 볼트의 `effectSheet`는 비행 시트다. 같은 항목의 `effectManifest`에서 시전·적중 시트와 재생 정보를 찾는다.
+3. 새 변형을 그릴 때는 `art`를 구도 기준으로, `motif`와 `effectSheet`를 형태·색상 기준으로 삼는다. 매직 미사일과 매직 실드는 번개 카드와 같은 남색 이름 띠 프레임을 쓴다. 매직 실드의 `blockSheet`는 피격 섬광 참조다.
+4. 파이어 볼트, 아이스 볼트, 매직 미사일의 `effectSheet`는 비행 시트다. 같은 항목의 `effectManifest`에서 시전·적중 시트와 재생 정보를 찾는다.
 
 ## 확장 전투 주문 아이콘 4종
 

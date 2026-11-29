@@ -41,17 +41,17 @@
       "art": "wood-spell-cards/skill-art/basic/charged-bolt.png",
       "frame": "wood-spell-cards/skill-art/lightning/frame.png",
       "effectSheet": "spell-effects/spritesheets/lightning/charged-bolt-orb.png",
-      "motif": "서로 다른 각도로 회전하는 번개 조각 세 개"
+      "motif": "큰 보랏빛 번개 조각 하나와 바깥을 향한 작은 번개 조각 두 개"
     },
     {
       "id": "magic-bolt",
-      "nameKo": "매직 볼트",
+      "nameKo": "매직 미사일",
       "effectName": "Magic Missile",
       "art": "wood-spell-cards/skill-art/basic/magic-bolt.png",
       "frame": "wood-spell-cards/skill-art/lightning/frame.png",
       "effectSheet": "spell-effects/compact-bolts/magic-bolt-flight.png",
       "effectManifest": "spell-effects/compact-bolts/manifest.json",
-      "motif": "둥근 파란 에너지 구체에서 빠져나오는 빛의 화살"
+      "motif": "푸른 잔광을 끌며 대각선으로 뻗는 빛의 화살"
     },
     {
       "id": "magic-shield",

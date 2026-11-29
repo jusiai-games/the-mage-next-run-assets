@@ -13,4 +13,4 @@
 
 ## 주문 에셋
 
-- 현재 주문은 파이어 볼트, 아이스 볼트, 차지드 볼트, 매직 볼트, 매직 실드 다섯 가지다. 주문 이미지는 [공식 주문 매핑](exports/v1/wood-spell-cards/skill-art/basic/manifest.json)의 art, frame, effectSheet와 선택적 blockSheet에서 찾는다. 이전 제작 스크립트나 백업은 이미지 선택 기준으로 사용하지 않는다.
+- 현재 주문은 파이어 볼트, 아이스 볼트, 차지드 볼트, 매직 미사일, 매직 실드 다섯 가지다. 주문 이미지는 [공식 주문 매핑](exports/v1/wood-spell-cards/skill-art/basic/manifest.json)의 art, frame, effectSheet와 선택적 blockSheet에서 찾는다. 이전 제작 스크립트나 백업은 이미지 선택 기준으로 사용하지 않는다.
