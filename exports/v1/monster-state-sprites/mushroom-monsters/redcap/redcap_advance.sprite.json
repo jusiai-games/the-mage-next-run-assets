@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 384,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "744a614ed1883e3b9ce57040346b1c48dcb916d94e83ebd152a2261d6be2bbae",
+  "sprites": [
+    {
+      "name": "redcap_advance_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "redcap_advance_left_01",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "redcap_advance_left_02",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "redcap_advance_left_03",
+      "x": 96,
+      "y": 0
+    },
+    {
+      "name": "redcap_advance_left_04",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "redcap_advance_left_05",
+      "x": 160,
+      "y": 0
+    },
+    {
+      "name": "redcap_advance_left_06",
+      "x": 192,
+      "y": 0
+    },
+    {
+      "name": "redcap_advance_left_07",
+      "x": 224,
+      "y": 0
+    },
+    {
+      "name": "redcap_advance_left_08",
+      "x": 256,
+      "y": 0
+    },
+    {
+      "name": "redcap_advance_left_09",
+      "x": 288,
+      "y": 0
+    },
+    {
+      "name": "redcap_advance_left_10",
+      "x": 320,
+      "y": 0
+    },
+    {
+      "name": "redcap_advance_left_11",
+      "x": 352,
+      "y": 0
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 96,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "1242da7587f58164e847784073e577da96ce6621dbec63b96e4fd62305032839",
+  "sprites": [
+    {
+      "name": "redcap_idle_left_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "redcap_idle_left_01",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "redcap_idle_left_02",
+      "x": 64,
+      "y": 0
+    }
+  ]
+}

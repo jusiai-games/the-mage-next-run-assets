@@ -38,6 +38,10 @@
 
 [잿갈기 우두머리](wolf-pack-boss/README.md)는 초원 단독 늑대 보스다. 64×64px 셀 안에 대기·전진·돌진·공격·피격·사망 33프레임을 담았다. 공격 시작 275ms의 물기 접점과 분할 정보는 매니페스트의 wolf-pack-boss 항목에 있다.
 
+## 초원 버섯 몬스터
+
+[붉은갓·포자갓·이끼갓](mushroom-monsters/README.md)은 32×32px 일반 몬스터다. 돌진 물기, 낮은 독 숨결, 원형 포자 폭발을 각각 재생한다. 공격 자세와 앞·뒤 이펙트는 상태 매니페스트의 `redcap`, `sporecap`, `mosscap` 항목에 연결했다.
+
 ## Unity 연결
 
 - PNG와 `.sprite.json`을 같은 이름으로 `Assets/Art/` 아래에 복사하면 게임의 `PixelArtImporter`가 분할, 피벗, 32 PPU, Point 필터를 설정한다. 현재 `EnemyController`는 텍스처 픽셀을 읽어 상태 이펙트 위치를 정하므로 몸체 텍스처에 **Read/Write Enabled**를 켠다.

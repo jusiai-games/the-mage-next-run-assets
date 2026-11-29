@@ -38,6 +38,524 @@
     "layer": "below body"
   },
   "monsters": {
+    "redcap": {
+      "label": "붉은갓",
+      "frame_size": [
+        32,
+        32
+      ],
+      "pivot_top_left": [
+        16,
+        28
+      ],
+      "body_scale_baked": 1,
+      "shadow_display_scale": 1,
+      "palette": {
+        "outline_hex": "#301F29",
+        "allowed_hex": [
+          "#301F29",
+          "#4E2930",
+          "#6C302F",
+          "#923B3D",
+          "#B34D49",
+          "#CC6054",
+          "#E68569",
+          "#604638",
+          "#8C6850",
+          "#B98A67",
+          "#D2AA81",
+          "#F1D0A4",
+          "#EFB158",
+          "#F9D883"
+        ]
+      },
+      "clips": {
+        "idle": {
+          "sheet": "mushroom-monsters/redcap/redcap_idle.png",
+          "slicing": "mushroom-monsters/redcap/redcap_idle.sprite.json",
+          "duration_ms": [
+            400,
+            140,
+            150
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "mushroom-monsters/redcap/redcap_advance.png",
+          "slicing": "mushroom-monsters/redcap/redcap_advance.sprite.json",
+          "duration_ms": [
+            50,
+            40,
+            40,
+            40,
+            50,
+            40,
+            50,
+            40,
+            40,
+            40,
+            50,
+            60
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "mushroom-monsters/redcap/redcap_charge.png",
+          "slicing": "mushroom-monsters/redcap/redcap_charge.sprite.json",
+          "duration_ms": [
+            25,
+            20,
+            20,
+            15,
+            20,
+            15,
+            15,
+            20,
+            15,
+            15,
+            15,
+            20
+          ],
+          "loop": true
+        },
+        "hurt": {
+          "sheet": "mushroom-monsters/redcap/redcap_hurt.png",
+          "slicing": "mushroom-monsters/redcap/redcap_hurt.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "mushroom-monsters/redcap/redcap_dead.png",
+          "slicing": "mushroom-monsters/redcap/redcap_dead.sprite.json",
+          "duration_ms": [
+            30,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        },
+        "attack": {
+          "sheet": "mushroom-monsters/redcap/redcap_attack.png",
+          "slicing": "mushroom-monsters/redcap/redcap_attack.sprite.json",
+          "duration_ms": [
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40
+          ],
+          "loop": false,
+          "visual_impact": {
+            "zero_based_frame": 9,
+            "time_ms": 360
+          },
+          "cue_from_initial_pivot_px": [
+            -27,
+            -13
+          ],
+          "effects": {
+            "below": {
+              "sheet": "mushroom-monsters/redcap/redcap_attack_below.png",
+              "cell": [
+                96,
+                48
+              ],
+              "columns": 8,
+              "pivot_top_left": [
+                48,
+                32
+              ],
+              "frames": 14,
+              "anchor": "attack_start_world_pivot"
+            },
+            "above": {
+              "sheet": "mushroom-monsters/redcap/redcap_attack_above.png",
+              "cell": [
+                96,
+                48
+              ],
+              "columns": 8,
+              "pivot_top_left": [
+                48,
+                32
+              ],
+              "frames": 14,
+              "anchor": "attack_start_world_pivot"
+            }
+          },
+          "preview_lunge_x_by_frame_px": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            -4,
+            -11,
+            -18,
+            -19,
+            -19,
+            -19,
+            -19
+          ],
+          "attack_contact_px": [
+            7,
+            15
+          ]
+        }
+      }
+    },
+    "sporecap": {
+      "label": "포자갓",
+      "frame_size": [
+        32,
+        32
+      ],
+      "pivot_top_left": [
+        16,
+        28
+      ],
+      "body_scale_baked": 1,
+      "shadow_display_scale": 1,
+      "palette": {
+        "outline_hex": "#2A213A",
+        "allowed_hex": [
+          "#2A213A",
+          "#4C2950",
+          "#693362",
+          "#884778",
+          "#AA6499",
+          "#C17EAB",
+          "#554463",
+          "#75577F",
+          "#A183A5",
+          "#C1A3C1",
+          "#DCC1D6",
+          "#346461",
+          "#64A499",
+          "#A3DEC3"
+        ]
+      },
+      "clips": {
+        "idle": {
+          "sheet": "mushroom-monsters/sporecap/sporecap_idle.png",
+          "slicing": "mushroom-monsters/sporecap/sporecap_idle.sprite.json",
+          "duration_ms": [
+            400,
+            140,
+            150
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "mushroom-monsters/sporecap/sporecap_advance.png",
+          "slicing": "mushroom-monsters/sporecap/sporecap_advance.sprite.json",
+          "duration_ms": [
+            50,
+            40,
+            40,
+            40,
+            50,
+            40,
+            50,
+            40,
+            40,
+            40,
+            50,
+            60
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "mushroom-monsters/sporecap/sporecap_charge.png",
+          "slicing": "mushroom-monsters/sporecap/sporecap_charge.sprite.json",
+          "duration_ms": [
+            25,
+            20,
+            20,
+            15,
+            20,
+            15,
+            15,
+            20,
+            15,
+            15,
+            15,
+            20
+          ],
+          "loop": true
+        },
+        "hurt": {
+          "sheet": "mushroom-monsters/sporecap/sporecap_hurt.png",
+          "slicing": "mushroom-monsters/sporecap/sporecap_hurt.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "mushroom-monsters/sporecap/sporecap_dead.png",
+          "slicing": "mushroom-monsters/sporecap/sporecap_dead.sprite.json",
+          "duration_ms": [
+            30,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        },
+        "attack": {
+          "sheet": "mushroom-monsters/sporecap/sporecap_attack.png",
+          "slicing": "mushroom-monsters/sporecap/sporecap_attack.sprite.json",
+          "duration_ms": [
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40
+          ],
+          "loop": false,
+          "visual_impact": {
+            "zero_based_frame": 8,
+            "time_ms": 320
+          },
+          "cue_from_initial_pivot_px": [
+            -10,
+            -11
+          ],
+          "effects": {
+            "above": {
+              "sheet": "mushroom-monsters/sporecap/sporecap_attack_above.png",
+              "cell": [
+                96,
+                48
+              ],
+              "columns": 8,
+              "pivot_top_left": [
+                48,
+                32
+              ],
+              "frames": 23,
+              "anchor": "attack_start_world_pivot"
+            }
+          }
+        }
+      }
+    },
+    "mosscap": {
+      "label": "이끼갓",
+      "frame_size": [
+        32,
+        32
+      ],
+      "pivot_top_left": [
+        16,
+        28
+      ],
+      "body_scale_baked": 1,
+      "shadow_display_scale": 1,
+      "palette": {
+        "outline_hex": "#2C2B25",
+        "allowed_hex": [
+          "#2C2B25",
+          "#43452C",
+          "#565832",
+          "#6C713E",
+          "#838B4C",
+          "#A2A65F",
+          "#554133",
+          "#735540",
+          "#967754",
+          "#BB9370",
+          "#D4AE82",
+          "#E9BF8D",
+          "#F0AA51",
+          "#F2CC79"
+        ]
+      },
+      "clips": {
+        "idle": {
+          "sheet": "mushroom-monsters/mosscap/mosscap_idle.png",
+          "slicing": "mushroom-monsters/mosscap/mosscap_idle.sprite.json",
+          "duration_ms": [
+            400,
+            140,
+            150
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "mushroom-monsters/mosscap/mosscap_advance.png",
+          "slicing": "mushroom-monsters/mosscap/mosscap_advance.sprite.json",
+          "duration_ms": [
+            50,
+            40,
+            40,
+            40,
+            50,
+            40,
+            50,
+            40,
+            40,
+            40,
+            50,
+            60
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "mushroom-monsters/mosscap/mosscap_charge.png",
+          "slicing": "mushroom-monsters/mosscap/mosscap_charge.sprite.json",
+          "duration_ms": [
+            25,
+            20,
+            20,
+            15,
+            20,
+            15,
+            15,
+            20,
+            15,
+            15,
+            15,
+            20
+          ],
+          "loop": true
+        },
+        "hurt": {
+          "sheet": "mushroom-monsters/mosscap/mosscap_hurt.png",
+          "slicing": "mushroom-monsters/mosscap/mosscap_hurt.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "mushroom-monsters/mosscap/mosscap_dead.png",
+          "slicing": "mushroom-monsters/mosscap/mosscap_dead.sprite.json",
+          "duration_ms": [
+            30,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        },
+        "attack": {
+          "sheet": "mushroom-monsters/mosscap/mosscap_attack.png",
+          "slicing": "mushroom-monsters/mosscap/mosscap_attack.sprite.json",
+          "duration_ms": [
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40
+          ],
+          "loop": false,
+          "visual_impact": {
+            "zero_based_frame": 11,
+            "time_ms": 440
+          },
+          "cue_from_initial_pivot_px": [
+            0,
+            -19
+          ],
+          "effects": {
+            "below": {
+              "sheet": "mushroom-monsters/mosscap/mosscap_attack_below.png",
+              "cell": [
+                96,
+                48
+              ],
+              "columns": 8,
+              "pivot_top_left": [
+                48,
+                32
+              ],
+              "frames": 28,
+              "anchor": "attack_start_world_pivot"
+            },
+            "above": {
+              "sheet": "mushroom-monsters/mosscap/mosscap_attack_above.png",
+              "cell": [
+                96,
+                48
+              ],
+              "columns": 8,
+              "pivot_top_left": [
+                48,
+                32
+              ],
+              "frames": 28,
+              "anchor": "attack_start_world_pivot"
+            }
+          }
+        }
+      }
+    },
     "wolf-pack-boss": {
       "label": "잿갈기 우두머리",
       "frame_size": [
