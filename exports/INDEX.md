@@ -11,6 +11,7 @@
 | 에셋 | 프레임과 타이밍 |
 | --- | --- |
 | [마법사 주인공](v1/wizard/README.md) | 걷기 10, 대기 5, 시전 8, 쓰러짐 6. 시전 시작 100ms에 발사 |
+| [마을과 길의 빈손 NPC](v1/town-npcs/README.md) | 12종, 총 84프레임. 각 캐릭터 대기 1, 걷기 6. 걷기 한 주기 400ms |
 | [초원 슬라임](v1/meadow-slime/README.md) | 전진 18, 공격 6, 대기 3, 피격 4, 사망 4. 전진 한 주기 540ms, 공격 판정 275ms |
 | [고블린과 왕관 슬라임](v1/monster-state-sprites/README.md) | 3종, 총 101프레임. 전진·돌진·공격·사망 상태와 대기·피격 클립 |
 | [잿갈기 우두머리](v1/monster-state-sprites/wolf-pack-boss/README.md) | 64×64px, 상태별 시트 6개와 총 33프레임. 물기 접점 275ms |

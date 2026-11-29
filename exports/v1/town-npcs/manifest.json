@@ -1,0 +1,633 @@
+{
+  "version": 1,
+  "cellPx": [
+    32,
+    32
+  ],
+  "pivotTopLeftPx": [
+    16,
+    28
+  ],
+  "ppu": 32,
+  "facing": "right",
+  "filter": "Point",
+  "motionSpace": "sprite-local",
+  "equipment": "none",
+  "visualReference": "../wizard/idle/hood_staff_idle.png",
+  "skeleton": "skeleton-poses.json",
+  "palette": "palette.json",
+  "characters": [
+    {
+      "id": "flower-girl",
+      "name": "꽃 파는 아이",
+      "age": 8,
+      "gender": "여아",
+      "heightPx": 22,
+      "sheet": "sprites/flower-girl.png",
+      "slicing": "sprites/flower-girl.sprite.json",
+      "states": {
+        "Idle": {
+          "playback": "hold",
+          "sprite": "flower_girl_idle_right_00"
+        },
+        "Walk": {
+          "playback": "loop",
+          "durationMs": 400,
+          "frames": [
+            {
+              "sprite": "flower_girl_walk_right_00",
+              "startMs": 0,
+              "durationMs": 70
+            },
+            {
+              "sprite": "flower_girl_walk_right_01",
+              "startMs": 70,
+              "durationMs": 60
+            },
+            {
+              "sprite": "flower_girl_walk_right_02",
+              "startMs": 130,
+              "durationMs": 70
+            },
+            {
+              "sprite": "flower_girl_walk_right_03",
+              "startMs": 200,
+              "durationMs": 70
+            },
+            {
+              "sprite": "flower_girl_walk_right_04",
+              "startMs": 270,
+              "durationMs": 60
+            },
+            {
+              "sprite": "flower_girl_walk_right_05",
+              "startMs": 330,
+              "durationMs": 70
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "orchard-boy",
+      "name": "과수원 아이",
+      "age": 10,
+      "gender": "남아",
+      "heightPx": 23,
+      "sheet": "sprites/orchard-boy.png",
+      "slicing": "sprites/orchard-boy.sprite.json",
+      "states": {
+        "Idle": {
+          "playback": "hold",
+          "sprite": "orchard_boy_idle_right_00"
+        },
+        "Walk": {
+          "playback": "loop",
+          "durationMs": 400,
+          "frames": [
+            {
+              "sprite": "orchard_boy_walk_right_00",
+              "startMs": 0,
+              "durationMs": 70
+            },
+            {
+              "sprite": "orchard_boy_walk_right_01",
+              "startMs": 70,
+              "durationMs": 60
+            },
+            {
+              "sprite": "orchard_boy_walk_right_02",
+              "startMs": 130,
+              "durationMs": 70
+            },
+            {
+              "sprite": "orchard_boy_walk_right_03",
+              "startMs": 200,
+              "durationMs": 70
+            },
+            {
+              "sprite": "orchard_boy_walk_right_04",
+              "startMs": 270,
+              "durationMs": 60
+            },
+            {
+              "sprite": "orchard_boy_walk_right_05",
+              "startMs": 330,
+              "durationMs": 70
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "kite-child",
+      "name": "연 만드는 아이",
+      "age": 11,
+      "gender": "논바이너리",
+      "heightPx": 23,
+      "sheet": "sprites/kite-child.png",
+      "slicing": "sprites/kite-child.sprite.json",
+      "states": {
+        "Idle": {
+          "playback": "hold",
+          "sprite": "kite_child_idle_right_00"
+        },
+        "Walk": {
+          "playback": "loop",
+          "durationMs": 400,
+          "frames": [
+            {
+              "sprite": "kite_child_walk_right_00",
+              "startMs": 0,
+              "durationMs": 70
+            },
+            {
+              "sprite": "kite_child_walk_right_01",
+              "startMs": 70,
+              "durationMs": 60
+            },
+            {
+              "sprite": "kite_child_walk_right_02",
+              "startMs": 130,
+              "durationMs": 70
+            },
+            {
+              "sprite": "kite_child_walk_right_03",
+              "startMs": 200,
+              "durationMs": 70
+            },
+            {
+              "sprite": "kite_child_walk_right_04",
+              "startMs": 270,
+              "durationMs": 60
+            },
+            {
+              "sprite": "kite_child_walk_right_05",
+              "startMs": 330,
+              "durationMs": 70
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "courier",
+      "name": "견습 전령",
+      "age": 15,
+      "gender": "여성",
+      "heightPx": 25,
+      "sheet": "sprites/courier.png",
+      "slicing": "sprites/courier.sprite.json",
+      "states": {
+        "Idle": {
+          "playback": "hold",
+          "sprite": "courier_idle_right_00"
+        },
+        "Walk": {
+          "playback": "loop",
+          "durationMs": 400,
+          "frames": [
+            {
+              "sprite": "courier_walk_right_00",
+              "startMs": 0,
+              "durationMs": 70
+            },
+            {
+              "sprite": "courier_walk_right_01",
+              "startMs": 70,
+              "durationMs": 60
+            },
+            {
+              "sprite": "courier_walk_right_02",
+              "startMs": 130,
+              "durationMs": 70
+            },
+            {
+              "sprite": "courier_walk_right_03",
+              "startMs": 200,
+              "durationMs": 70
+            },
+            {
+              "sprite": "courier_walk_right_04",
+              "startMs": 270,
+              "durationMs": 60
+            },
+            {
+              "sprite": "courier_walk_right_05",
+              "startMs": 330,
+              "durationMs": 70
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "shepherd",
+      "name": "양치기",
+      "age": 17,
+      "gender": "남성",
+      "heightPx": 24,
+      "sheet": "sprites/shepherd.png",
+      "slicing": "sprites/shepherd.sprite.json",
+      "states": {
+        "Idle": {
+          "playback": "hold",
+          "sprite": "shepherd_idle_right_00"
+        },
+        "Walk": {
+          "playback": "loop",
+          "durationMs": 400,
+          "frames": [
+            {
+              "sprite": "shepherd_walk_right_00",
+              "startMs": 0,
+              "durationMs": 70
+            },
+            {
+              "sprite": "shepherd_walk_right_01",
+              "startMs": 70,
+              "durationMs": 60
+            },
+            {
+              "sprite": "shepherd_walk_right_02",
+              "startMs": 130,
+              "durationMs": 70
+            },
+            {
+              "sprite": "shepherd_walk_right_03",
+              "startMs": 200,
+              "durationMs": 70
+            },
+            {
+              "sprite": "shepherd_walk_right_04",
+              "startMs": 270,
+              "durationMs": 60
+            },
+            {
+              "sprite": "shepherd_walk_right_05",
+              "startMs": 330,
+              "durationMs": 70
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gatekeeper",
+      "name": "성문 경비대원",
+      "age": 27,
+      "gender": "여성",
+      "heightPx": 26,
+      "sheet": "sprites/gatekeeper.png",
+      "slicing": "sprites/gatekeeper.sprite.json",
+      "states": {
+        "Idle": {
+          "playback": "hold",
+          "sprite": "gatekeeper_idle_right_00"
+        },
+        "Walk": {
+          "playback": "loop",
+          "durationMs": 400,
+          "frames": [
+            {
+              "sprite": "gatekeeper_walk_right_00",
+              "startMs": 0,
+              "durationMs": 70
+            },
+            {
+              "sprite": "gatekeeper_walk_right_01",
+              "startMs": 70,
+              "durationMs": 60
+            },
+            {
+              "sprite": "gatekeeper_walk_right_02",
+              "startMs": 130,
+              "durationMs": 70
+            },
+            {
+              "sprite": "gatekeeper_walk_right_03",
+              "startMs": 200,
+              "durationMs": 70
+            },
+            {
+              "sprite": "gatekeeper_walk_right_04",
+              "startMs": 270,
+              "durationMs": 60
+            },
+            {
+              "sprite": "gatekeeper_walk_right_05",
+              "startMs": 330,
+              "durationMs": 70
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cartographer",
+      "name": "지도 제작자",
+      "age": 31,
+      "gender": "논바이너리",
+      "heightPx": 26,
+      "sheet": "sprites/cartographer.png",
+      "slicing": "sprites/cartographer.sprite.json",
+      "states": {
+        "Idle": {
+          "playback": "hold",
+          "sprite": "cartographer_idle_right_00"
+        },
+        "Walk": {
+          "playback": "loop",
+          "durationMs": 400,
+          "frames": [
+            {
+              "sprite": "cartographer_walk_right_00",
+              "startMs": 0,
+              "durationMs": 70
+            },
+            {
+              "sprite": "cartographer_walk_right_01",
+              "startMs": 70,
+              "durationMs": 60
+            },
+            {
+              "sprite": "cartographer_walk_right_02",
+              "startMs": 130,
+              "durationMs": 70
+            },
+            {
+              "sprite": "cartographer_walk_right_03",
+              "startMs": 200,
+              "durationMs": 70
+            },
+            {
+              "sprite": "cartographer_walk_right_04",
+              "startMs": 270,
+              "durationMs": 60
+            },
+            {
+              "sprite": "cartographer_walk_right_05",
+              "startMs": 330,
+              "durationMs": 70
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "blacksmith",
+      "name": "대장장이",
+      "age": 43,
+      "gender": "남성",
+      "heightPx": 25,
+      "sheet": "sprites/blacksmith.png",
+      "slicing": "sprites/blacksmith.sprite.json",
+      "states": {
+        "Idle": {
+          "playback": "hold",
+          "sprite": "blacksmith_idle_right_00"
+        },
+        "Walk": {
+          "playback": "loop",
+          "durationMs": 400,
+          "frames": [
+            {
+              "sprite": "blacksmith_walk_right_00",
+              "startMs": 0,
+              "durationMs": 70
+            },
+            {
+              "sprite": "blacksmith_walk_right_01",
+              "startMs": 70,
+              "durationMs": 60
+            },
+            {
+              "sprite": "blacksmith_walk_right_02",
+              "startMs": 130,
+              "durationMs": 70
+            },
+            {
+              "sprite": "blacksmith_walk_right_03",
+              "startMs": 200,
+              "durationMs": 70
+            },
+            {
+              "sprite": "blacksmith_walk_right_04",
+              "startMs": 270,
+              "durationMs": 60
+            },
+            {
+              "sprite": "blacksmith_walk_right_05",
+              "startMs": 330,
+              "durationMs": 70
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "innkeeper",
+      "name": "여관 주인",
+      "age": 48,
+      "gender": "여성",
+      "heightPx": 25,
+      "sheet": "sprites/innkeeper.png",
+      "slicing": "sprites/innkeeper.sprite.json",
+      "states": {
+        "Idle": {
+          "playback": "hold",
+          "sprite": "innkeeper_idle_right_00"
+        },
+        "Walk": {
+          "playback": "loop",
+          "durationMs": 400,
+          "frames": [
+            {
+              "sprite": "innkeeper_walk_right_00",
+              "startMs": 0,
+              "durationMs": 70
+            },
+            {
+              "sprite": "innkeeper_walk_right_01",
+              "startMs": 70,
+              "durationMs": 60
+            },
+            {
+              "sprite": "innkeeper_walk_right_02",
+              "startMs": 130,
+              "durationMs": 70
+            },
+            {
+              "sprite": "innkeeper_walk_right_03",
+              "startMs": 200,
+              "durationMs": 70
+            },
+            {
+              "sprite": "innkeeper_walk_right_04",
+              "startMs": 270,
+              "durationMs": 60
+            },
+            {
+              "sprite": "innkeeper_walk_right_05",
+              "startMs": 330,
+              "durationMs": 70
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "weaver",
+      "name": "직조공",
+      "age": 66,
+      "gender": "여성",
+      "heightPx": 25,
+      "sheet": "sprites/weaver.png",
+      "slicing": "sprites/weaver.sprite.json",
+      "states": {
+        "Idle": {
+          "playback": "hold",
+          "sprite": "weaver_idle_right_00"
+        },
+        "Walk": {
+          "playback": "loop",
+          "durationMs": 400,
+          "frames": [
+            {
+              "sprite": "weaver_walk_right_00",
+              "startMs": 0,
+              "durationMs": 70
+            },
+            {
+              "sprite": "weaver_walk_right_01",
+              "startMs": 70,
+              "durationMs": 60
+            },
+            {
+              "sprite": "weaver_walk_right_02",
+              "startMs": 130,
+              "durationMs": 70
+            },
+            {
+              "sprite": "weaver_walk_right_03",
+              "startMs": 200,
+              "durationMs": 70
+            },
+            {
+              "sprite": "weaver_walk_right_04",
+              "startMs": 270,
+              "durationMs": 60
+            },
+            {
+              "sprite": "weaver_walk_right_05",
+              "startMs": 330,
+              "durationMs": 70
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "herbalist",
+      "name": "약초꾼",
+      "age": 73,
+      "gender": "남성",
+      "heightPx": 25,
+      "sheet": "sprites/herbalist.png",
+      "slicing": "sprites/herbalist.sprite.json",
+      "states": {
+        "Idle": {
+          "playback": "hold",
+          "sprite": "herbalist_idle_right_00"
+        },
+        "Walk": {
+          "playback": "loop",
+          "durationMs": 400,
+          "frames": [
+            {
+              "sprite": "herbalist_walk_right_00",
+              "startMs": 0,
+              "durationMs": 70
+            },
+            {
+              "sprite": "herbalist_walk_right_01",
+              "startMs": 70,
+              "durationMs": 60
+            },
+            {
+              "sprite": "herbalist_walk_right_02",
+              "startMs": 130,
+              "durationMs": 70
+            },
+            {
+              "sprite": "herbalist_walk_right_03",
+              "startMs": 200,
+              "durationMs": 70
+            },
+            {
+              "sprite": "herbalist_walk_right_04",
+              "startMs": 270,
+              "durationMs": 60
+            },
+            {
+              "sprite": "herbalist_walk_right_05",
+              "startMs": 330,
+              "durationMs": 70
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lamplighter",
+      "name": "등불지기",
+      "age": 76,
+      "gender": "논바이너리",
+      "heightPx": 24,
+      "sheet": "sprites/lamplighter.png",
+      "slicing": "sprites/lamplighter.sprite.json",
+      "states": {
+        "Idle": {
+          "playback": "hold",
+          "sprite": "lamplighter_idle_right_00"
+        },
+        "Walk": {
+          "playback": "loop",
+          "durationMs": 400,
+          "frames": [
+            {
+              "sprite": "lamplighter_walk_right_00",
+              "startMs": 0,
+              "durationMs": 70
+            },
+            {
+              "sprite": "lamplighter_walk_right_01",
+              "startMs": 70,
+              "durationMs": 60
+            },
+            {
+              "sprite": "lamplighter_walk_right_02",
+              "startMs": 130,
+              "durationMs": 70
+            },
+            {
+              "sprite": "lamplighter_walk_right_03",
+              "startMs": 200,
+              "durationMs": 70
+            },
+            {
+              "sprite": "lamplighter_walk_right_04",
+              "startMs": 270,
+              "durationMs": 60
+            },
+            {
+              "sprite": "lamplighter_walk_right_05",
+              "startMs": 330,
+              "durationMs": 70
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

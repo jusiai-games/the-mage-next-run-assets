@@ -1,0 +1,6976 @@
+{
+  "version": 1,
+  "cellPx": [
+    32,
+    32
+  ],
+  "pivotTopLeftPx": [
+    16,
+    28
+  ],
+  "facing": "right",
+  "coordinateSpace": "top-left cell pixels",
+  "reference": "../wizard/body-motion/skeleton-poses.json",
+  "parents": {
+    "pelvis": null,
+    "chest": "pelvis",
+    "neck": "chest",
+    "head": "neck",
+    "foreShoulder": "chest",
+    "foreElbow": "foreShoulder",
+    "foreHand": "foreElbow",
+    "backShoulder": "chest",
+    "backElbow": "backShoulder",
+    "backHand": "backElbow",
+    "nearHip": "pelvis",
+    "nearKnee": "nearHip",
+    "nearAnkle": "nearKnee",
+    "nearToe": "nearAnkle",
+    "farHip": "pelvis",
+    "farKnee": "farHip",
+    "farAnkle": "farKnee",
+    "farToe": "farAnkle"
+  },
+  "equipmentAnchors": {
+    "nearHand": "foreHand",
+    "farHand": "backHand"
+  },
+  "frames": {
+    "flower_girl_idle_right_00": {
+      "joints": {
+        "head": [
+          14.5,
+          10.5
+        ],
+        "neck": [
+          15.5,
+          15.5
+        ],
+        "chest": [
+          15.0,
+          17.75
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          12,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.0
+        ],
+        "foreHand": [
+          12.5,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.25,
+          18.75
+        ],
+        "backHand": [
+          18,
+          20
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          12.57,
+          24.5
+        ],
+        "nearAnkle": [
+          12,
+          26
+        ],
+        "nearToe": [
+          13.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          17.02,
+          24.5
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          12,
+          28
+        ],
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "flower_girl_walk_right_00": {
+      "joints": {
+        "head": [
+          14.5,
+          10.5
+        ],
+        "neck": [
+          15.5,
+          15.5
+        ],
+        "chest": [
+          15.0,
+          17.75
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          12,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.0
+        ],
+        "foreHand": [
+          11.5,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.25,
+          18.75
+        ],
+        "backHand": [
+          19,
+          20
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          13.7121,
+          24.5
+        ],
+        "nearAnkle": [
+          15,
+          26
+        ],
+        "nearToe": [
+          16.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          14.8956,
+          24
+        ],
+        "farAnkle": [
+          12.5,
+          25
+        ],
+        "farToe": [
+          13.899999999999999,
+          26
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          15,
+          28
+        ]
+      }
+    },
+    "flower_girl_walk_right_01": {
+      "joints": {
+        "head": [
+          14.5,
+          11.5
+        ],
+        "neck": [
+          15.5,
+          16.5
+        ],
+        "chest": [
+          15.0,
+          18.75
+        ],
+        "pelvis": [
+          14.75,
+          24
+        ],
+        "foreShoulder": [
+          12,
+          18.5
+        ],
+        "foreElbow": [
+          11.75,
+          20.0
+        ],
+        "foreHand": [
+          11.5,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          18.5
+        ],
+        "backElbow": [
+          18.25,
+          19.75
+        ],
+        "backHand": [
+          19,
+          21
+        ],
+        "nearHip": [
+          13.15,
+          24.4
+        ],
+        "nearKnee": [
+          13.2421,
+          25
+        ],
+        "nearAnkle": [
+          14,
+          26
+        ],
+        "nearToe": [
+          15.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          24.4
+        ],
+        "farKnee": [
+          14.4256,
+          23
+        ],
+        "farAnkle": [
+          11.5,
+          24
+        ],
+        "farToe": [
+          12.899999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          14,
+          28
+        ]
+      }
+    },
+    "flower_girl_walk_right_02": {
+      "joints": {
+        "head": [
+          14.5,
+          10.5
+        ],
+        "neck": [
+          15.5,
+          15.5
+        ],
+        "chest": [
+          15.0,
+          17.75
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          12,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.0
+        ],
+        "foreHand": [
+          12.5,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.25,
+          18.75
+        ],
+        "backHand": [
+          18,
+          20
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          12.7721,
+          24.5
+        ],
+        "nearAnkle": [
+          13,
+          26
+        ],
+        "nearToe": [
+          14.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          16.3056,
+          23
+        ],
+        "farAnkle": [
+          15.5,
+          24
+        ],
+        "farToe": [
+          16.9,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          13,
+          28
+        ]
+      }
+    },
+    "flower_girl_walk_right_03": {
+      "joints": {
+        "head": [
+          14.5,
+          10.5
+        ],
+        "neck": [
+          15.5,
+          15.5
+        ],
+        "chest": [
+          15.0,
+          17.75
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          12,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.0
+        ],
+        "foreHand": [
+          13.5,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.25,
+          18.75
+        ],
+        "backHand": [
+          17,
+          20
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          11.8321,
+          24
+        ],
+        "nearAnkle": [
+          11,
+          25
+        ],
+        "nearToe": [
+          12.4,
+          26
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          17.2456,
+          24.5
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "flower_girl_walk_right_04": {
+      "joints": {
+        "head": [
+          14.5,
+          11.5
+        ],
+        "neck": [
+          15.5,
+          16.5
+        ],
+        "chest": [
+          15.0,
+          18.75
+        ],
+        "pelvis": [
+          14.75,
+          24
+        ],
+        "foreShoulder": [
+          12,
+          18.5
+        ],
+        "foreElbow": [
+          11.75,
+          20.0
+        ],
+        "foreHand": [
+          13.5,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          18.5
+        ],
+        "backElbow": [
+          18.25,
+          19.75
+        ],
+        "backHand": [
+          17,
+          21
+        ],
+        "nearHip": [
+          13.15,
+          24.4
+        ],
+        "nearKnee": [
+          11.3621,
+          23
+        ],
+        "nearAnkle": [
+          10,
+          24
+        ],
+        "nearToe": [
+          11.4,
+          25
+        ],
+        "farHip": [
+          16.55,
+          24.4
+        ],
+        "farKnee": [
+          16.7756,
+          25
+        ],
+        "farAnkle": [
+          16.5,
+          26
+        ],
+        "farToe": [
+          17.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          16.5,
+          28
+        ]
+      }
+    },
+    "flower_girl_walk_right_05": {
+      "joints": {
+        "head": [
+          14.5,
+          10.5
+        ],
+        "neck": [
+          15.5,
+          15.5
+        ],
+        "chest": [
+          15.0,
+          17.75
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          12,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.0
+        ],
+        "foreHand": [
+          12.5,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.25,
+          18.75
+        ],
+        "backHand": [
+          18,
+          20
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          13.2421,
+          23
+        ],
+        "nearAnkle": [
+          14,
+          24
+        ],
+        "nearToe": [
+          15.4,
+          25
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          16.3056,
+          24.5
+        ],
+        "farAnkle": [
+          15.5,
+          26
+        ],
+        "farToe": [
+          16.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          15.5,
+          28
+        ]
+      }
+    },
+    "orchard_boy_idle_right_00": {
+      "joints": {
+        "head": [
+          14,
+          10
+        ],
+        "neck": [
+          15.5,
+          15.5
+        ],
+        "chest": [
+          15.0,
+          17.75
+        ],
+        "pelvis": [
+          14.25,
+          23
+        ],
+        "foreShoulder": [
+          11.5,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.5
+        ],
+        "foreHand": [
+          13,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.75,
+          19.25
+        ],
+        "backHand": [
+          19,
+          21
+        ],
+        "nearHip": [
+          12.65,
+          23.4
+        ],
+        "nearKnee": [
+          12.07,
+          24.5
+        ],
+        "nearAnkle": [
+          11.5,
+          26
+        ],
+        "nearToe": [
+          12.9,
+          27
+        ],
+        "farHip": [
+          16.05,
+          23.4
+        ],
+        "farKnee": [
+          16.52,
+          24.5
+        ],
+        "farAnkle": [
+          17,
+          26
+        ],
+        "farToe": [
+          18.4,
+          27
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          11.5,
+          28
+        ],
+        "farFoot": [
+          17,
+          28
+        ]
+      }
+    },
+    "orchard_boy_walk_right_00": {
+      "joints": {
+        "head": [
+          14,
+          10
+        ],
+        "neck": [
+          15.5,
+          15.5
+        ],
+        "chest": [
+          15.0,
+          17.75
+        ],
+        "pelvis": [
+          14.25,
+          23
+        ],
+        "foreShoulder": [
+          11.5,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.5
+        ],
+        "foreHand": [
+          12,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.75,
+          19.25
+        ],
+        "backHand": [
+          20,
+          21
+        ],
+        "nearHip": [
+          12.65,
+          23.4
+        ],
+        "nearKnee": [
+          13.2121,
+          24.5
+        ],
+        "nearAnkle": [
+          14.5,
+          26
+        ],
+        "nearToe": [
+          15.9,
+          27
+        ],
+        "farHip": [
+          16.05,
+          23.4
+        ],
+        "farKnee": [
+          14.3956,
+          24
+        ],
+        "farAnkle": [
+          12,
+          25
+        ],
+        "farToe": [
+          13.399999999999999,
+          26
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          14.5,
+          28
+        ]
+      }
+    },
+    "orchard_boy_walk_right_01": {
+      "joints": {
+        "head": [
+          14,
+          11
+        ],
+        "neck": [
+          15.5,
+          16.5
+        ],
+        "chest": [
+          15.0,
+          18.75
+        ],
+        "pelvis": [
+          14.25,
+          24
+        ],
+        "foreShoulder": [
+          11.5,
+          18.5
+        ],
+        "foreElbow": [
+          11.75,
+          20.5
+        ],
+        "foreHand": [
+          12,
+          22.5
+        ],
+        "backShoulder": [
+          18,
+          18.5
+        ],
+        "backElbow": [
+          18.75,
+          20.25
+        ],
+        "backHand": [
+          20,
+          22
+        ],
+        "nearHip": [
+          12.65,
+          24.4
+        ],
+        "nearKnee": [
+          12.7421,
+          25
+        ],
+        "nearAnkle": [
+          13.5,
+          26
+        ],
+        "nearToe": [
+          14.9,
+          27
+        ],
+        "farHip": [
+          16.05,
+          24.4
+        ],
+        "farKnee": [
+          13.9256,
+          23
+        ],
+        "farAnkle": [
+          11,
+          24
+        ],
+        "farToe": [
+          12.399999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          13.5,
+          28
+        ]
+      }
+    },
+    "orchard_boy_walk_right_02": {
+      "joints": {
+        "head": [
+          14,
+          10
+        ],
+        "neck": [
+          15.5,
+          15.5
+        ],
+        "chest": [
+          15.0,
+          17.75
+        ],
+        "pelvis": [
+          14.25,
+          23
+        ],
+        "foreShoulder": [
+          11.5,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.5
+        ],
+        "foreHand": [
+          13,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.75,
+          19.25
+        ],
+        "backHand": [
+          19,
+          21
+        ],
+        "nearHip": [
+          12.65,
+          23.4
+        ],
+        "nearKnee": [
+          12.2721,
+          24.5
+        ],
+        "nearAnkle": [
+          12.5,
+          26
+        ],
+        "nearToe": [
+          13.9,
+          27
+        ],
+        "farHip": [
+          16.05,
+          23.4
+        ],
+        "farKnee": [
+          15.8056,
+          23
+        ],
+        "farAnkle": [
+          15,
+          24
+        ],
+        "farToe": [
+          16.4,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          12.5,
+          28
+        ]
+      }
+    },
+    "orchard_boy_walk_right_03": {
+      "joints": {
+        "head": [
+          14,
+          10
+        ],
+        "neck": [
+          15.5,
+          15.5
+        ],
+        "chest": [
+          15.0,
+          17.75
+        ],
+        "pelvis": [
+          14.25,
+          23
+        ],
+        "foreShoulder": [
+          11.5,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.5
+        ],
+        "foreHand": [
+          14,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.75,
+          19.25
+        ],
+        "backHand": [
+          18,
+          21
+        ],
+        "nearHip": [
+          12.65,
+          23.4
+        ],
+        "nearKnee": [
+          11.3321,
+          24
+        ],
+        "nearAnkle": [
+          10.5,
+          25
+        ],
+        "nearToe": [
+          11.9,
+          26
+        ],
+        "farHip": [
+          16.05,
+          23.4
+        ],
+        "farKnee": [
+          16.7456,
+          24.5
+        ],
+        "farAnkle": [
+          17,
+          26
+        ],
+        "farToe": [
+          18.4,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          17,
+          28
+        ]
+      }
+    },
+    "orchard_boy_walk_right_04": {
+      "joints": {
+        "head": [
+          14,
+          11
+        ],
+        "neck": [
+          15.5,
+          16.5
+        ],
+        "chest": [
+          15.0,
+          18.75
+        ],
+        "pelvis": [
+          14.25,
+          24
+        ],
+        "foreShoulder": [
+          11.5,
+          18.5
+        ],
+        "foreElbow": [
+          11.75,
+          20.5
+        ],
+        "foreHand": [
+          14,
+          22.5
+        ],
+        "backShoulder": [
+          18,
+          18.5
+        ],
+        "backElbow": [
+          18.75,
+          20.25
+        ],
+        "backHand": [
+          18,
+          22
+        ],
+        "nearHip": [
+          12.65,
+          24.4
+        ],
+        "nearKnee": [
+          10.8621,
+          23
+        ],
+        "nearAnkle": [
+          9.5,
+          24
+        ],
+        "nearToe": [
+          10.9,
+          25
+        ],
+        "farHip": [
+          16.05,
+          24.4
+        ],
+        "farKnee": [
+          16.2756,
+          25
+        ],
+        "farAnkle": [
+          16,
+          26
+        ],
+        "farToe": [
+          17.4,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          16,
+          28
+        ]
+      }
+    },
+    "orchard_boy_walk_right_05": {
+      "joints": {
+        "head": [
+          14,
+          10
+        ],
+        "neck": [
+          15.5,
+          15.5
+        ],
+        "chest": [
+          15.0,
+          17.75
+        ],
+        "pelvis": [
+          14.25,
+          23
+        ],
+        "foreShoulder": [
+          11.5,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.5
+        ],
+        "foreHand": [
+          13,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.75,
+          19.25
+        ],
+        "backHand": [
+          19,
+          21
+        ],
+        "nearHip": [
+          12.65,
+          23.4
+        ],
+        "nearKnee": [
+          12.7421,
+          23
+        ],
+        "nearAnkle": [
+          13.5,
+          24
+        ],
+        "nearToe": [
+          14.9,
+          25
+        ],
+        "farHip": [
+          16.05,
+          23.4
+        ],
+        "farKnee": [
+          15.8056,
+          24.5
+        ],
+        "farAnkle": [
+          15,
+          26
+        ],
+        "farToe": [
+          16.4,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          15,
+          28
+        ]
+      }
+    },
+    "kite_child_idle_right_00": {
+      "joints": {
+        "head": [
+          14,
+          10
+        ],
+        "neck": [
+          15,
+          15.5
+        ],
+        "chest": [
+          14.5,
+          17.75
+        ],
+        "pelvis": [
+          14.25,
+          23
+        ],
+        "foreShoulder": [
+          12,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.0
+        ],
+        "foreHand": [
+          12.5,
+          20.5
+        ],
+        "backShoulder": [
+          17.5,
+          17.5
+        ],
+        "backElbow": [
+          18.0,
+          18.75
+        ],
+        "backHand": [
+          18,
+          20
+        ],
+        "nearHip": [
+          12.65,
+          23.4
+        ],
+        "nearKnee": [
+          12.07,
+          24.5
+        ],
+        "nearAnkle": [
+          11.5,
+          26
+        ],
+        "nearToe": [
+          12.9,
+          27
+        ],
+        "farHip": [
+          16.05,
+          23.4
+        ],
+        "farKnee": [
+          16.52,
+          24.5
+        ],
+        "farAnkle": [
+          17,
+          26
+        ],
+        "farToe": [
+          18.4,
+          27
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          11.5,
+          28
+        ],
+        "farFoot": [
+          17,
+          28
+        ]
+      }
+    },
+    "kite_child_walk_right_00": {
+      "joints": {
+        "head": [
+          14,
+          10
+        ],
+        "neck": [
+          15,
+          15.5
+        ],
+        "chest": [
+          14.5,
+          17.75
+        ],
+        "pelvis": [
+          14.25,
+          23
+        ],
+        "foreShoulder": [
+          12,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.0
+        ],
+        "foreHand": [
+          11.5,
+          20.5
+        ],
+        "backShoulder": [
+          17.5,
+          17.5
+        ],
+        "backElbow": [
+          18.0,
+          18.75
+        ],
+        "backHand": [
+          19,
+          20
+        ],
+        "nearHip": [
+          12.65,
+          23.4
+        ],
+        "nearKnee": [
+          13.2121,
+          24.5
+        ],
+        "nearAnkle": [
+          14.5,
+          26
+        ],
+        "nearToe": [
+          15.9,
+          27
+        ],
+        "farHip": [
+          16.05,
+          23.4
+        ],
+        "farKnee": [
+          14.3956,
+          24
+        ],
+        "farAnkle": [
+          12,
+          25
+        ],
+        "farToe": [
+          13.399999999999999,
+          26
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          14.5,
+          28
+        ]
+      }
+    },
+    "kite_child_walk_right_01": {
+      "joints": {
+        "head": [
+          14,
+          11
+        ],
+        "neck": [
+          15,
+          16.5
+        ],
+        "chest": [
+          14.5,
+          18.75
+        ],
+        "pelvis": [
+          14.25,
+          24
+        ],
+        "foreShoulder": [
+          12,
+          18.5
+        ],
+        "foreElbow": [
+          11.75,
+          20.0
+        ],
+        "foreHand": [
+          11.5,
+          21.5
+        ],
+        "backShoulder": [
+          17.5,
+          18.5
+        ],
+        "backElbow": [
+          18.0,
+          19.75
+        ],
+        "backHand": [
+          19,
+          21
+        ],
+        "nearHip": [
+          12.65,
+          24.4
+        ],
+        "nearKnee": [
+          12.7421,
+          25
+        ],
+        "nearAnkle": [
+          13.5,
+          26
+        ],
+        "nearToe": [
+          14.9,
+          27
+        ],
+        "farHip": [
+          16.05,
+          24.4
+        ],
+        "farKnee": [
+          13.9256,
+          23
+        ],
+        "farAnkle": [
+          11,
+          24
+        ],
+        "farToe": [
+          12.399999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          13.5,
+          28
+        ]
+      }
+    },
+    "kite_child_walk_right_02": {
+      "joints": {
+        "head": [
+          14,
+          10
+        ],
+        "neck": [
+          15,
+          15.5
+        ],
+        "chest": [
+          14.5,
+          17.75
+        ],
+        "pelvis": [
+          14.25,
+          23
+        ],
+        "foreShoulder": [
+          12,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.0
+        ],
+        "foreHand": [
+          12.5,
+          20.5
+        ],
+        "backShoulder": [
+          17.5,
+          17.5
+        ],
+        "backElbow": [
+          18.0,
+          18.75
+        ],
+        "backHand": [
+          18,
+          20
+        ],
+        "nearHip": [
+          12.65,
+          23.4
+        ],
+        "nearKnee": [
+          12.2721,
+          24.5
+        ],
+        "nearAnkle": [
+          12.5,
+          26
+        ],
+        "nearToe": [
+          13.9,
+          27
+        ],
+        "farHip": [
+          16.05,
+          23.4
+        ],
+        "farKnee": [
+          15.8056,
+          23
+        ],
+        "farAnkle": [
+          15,
+          24
+        ],
+        "farToe": [
+          16.4,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          12.5,
+          28
+        ]
+      }
+    },
+    "kite_child_walk_right_03": {
+      "joints": {
+        "head": [
+          14,
+          10
+        ],
+        "neck": [
+          15,
+          15.5
+        ],
+        "chest": [
+          14.5,
+          17.75
+        ],
+        "pelvis": [
+          14.25,
+          23
+        ],
+        "foreShoulder": [
+          12,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.0
+        ],
+        "foreHand": [
+          13.5,
+          20.5
+        ],
+        "backShoulder": [
+          17.5,
+          17.5
+        ],
+        "backElbow": [
+          18.0,
+          18.75
+        ],
+        "backHand": [
+          17,
+          20
+        ],
+        "nearHip": [
+          12.65,
+          23.4
+        ],
+        "nearKnee": [
+          11.3321,
+          24
+        ],
+        "nearAnkle": [
+          10.5,
+          25
+        ],
+        "nearToe": [
+          11.9,
+          26
+        ],
+        "farHip": [
+          16.05,
+          23.4
+        ],
+        "farKnee": [
+          16.7456,
+          24.5
+        ],
+        "farAnkle": [
+          17,
+          26
+        ],
+        "farToe": [
+          18.4,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          17,
+          28
+        ]
+      }
+    },
+    "kite_child_walk_right_04": {
+      "joints": {
+        "head": [
+          14,
+          11
+        ],
+        "neck": [
+          15,
+          16.5
+        ],
+        "chest": [
+          14.5,
+          18.75
+        ],
+        "pelvis": [
+          14.25,
+          24
+        ],
+        "foreShoulder": [
+          12,
+          18.5
+        ],
+        "foreElbow": [
+          11.75,
+          20.0
+        ],
+        "foreHand": [
+          13.5,
+          21.5
+        ],
+        "backShoulder": [
+          17.5,
+          18.5
+        ],
+        "backElbow": [
+          18.0,
+          19.75
+        ],
+        "backHand": [
+          17,
+          21
+        ],
+        "nearHip": [
+          12.65,
+          24.4
+        ],
+        "nearKnee": [
+          10.8621,
+          23
+        ],
+        "nearAnkle": [
+          9.5,
+          24
+        ],
+        "nearToe": [
+          10.9,
+          25
+        ],
+        "farHip": [
+          16.05,
+          24.4
+        ],
+        "farKnee": [
+          16.2756,
+          25
+        ],
+        "farAnkle": [
+          16,
+          26
+        ],
+        "farToe": [
+          17.4,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          16,
+          28
+        ]
+      }
+    },
+    "kite_child_walk_right_05": {
+      "joints": {
+        "head": [
+          14,
+          10
+        ],
+        "neck": [
+          15,
+          15.5
+        ],
+        "chest": [
+          14.5,
+          17.75
+        ],
+        "pelvis": [
+          14.25,
+          23
+        ],
+        "foreShoulder": [
+          12,
+          17.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.0
+        ],
+        "foreHand": [
+          12.5,
+          20.5
+        ],
+        "backShoulder": [
+          17.5,
+          17.5
+        ],
+        "backElbow": [
+          18.0,
+          18.75
+        ],
+        "backHand": [
+          18,
+          20
+        ],
+        "nearHip": [
+          12.65,
+          23.4
+        ],
+        "nearKnee": [
+          12.7421,
+          23
+        ],
+        "nearAnkle": [
+          13.5,
+          24
+        ],
+        "nearToe": [
+          14.9,
+          25
+        ],
+        "farHip": [
+          16.05,
+          23.4
+        ],
+        "farKnee": [
+          15.8056,
+          24.5
+        ],
+        "farAnkle": [
+          15,
+          26
+        ],
+        "farToe": [
+          16.4,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          15,
+          28
+        ]
+      }
+    },
+    "courier_idle_right_00": {
+      "joints": {
+        "head": [
+          14.5,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          15.25,
+          22
+        ],
+        "foreShoulder": [
+          12,
+          15.5
+        ],
+        "foreElbow": [
+          11.75,
+          17.5
+        ],
+        "foreHand": [
+          12.5,
+          19.5
+        ],
+        "backShoulder": [
+          18,
+          15.5
+        ],
+        "backElbow": [
+          18.25,
+          17.25
+        ],
+        "backHand": [
+          18,
+          19
+        ],
+        "nearHip": [
+          13.65,
+          22.4
+        ],
+        "nearKnee": [
+          12.82,
+          24.0
+        ],
+        "nearAnkle": [
+          12,
+          26
+        ],
+        "nearToe": [
+          13.4,
+          27
+        ],
+        "farHip": [
+          17.05,
+          22.4
+        ],
+        "farKnee": [
+          17.77,
+          24.0
+        ],
+        "farAnkle": [
+          18.5,
+          26
+        ],
+        "farToe": [
+          19.9,
+          27
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          12,
+          28
+        ],
+        "farFoot": [
+          18.5,
+          28
+        ]
+      }
+    },
+    "courier_walk_right_00": {
+      "joints": {
+        "head": [
+          14.5,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          15.25,
+          22
+        ],
+        "foreShoulder": [
+          12,
+          15.5
+        ],
+        "foreElbow": [
+          11.75,
+          17.5
+        ],
+        "foreHand": [
+          11.5,
+          19.5
+        ],
+        "backShoulder": [
+          18,
+          15.5
+        ],
+        "backElbow": [
+          18.25,
+          17.25
+        ],
+        "backHand": [
+          19,
+          19
+        ],
+        "nearHip": [
+          13.65,
+          22.4
+        ],
+        "nearKnee": [
+          14.3146,
+          24.0
+        ],
+        "nearAnkle": [
+          16,
+          26
+        ],
+        "nearToe": [
+          17.4,
+          27
+        ],
+        "farHip": [
+          17.05,
+          22.4
+        ],
+        "farKnee": [
+          15.293099999999999,
+          23.65
+        ],
+        "farAnkle": [
+          12.5,
+          25
+        ],
+        "farToe": [
+          13.899999999999999,
+          26
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          16,
+          28
+        ]
+      }
+    },
+    "courier_walk_right_01": {
+      "joints": {
+        "head": [
+          14.5,
+          9.5
+        ],
+        "neck": [
+          15.5,
+          14.5
+        ],
+        "chest": [
+          15.0,
+          16.75
+        ],
+        "pelvis": [
+          15.25,
+          23
+        ],
+        "foreShoulder": [
+          12,
+          16.5
+        ],
+        "foreElbow": [
+          11.75,
+          18.5
+        ],
+        "foreHand": [
+          11.5,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.25,
+          18.25
+        ],
+        "backHand": [
+          19,
+          20
+        ],
+        "nearHip": [
+          13.65,
+          23.4
+        ],
+        "nearKnee": [
+          13.8446,
+          25
+        ],
+        "nearAnkle": [
+          15,
+          26
+        ],
+        "nearToe": [
+          16.4,
+          27
+        ],
+        "farHip": [
+          17.05,
+          23.4
+        ],
+        "farKnee": [
+          14.8231,
+          23
+        ],
+        "farAnkle": [
+          11.5,
+          24
+        ],
+        "farToe": [
+          12.899999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          15,
+          28
+        ]
+      }
+    },
+    "courier_walk_right_02": {
+      "joints": {
+        "head": [
+          14.5,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          15.25,
+          22
+        ],
+        "foreShoulder": [
+          12,
+          15.5
+        ],
+        "foreElbow": [
+          11.75,
+          17.5
+        ],
+        "foreHand": [
+          12.5,
+          19.5
+        ],
+        "backShoulder": [
+          18,
+          15.5
+        ],
+        "backElbow": [
+          18.25,
+          17.25
+        ],
+        "backHand": [
+          18,
+          19
+        ],
+        "nearHip": [
+          13.65,
+          22.4
+        ],
+        "nearKnee": [
+          12.9046,
+          24.0
+        ],
+        "nearAnkle": [
+          13,
+          26
+        ],
+        "nearToe": [
+          14.4,
+          27
+        ],
+        "farHip": [
+          17.05,
+          22.4
+        ],
+        "farKnee": [
+          16.7031,
+          23
+        ],
+        "farAnkle": [
+          15.5,
+          24
+        ],
+        "farToe": [
+          16.9,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          13,
+          28
+        ]
+      }
+    },
+    "courier_walk_right_03": {
+      "joints": {
+        "head": [
+          14.5,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          15.25,
+          22
+        ],
+        "foreShoulder": [
+          12,
+          15.5
+        ],
+        "foreElbow": [
+          11.75,
+          17.5
+        ],
+        "foreHand": [
+          13.5,
+          19.5
+        ],
+        "backShoulder": [
+          18,
+          15.5
+        ],
+        "backElbow": [
+          18.25,
+          17.25
+        ],
+        "backHand": [
+          17,
+          19
+        ],
+        "nearHip": [
+          13.65,
+          22.4
+        ],
+        "nearKnee": [
+          11.9646,
+          23.65
+        ],
+        "nearAnkle": [
+          11,
+          25
+        ],
+        "nearToe": [
+          12.4,
+          26
+        ],
+        "farHip": [
+          17.05,
+          22.4
+        ],
+        "farKnee": [
+          18.1131,
+          24.0
+        ],
+        "farAnkle": [
+          18.5,
+          26
+        ],
+        "farToe": [
+          19.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          18.5,
+          28
+        ]
+      }
+    },
+    "courier_walk_right_04": {
+      "joints": {
+        "head": [
+          14.5,
+          9.5
+        ],
+        "neck": [
+          15.5,
+          14.5
+        ],
+        "chest": [
+          15.0,
+          16.75
+        ],
+        "pelvis": [
+          15.25,
+          23
+        ],
+        "foreShoulder": [
+          12,
+          16.5
+        ],
+        "foreElbow": [
+          11.75,
+          18.5
+        ],
+        "foreHand": [
+          13.5,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.25,
+          18.25
+        ],
+        "backHand": [
+          17,
+          20
+        ],
+        "nearHip": [
+          13.65,
+          23.4
+        ],
+        "nearKnee": [
+          11.4946,
+          23
+        ],
+        "nearAnkle": [
+          10,
+          24
+        ],
+        "nearToe": [
+          11.4,
+          25
+        ],
+        "farHip": [
+          17.05,
+          23.4
+        ],
+        "farKnee": [
+          17.6431,
+          25
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "courier_walk_right_05": {
+      "joints": {
+        "head": [
+          14.5,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          15.25,
+          22
+        ],
+        "foreShoulder": [
+          12,
+          15.5
+        ],
+        "foreElbow": [
+          11.75,
+          17.5
+        ],
+        "foreHand": [
+          12.5,
+          19.5
+        ],
+        "backShoulder": [
+          18,
+          15.5
+        ],
+        "backElbow": [
+          18.25,
+          17.25
+        ],
+        "backHand": [
+          18,
+          19
+        ],
+        "nearHip": [
+          13.65,
+          22.4
+        ],
+        "nearKnee": [
+          13.374600000000001,
+          23
+        ],
+        "nearAnkle": [
+          14,
+          24
+        ],
+        "nearToe": [
+          15.4,
+          25
+        ],
+        "farHip": [
+          17.05,
+          22.4
+        ],
+        "farKnee": [
+          16.7031,
+          24.0
+        ],
+        "farAnkle": [
+          15.5,
+          26
+        ],
+        "farToe": [
+          16.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          15.5,
+          28
+        ]
+      }
+    },
+    "shepherd_idle_right_00": {
+      "joints": {
+        "head": [
+          14,
+          9
+        ],
+        "neck": [
+          15.5,
+          14.5
+        ],
+        "chest": [
+          15.0,
+          16.75
+        ],
+        "pelvis": [
+          14.5,
+          22.5
+        ],
+        "foreShoulder": [
+          12.5,
+          16.5
+        ],
+        "foreElbow": [
+          12.0,
+          18.5
+        ],
+        "foreHand": [
+          12.5,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.5,
+          17.75
+        ],
+        "backHand": [
+          18.5,
+          19
+        ],
+        "nearHip": [
+          12.9,
+          22.9
+        ],
+        "nearKnee": [
+          12.2,
+          24.25
+        ],
+        "nearAnkle": [
+          11.5,
+          26
+        ],
+        "nearToe": [
+          12.9,
+          27
+        ],
+        "farHip": [
+          16.3,
+          22.9
+        ],
+        "farKnee": [
+          16.9,
+          24.25
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          11.5,
+          28
+        ],
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "shepherd_walk_right_00": {
+      "joints": {
+        "head": [
+          14,
+          9
+        ],
+        "neck": [
+          15.5,
+          14.5
+        ],
+        "chest": [
+          15.0,
+          16.75
+        ],
+        "pelvis": [
+          14.5,
+          22.5
+        ],
+        "foreShoulder": [
+          12.5,
+          16.5
+        ],
+        "foreElbow": [
+          12.0,
+          18.5
+        ],
+        "foreHand": [
+          11.5,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.5,
+          17.75
+        ],
+        "backHand": [
+          19.5,
+          19
+        ],
+        "nearHip": [
+          12.9,
+          22.9
+        ],
+        "nearKnee": [
+          13.751,
+          24.25
+        ],
+        "nearAnkle": [
+          15.5,
+          26
+        ],
+        "nearToe": [
+          16.9,
+          27
+        ],
+        "farHip": [
+          16.3,
+          22.9
+        ],
+        "farKnee": [
+          14.361999999999998,
+          23.9
+        ],
+        "farAnkle": [
+          11.5,
+          25
+        ],
+        "farToe": [
+          12.899999999999999,
+          26
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          15.5,
+          28
+        ]
+      }
+    },
+    "shepherd_walk_right_01": {
+      "joints": {
+        "head": [
+          14,
+          10
+        ],
+        "neck": [
+          15.5,
+          15.5
+        ],
+        "chest": [
+          15.0,
+          17.75
+        ],
+        "pelvis": [
+          14.5,
+          23.5
+        ],
+        "foreShoulder": [
+          12.5,
+          17.5
+        ],
+        "foreElbow": [
+          12.0,
+          19.5
+        ],
+        "foreHand": [
+          11.5,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.5,
+          18.75
+        ],
+        "backHand": [
+          19.5,
+          20
+        ],
+        "nearHip": [
+          12.9,
+          23.9
+        ],
+        "nearKnee": [
+          13.280999999999999,
+          25
+        ],
+        "nearAnkle": [
+          14.5,
+          26
+        ],
+        "nearToe": [
+          15.9,
+          27
+        ],
+        "farHip": [
+          16.3,
+          23.9
+        ],
+        "farKnee": [
+          13.892,
+          23
+        ],
+        "farAnkle": [
+          10.5,
+          24
+        ],
+        "farToe": [
+          11.899999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          14.5,
+          28
+        ]
+      }
+    },
+    "shepherd_walk_right_02": {
+      "joints": {
+        "head": [
+          14,
+          9
+        ],
+        "neck": [
+          15.5,
+          14.5
+        ],
+        "chest": [
+          15.0,
+          16.75
+        ],
+        "pelvis": [
+          14.5,
+          22.5
+        ],
+        "foreShoulder": [
+          12.5,
+          16.5
+        ],
+        "foreElbow": [
+          12.0,
+          18.5
+        ],
+        "foreHand": [
+          12.5,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.5,
+          17.75
+        ],
+        "backHand": [
+          18.5,
+          19
+        ],
+        "nearHip": [
+          12.9,
+          22.9
+        ],
+        "nearKnee": [
+          12.341,
+          24.25
+        ],
+        "nearAnkle": [
+          12.5,
+          26
+        ],
+        "nearToe": [
+          13.9,
+          27
+        ],
+        "farHip": [
+          16.3,
+          22.9
+        ],
+        "farKnee": [
+          15.771999999999998,
+          23
+        ],
+        "farAnkle": [
+          14.5,
+          24
+        ],
+        "farToe": [
+          15.899999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          12.5,
+          28
+        ]
+      }
+    },
+    "shepherd_walk_right_03": {
+      "joints": {
+        "head": [
+          14,
+          9
+        ],
+        "neck": [
+          15.5,
+          14.5
+        ],
+        "chest": [
+          15.0,
+          16.75
+        ],
+        "pelvis": [
+          14.5,
+          22.5
+        ],
+        "foreShoulder": [
+          12.5,
+          16.5
+        ],
+        "foreElbow": [
+          12.0,
+          18.5
+        ],
+        "foreHand": [
+          13.5,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.5,
+          17.75
+        ],
+        "backHand": [
+          17.5,
+          19
+        ],
+        "nearHip": [
+          12.9,
+          22.9
+        ],
+        "nearKnee": [
+          11.401,
+          23.9
+        ],
+        "nearAnkle": [
+          10.5,
+          25
+        ],
+        "nearToe": [
+          11.9,
+          26
+        ],
+        "farHip": [
+          16.3,
+          22.9
+        ],
+        "farKnee": [
+          17.182,
+          24.25
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "shepherd_walk_right_04": {
+      "joints": {
+        "head": [
+          14,
+          10
+        ],
+        "neck": [
+          15.5,
+          15.5
+        ],
+        "chest": [
+          15.0,
+          17.75
+        ],
+        "pelvis": [
+          14.5,
+          23.5
+        ],
+        "foreShoulder": [
+          12.5,
+          17.5
+        ],
+        "foreElbow": [
+          12.0,
+          19.5
+        ],
+        "foreHand": [
+          13.5,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.5,
+          18.75
+        ],
+        "backHand": [
+          17.5,
+          20
+        ],
+        "nearHip": [
+          12.9,
+          23.9
+        ],
+        "nearKnee": [
+          10.931,
+          23
+        ],
+        "nearAnkle": [
+          9.5,
+          24
+        ],
+        "nearToe": [
+          10.9,
+          25
+        ],
+        "farHip": [
+          16.3,
+          23.9
+        ],
+        "farKnee": [
+          16.712,
+          25
+        ],
+        "farAnkle": [
+          16.5,
+          26
+        ],
+        "farToe": [
+          17.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          16.5,
+          28
+        ]
+      }
+    },
+    "shepherd_walk_right_05": {
+      "joints": {
+        "head": [
+          14,
+          9
+        ],
+        "neck": [
+          15.5,
+          14.5
+        ],
+        "chest": [
+          15.0,
+          16.75
+        ],
+        "pelvis": [
+          14.5,
+          22.5
+        ],
+        "foreShoulder": [
+          12.5,
+          16.5
+        ],
+        "foreElbow": [
+          12.0,
+          18.5
+        ],
+        "foreHand": [
+          12.5,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.5,
+          17.75
+        ],
+        "backHand": [
+          18.5,
+          19
+        ],
+        "nearHip": [
+          12.9,
+          22.9
+        ],
+        "nearKnee": [
+          12.811,
+          23
+        ],
+        "nearAnkle": [
+          13.5,
+          24
+        ],
+        "nearToe": [
+          14.9,
+          25
+        ],
+        "farHip": [
+          16.3,
+          22.9
+        ],
+        "farKnee": [
+          15.771999999999998,
+          24.25
+        ],
+        "farAnkle": [
+          14.5,
+          26
+        ],
+        "farToe": [
+          15.899999999999999,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          14.5,
+          28
+        ]
+      }
+    },
+    "gatekeeper_idle_right_00": {
+      "joints": {
+        "head": [
+          14,
+          7.5
+        ],
+        "neck": [
+          16,
+          13.5
+        ],
+        "chest": [
+          15.5,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.75,
+          18.0
+        ],
+        "foreHand": [
+          13,
+          20.5
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.75,
+          17.75
+        ],
+        "backHand": [
+          20,
+          20
+        ],
+        "nearHip": [
+          12.9,
+          22.4
+        ],
+        "nearKnee": [
+          12.2,
+          24.0
+        ],
+        "nearAnkle": [
+          11.5,
+          26
+        ],
+        "nearToe": [
+          12.9,
+          27
+        ],
+        "farHip": [
+          16.3,
+          22.4
+        ],
+        "farKnee": [
+          16.9,
+          24.0
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          11.5,
+          28
+        ],
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "gatekeeper_walk_right_00": {
+      "joints": {
+        "head": [
+          14,
+          7.5
+        ],
+        "neck": [
+          16,
+          13.5
+        ],
+        "chest": [
+          15.5,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.75,
+          18.0
+        ],
+        "foreHand": [
+          12,
+          20.5
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.75,
+          17.75
+        ],
+        "backHand": [
+          21,
+          20
+        ],
+        "nearHip": [
+          12.9,
+          22.4
+        ],
+        "nearKnee": [
+          13.751,
+          24.0
+        ],
+        "nearAnkle": [
+          15.5,
+          26
+        ],
+        "nearToe": [
+          16.9,
+          27
+        ],
+        "farHip": [
+          16.3,
+          22.4
+        ],
+        "farKnee": [
+          14.361999999999998,
+          23.65
+        ],
+        "farAnkle": [
+          11.5,
+          25
+        ],
+        "farToe": [
+          12.899999999999999,
+          26
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          15.5,
+          28
+        ]
+      }
+    },
+    "gatekeeper_walk_right_01": {
+      "joints": {
+        "head": [
+          14,
+          8.5
+        ],
+        "neck": [
+          16,
+          14.5
+        ],
+        "chest": [
+          15.5,
+          16.75
+        ],
+        "pelvis": [
+          14.5,
+          23
+        ],
+        "foreShoulder": [
+          11.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.0
+        ],
+        "foreHand": [
+          12,
+          21.5
+        ],
+        "backShoulder": [
+          19,
+          16.5
+        ],
+        "backElbow": [
+          19.75,
+          18.75
+        ],
+        "backHand": [
+          21,
+          21
+        ],
+        "nearHip": [
+          12.9,
+          23.4
+        ],
+        "nearKnee": [
+          13.280999999999999,
+          25
+        ],
+        "nearAnkle": [
+          14.5,
+          26
+        ],
+        "nearToe": [
+          15.9,
+          27
+        ],
+        "farHip": [
+          16.3,
+          23.4
+        ],
+        "farKnee": [
+          13.892,
+          23
+        ],
+        "farAnkle": [
+          10.5,
+          24
+        ],
+        "farToe": [
+          11.899999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          14.5,
+          28
+        ]
+      }
+    },
+    "gatekeeper_walk_right_02": {
+      "joints": {
+        "head": [
+          14,
+          7.5
+        ],
+        "neck": [
+          16,
+          13.5
+        ],
+        "chest": [
+          15.5,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.75,
+          18.0
+        ],
+        "foreHand": [
+          13,
+          20.5
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.75,
+          17.75
+        ],
+        "backHand": [
+          20,
+          20
+        ],
+        "nearHip": [
+          12.9,
+          22.4
+        ],
+        "nearKnee": [
+          12.341,
+          24.0
+        ],
+        "nearAnkle": [
+          12.5,
+          26
+        ],
+        "nearToe": [
+          13.9,
+          27
+        ],
+        "farHip": [
+          16.3,
+          22.4
+        ],
+        "farKnee": [
+          15.771999999999998,
+          23
+        ],
+        "farAnkle": [
+          14.5,
+          24
+        ],
+        "farToe": [
+          15.899999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          12.5,
+          28
+        ]
+      }
+    },
+    "gatekeeper_walk_right_03": {
+      "joints": {
+        "head": [
+          14,
+          7.5
+        ],
+        "neck": [
+          16,
+          13.5
+        ],
+        "chest": [
+          15.5,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.75,
+          18.0
+        ],
+        "foreHand": [
+          14,
+          20.5
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.75,
+          17.75
+        ],
+        "backHand": [
+          19,
+          20
+        ],
+        "nearHip": [
+          12.9,
+          22.4
+        ],
+        "nearKnee": [
+          11.401,
+          23.65
+        ],
+        "nearAnkle": [
+          10.5,
+          25
+        ],
+        "nearToe": [
+          11.9,
+          26
+        ],
+        "farHip": [
+          16.3,
+          22.4
+        ],
+        "farKnee": [
+          17.182,
+          24.0
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "gatekeeper_walk_right_04": {
+      "joints": {
+        "head": [
+          14,
+          8.5
+        ],
+        "neck": [
+          16,
+          14.5
+        ],
+        "chest": [
+          15.5,
+          16.75
+        ],
+        "pelvis": [
+          14.5,
+          23
+        ],
+        "foreShoulder": [
+          11.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.75,
+          19.0
+        ],
+        "foreHand": [
+          14,
+          21.5
+        ],
+        "backShoulder": [
+          19,
+          16.5
+        ],
+        "backElbow": [
+          19.75,
+          18.75
+        ],
+        "backHand": [
+          19,
+          21
+        ],
+        "nearHip": [
+          12.9,
+          23.4
+        ],
+        "nearKnee": [
+          10.931,
+          23
+        ],
+        "nearAnkle": [
+          9.5,
+          24
+        ],
+        "nearToe": [
+          10.9,
+          25
+        ],
+        "farHip": [
+          16.3,
+          23.4
+        ],
+        "farKnee": [
+          16.712,
+          25
+        ],
+        "farAnkle": [
+          16.5,
+          26
+        ],
+        "farToe": [
+          17.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          16.5,
+          28
+        ]
+      }
+    },
+    "gatekeeper_walk_right_05": {
+      "joints": {
+        "head": [
+          14,
+          7.5
+        ],
+        "neck": [
+          16,
+          13.5
+        ],
+        "chest": [
+          15.5,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.75,
+          18.0
+        ],
+        "foreHand": [
+          13,
+          20.5
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.75,
+          17.75
+        ],
+        "backHand": [
+          20,
+          20
+        ],
+        "nearHip": [
+          12.9,
+          22.4
+        ],
+        "nearKnee": [
+          12.811,
+          23
+        ],
+        "nearAnkle": [
+          13.5,
+          24
+        ],
+        "nearToe": [
+          14.9,
+          25
+        ],
+        "farHip": [
+          16.3,
+          22.4
+        ],
+        "farKnee": [
+          15.771999999999998,
+          24.0
+        ],
+        "farAnkle": [
+          14.5,
+          26
+        ],
+        "farToe": [
+          15.899999999999999,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          14.5,
+          28
+        ]
+      }
+    },
+    "cartographer_idle_right_00": {
+      "joints": {
+        "head": [
+          14,
+          7.5
+        ],
+        "neck": [
+          16,
+          13.5
+        ],
+        "chest": [
+          15.5,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          12,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          15.5
+        ],
+        "backElbow": [
+          18.25,
+          17.25
+        ],
+        "backHand": [
+          18,
+          19
+        ],
+        "nearHip": [
+          12.9,
+          22.9
+        ],
+        "nearKnee": [
+          12.45,
+          24.25
+        ],
+        "nearAnkle": [
+          12,
+          26
+        ],
+        "nearToe": [
+          13.4,
+          27
+        ],
+        "farHip": [
+          16.3,
+          22.9
+        ],
+        "farKnee": [
+          16.65,
+          24.25
+        ],
+        "farAnkle": [
+          17,
+          26
+        ],
+        "farToe": [
+          18.4,
+          27
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          12,
+          28
+        ],
+        "farFoot": [
+          17,
+          28
+        ]
+      }
+    },
+    "cartographer_walk_right_00": {
+      "joints": {
+        "head": [
+          14,
+          7.5
+        ],
+        "neck": [
+          16,
+          13.5
+        ],
+        "chest": [
+          15.5,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          11,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          15.5
+        ],
+        "backElbow": [
+          18.25,
+          17.25
+        ],
+        "backHand": [
+          19,
+          19
+        ],
+        "nearHip": [
+          12.9,
+          22.9
+        ],
+        "nearKnee": [
+          14.1185,
+          24.25
+        ],
+        "nearAnkle": [
+          16,
+          26
+        ],
+        "nearToe": [
+          17.4,
+          27
+        ],
+        "farHip": [
+          16.3,
+          22.9
+        ],
+        "farKnee": [
+          13.994499999999999,
+          23.9
+        ],
+        "farAnkle": [
+          11,
+          25
+        ],
+        "farToe": [
+          12.399999999999999,
+          26
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          16,
+          28
+        ]
+      }
+    },
+    "cartographer_walk_right_01": {
+      "joints": {
+        "head": [
+          14,
+          8.5
+        ],
+        "neck": [
+          16,
+          14.5
+        ],
+        "chest": [
+          15.5,
+          16.75
+        ],
+        "pelvis": [
+          14.5,
+          23.5
+        ],
+        "foreShoulder": [
+          11.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.25,
+          19.0
+        ],
+        "foreHand": [
+          11,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.25,
+          18.25
+        ],
+        "backHand": [
+          19,
+          20
+        ],
+        "nearHip": [
+          12.9,
+          23.9
+        ],
+        "nearKnee": [
+          13.6485,
+          25
+        ],
+        "nearAnkle": [
+          15,
+          26
+        ],
+        "nearToe": [
+          16.4,
+          27
+        ],
+        "farHip": [
+          16.3,
+          23.9
+        ],
+        "farKnee": [
+          13.5245,
+          23
+        ],
+        "farAnkle": [
+          10,
+          24
+        ],
+        "farToe": [
+          11.399999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          15,
+          28
+        ]
+      }
+    },
+    "cartographer_walk_right_02": {
+      "joints": {
+        "head": [
+          14,
+          7.5
+        ],
+        "neck": [
+          16,
+          13.5
+        ],
+        "chest": [
+          15.5,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          12,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          15.5
+        ],
+        "backElbow": [
+          18.25,
+          17.25
+        ],
+        "backHand": [
+          18,
+          19
+        ],
+        "nearHip": [
+          12.9,
+          22.9
+        ],
+        "nearKnee": [
+          12.708499999999999,
+          24.25
+        ],
+        "nearAnkle": [
+          13,
+          26
+        ],
+        "nearToe": [
+          14.4,
+          27
+        ],
+        "farHip": [
+          16.3,
+          22.9
+        ],
+        "farKnee": [
+          15.404499999999999,
+          23
+        ],
+        "farAnkle": [
+          14,
+          24
+        ],
+        "farToe": [
+          15.399999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          13,
+          28
+        ]
+      }
+    },
+    "cartographer_walk_right_03": {
+      "joints": {
+        "head": [
+          14,
+          7.5
+        ],
+        "neck": [
+          16,
+          13.5
+        ],
+        "chest": [
+          15.5,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          13,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          15.5
+        ],
+        "backElbow": [
+          18.25,
+          17.25
+        ],
+        "backHand": [
+          17,
+          19
+        ],
+        "nearHip": [
+          12.9,
+          22.9
+        ],
+        "nearKnee": [
+          11.7685,
+          23.9
+        ],
+        "nearAnkle": [
+          11,
+          25
+        ],
+        "nearToe": [
+          12.4,
+          26
+        ],
+        "farHip": [
+          16.3,
+          22.9
+        ],
+        "farKnee": [
+          16.8145,
+          24.25
+        ],
+        "farAnkle": [
+          17,
+          26
+        ],
+        "farToe": [
+          18.4,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          17,
+          28
+        ]
+      }
+    },
+    "cartographer_walk_right_04": {
+      "joints": {
+        "head": [
+          14,
+          8.5
+        ],
+        "neck": [
+          16,
+          14.5
+        ],
+        "chest": [
+          15.5,
+          16.75
+        ],
+        "pelvis": [
+          14.5,
+          23.5
+        ],
+        "foreShoulder": [
+          11.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.25,
+          19.0
+        ],
+        "foreHand": [
+          13,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.25,
+          18.25
+        ],
+        "backHand": [
+          17,
+          20
+        ],
+        "nearHip": [
+          12.9,
+          23.9
+        ],
+        "nearKnee": [
+          11.2985,
+          23
+        ],
+        "nearAnkle": [
+          10,
+          24
+        ],
+        "nearToe": [
+          11.4,
+          25
+        ],
+        "farHip": [
+          16.3,
+          23.9
+        ],
+        "farKnee": [
+          16.3445,
+          25
+        ],
+        "farAnkle": [
+          16,
+          26
+        ],
+        "farToe": [
+          17.4,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          16,
+          28
+        ]
+      }
+    },
+    "cartographer_walk_right_05": {
+      "joints": {
+        "head": [
+          14,
+          7.5
+        ],
+        "neck": [
+          16,
+          13.5
+        ],
+        "chest": [
+          15.5,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          12,
+          20.5
+        ],
+        "backShoulder": [
+          18,
+          15.5
+        ],
+        "backElbow": [
+          18.25,
+          17.25
+        ],
+        "backHand": [
+          18,
+          19
+        ],
+        "nearHip": [
+          12.9,
+          22.9
+        ],
+        "nearKnee": [
+          13.1785,
+          23
+        ],
+        "nearAnkle": [
+          14,
+          24
+        ],
+        "nearToe": [
+          15.4,
+          25
+        ],
+        "farHip": [
+          16.3,
+          22.9
+        ],
+        "farKnee": [
+          15.404499999999999,
+          24.25
+        ],
+        "farAnkle": [
+          14,
+          26
+        ],
+        "farToe": [
+          15.399999999999999,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          14,
+          28
+        ]
+      }
+    },
+    "blacksmith_idle_right_00": {
+      "joints": {
+        "head": [
+          14,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22
+        ],
+        "foreShoulder": [
+          10.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.0,
+          17.75
+        ],
+        "foreHand": [
+          12.5,
+          20
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.25,
+          16.75
+        ],
+        "backHand": [
+          19,
+          18
+        ],
+        "nearHip": [
+          12.9,
+          22.4
+        ],
+        "nearKnee": [
+          12.2,
+          24.0
+        ],
+        "nearAnkle": [
+          11.5,
+          26
+        ],
+        "nearToe": [
+          12.9,
+          27
+        ],
+        "farHip": [
+          16.3,
+          22.4
+        ],
+        "farKnee": [
+          16.9,
+          24.0
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          11.5,
+          28
+        ],
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "blacksmith_walk_right_00": {
+      "joints": {
+        "head": [
+          14,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22
+        ],
+        "foreShoulder": [
+          10.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.0,
+          17.75
+        ],
+        "foreHand": [
+          11.5,
+          20
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.25,
+          16.75
+        ],
+        "backHand": [
+          20,
+          18
+        ],
+        "nearHip": [
+          12.9,
+          22.4
+        ],
+        "nearKnee": [
+          13.751,
+          24.0
+        ],
+        "nearAnkle": [
+          15.5,
+          26
+        ],
+        "nearToe": [
+          16.9,
+          27
+        ],
+        "farHip": [
+          16.3,
+          22.4
+        ],
+        "farKnee": [
+          14.361999999999998,
+          23.65
+        ],
+        "farAnkle": [
+          11.5,
+          25
+        ],
+        "farToe": [
+          12.899999999999999,
+          26
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          15.5,
+          28
+        ]
+      }
+    },
+    "blacksmith_walk_right_01": {
+      "joints": {
+        "head": [
+          14,
+          9.5
+        ],
+        "neck": [
+          15.5,
+          14.5
+        ],
+        "chest": [
+          15.0,
+          16.75
+        ],
+        "pelvis": [
+          14.5,
+          23
+        ],
+        "foreShoulder": [
+          10.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.0,
+          18.75
+        ],
+        "foreHand": [
+          11.5,
+          21
+        ],
+        "backShoulder": [
+          19,
+          16.5
+        ],
+        "backElbow": [
+          19.25,
+          17.75
+        ],
+        "backHand": [
+          20,
+          19
+        ],
+        "nearHip": [
+          12.9,
+          23.4
+        ],
+        "nearKnee": [
+          13.280999999999999,
+          25
+        ],
+        "nearAnkle": [
+          14.5,
+          26
+        ],
+        "nearToe": [
+          15.9,
+          27
+        ],
+        "farHip": [
+          16.3,
+          23.4
+        ],
+        "farKnee": [
+          13.892,
+          23
+        ],
+        "farAnkle": [
+          10.5,
+          24
+        ],
+        "farToe": [
+          11.899999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          14.5,
+          28
+        ]
+      }
+    },
+    "blacksmith_walk_right_02": {
+      "joints": {
+        "head": [
+          14,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22
+        ],
+        "foreShoulder": [
+          10.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.0,
+          17.75
+        ],
+        "foreHand": [
+          12.5,
+          20
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.25,
+          16.75
+        ],
+        "backHand": [
+          19,
+          18
+        ],
+        "nearHip": [
+          12.9,
+          22.4
+        ],
+        "nearKnee": [
+          12.341,
+          24.0
+        ],
+        "nearAnkle": [
+          12.5,
+          26
+        ],
+        "nearToe": [
+          13.9,
+          27
+        ],
+        "farHip": [
+          16.3,
+          22.4
+        ],
+        "farKnee": [
+          15.771999999999998,
+          23
+        ],
+        "farAnkle": [
+          14.5,
+          24
+        ],
+        "farToe": [
+          15.899999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          12.5,
+          28
+        ]
+      }
+    },
+    "blacksmith_walk_right_03": {
+      "joints": {
+        "head": [
+          14,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22
+        ],
+        "foreShoulder": [
+          10.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.0,
+          17.75
+        ],
+        "foreHand": [
+          13.5,
+          20
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.25,
+          16.75
+        ],
+        "backHand": [
+          18,
+          18
+        ],
+        "nearHip": [
+          12.9,
+          22.4
+        ],
+        "nearKnee": [
+          11.401,
+          23.65
+        ],
+        "nearAnkle": [
+          10.5,
+          25
+        ],
+        "nearToe": [
+          11.9,
+          26
+        ],
+        "farHip": [
+          16.3,
+          22.4
+        ],
+        "farKnee": [
+          17.182,
+          24.0
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "blacksmith_walk_right_04": {
+      "joints": {
+        "head": [
+          14,
+          9.5
+        ],
+        "neck": [
+          15.5,
+          14.5
+        ],
+        "chest": [
+          15.0,
+          16.75
+        ],
+        "pelvis": [
+          14.5,
+          23
+        ],
+        "foreShoulder": [
+          10.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.0,
+          18.75
+        ],
+        "foreHand": [
+          13.5,
+          21
+        ],
+        "backShoulder": [
+          19,
+          16.5
+        ],
+        "backElbow": [
+          19.25,
+          17.75
+        ],
+        "backHand": [
+          18,
+          19
+        ],
+        "nearHip": [
+          12.9,
+          23.4
+        ],
+        "nearKnee": [
+          10.931,
+          23
+        ],
+        "nearAnkle": [
+          9.5,
+          24
+        ],
+        "nearToe": [
+          10.9,
+          25
+        ],
+        "farHip": [
+          16.3,
+          23.4
+        ],
+        "farKnee": [
+          16.712,
+          25
+        ],
+        "farAnkle": [
+          16.5,
+          26
+        ],
+        "farToe": [
+          17.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          16.5,
+          28
+        ]
+      }
+    },
+    "blacksmith_walk_right_05": {
+      "joints": {
+        "head": [
+          14,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          14.5,
+          22
+        ],
+        "foreShoulder": [
+          10.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.0,
+          17.75
+        ],
+        "foreHand": [
+          12.5,
+          20
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.25,
+          16.75
+        ],
+        "backHand": [
+          19,
+          18
+        ],
+        "nearHip": [
+          12.9,
+          22.4
+        ],
+        "nearKnee": [
+          12.811,
+          23
+        ],
+        "nearAnkle": [
+          13.5,
+          24
+        ],
+        "nearToe": [
+          14.9,
+          25
+        ],
+        "farHip": [
+          16.3,
+          22.4
+        ],
+        "farKnee": [
+          15.771999999999998,
+          24.0
+        ],
+        "farAnkle": [
+          14.5,
+          26
+        ],
+        "farToe": [
+          15.899999999999999,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          14.5,
+          28
+        ]
+      }
+    },
+    "innkeeper_idle_right_00": {
+      "joints": {
+        "head": [
+          13.5,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          14.75,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          12,
+          20.5
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.0,
+          17.25
+        ],
+        "backHand": [
+          18.5,
+          19
+        ],
+        "nearHip": [
+          13.15,
+          22.9
+        ],
+        "nearKnee": [
+          12.57,
+          24.25
+        ],
+        "nearAnkle": [
+          12,
+          26
+        ],
+        "nearToe": [
+          13.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          22.9
+        ],
+        "farKnee": [
+          17.02,
+          24.25
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          12,
+          28
+        ],
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "innkeeper_walk_right_00": {
+      "joints": {
+        "head": [
+          13.5,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          14.75,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          11,
+          20.5
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.0,
+          17.25
+        ],
+        "backHand": [
+          19.5,
+          19
+        ],
+        "nearHip": [
+          13.15,
+          22.9
+        ],
+        "nearKnee": [
+          14.1821,
+          24.25
+        ],
+        "nearAnkle": [
+          16,
+          26
+        ],
+        "nearToe": [
+          17.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          22.9
+        ],
+        "farKnee": [
+          14.4256,
+          23.9
+        ],
+        "farAnkle": [
+          11.5,
+          25
+        ],
+        "farToe": [
+          12.899999999999999,
+          26
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          16,
+          28
+        ]
+      }
+    },
+    "innkeeper_walk_right_01": {
+      "joints": {
+        "head": [
+          13.5,
+          9.5
+        ],
+        "neck": [
+          15.5,
+          14.5
+        ],
+        "chest": [
+          15.0,
+          16.75
+        ],
+        "pelvis": [
+          14.75,
+          23.5
+        ],
+        "foreShoulder": [
+          11.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.25,
+          19.0
+        ],
+        "foreHand": [
+          11,
+          21.5
+        ],
+        "backShoulder": [
+          19,
+          16.5
+        ],
+        "backElbow": [
+          19.0,
+          18.25
+        ],
+        "backHand": [
+          19.5,
+          20
+        ],
+        "nearHip": [
+          13.15,
+          23.9
+        ],
+        "nearKnee": [
+          13.7121,
+          25
+        ],
+        "nearAnkle": [
+          15,
+          26
+        ],
+        "nearToe": [
+          16.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          23.9
+        ],
+        "farKnee": [
+          13.9556,
+          23
+        ],
+        "farAnkle": [
+          10.5,
+          24
+        ],
+        "farToe": [
+          11.899999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          15,
+          28
+        ]
+      }
+    },
+    "innkeeper_walk_right_02": {
+      "joints": {
+        "head": [
+          13.5,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          14.75,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          12,
+          20.5
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.0,
+          17.25
+        ],
+        "backHand": [
+          18.5,
+          19
+        ],
+        "nearHip": [
+          13.15,
+          22.9
+        ],
+        "nearKnee": [
+          12.7721,
+          24.25
+        ],
+        "nearAnkle": [
+          13,
+          26
+        ],
+        "nearToe": [
+          14.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          22.9
+        ],
+        "farKnee": [
+          15.8356,
+          23
+        ],
+        "farAnkle": [
+          14.5,
+          24
+        ],
+        "farToe": [
+          15.899999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          13,
+          28
+        ]
+      }
+    },
+    "innkeeper_walk_right_03": {
+      "joints": {
+        "head": [
+          13.5,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          14.75,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          13,
+          20.5
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.0,
+          17.25
+        ],
+        "backHand": [
+          17.5,
+          19
+        ],
+        "nearHip": [
+          13.15,
+          22.9
+        ],
+        "nearKnee": [
+          11.8321,
+          23.9
+        ],
+        "nearAnkle": [
+          11,
+          25
+        ],
+        "nearToe": [
+          12.4,
+          26
+        ],
+        "farHip": [
+          16.55,
+          22.9
+        ],
+        "farKnee": [
+          17.2456,
+          24.25
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "innkeeper_walk_right_04": {
+      "joints": {
+        "head": [
+          13.5,
+          9.5
+        ],
+        "neck": [
+          15.5,
+          14.5
+        ],
+        "chest": [
+          15.0,
+          16.75
+        ],
+        "pelvis": [
+          14.75,
+          23.5
+        ],
+        "foreShoulder": [
+          11.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.25,
+          19.0
+        ],
+        "foreHand": [
+          13,
+          21.5
+        ],
+        "backShoulder": [
+          19,
+          16.5
+        ],
+        "backElbow": [
+          19.0,
+          18.25
+        ],
+        "backHand": [
+          17.5,
+          20
+        ],
+        "nearHip": [
+          13.15,
+          23.9
+        ],
+        "nearKnee": [
+          11.3621,
+          23
+        ],
+        "nearAnkle": [
+          10,
+          24
+        ],
+        "nearToe": [
+          11.4,
+          25
+        ],
+        "farHip": [
+          16.55,
+          23.9
+        ],
+        "farKnee": [
+          16.7756,
+          25
+        ],
+        "farAnkle": [
+          16.5,
+          26
+        ],
+        "farToe": [
+          17.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          16.5,
+          28
+        ]
+      }
+    },
+    "innkeeper_walk_right_05": {
+      "joints": {
+        "head": [
+          13.5,
+          8.5
+        ],
+        "neck": [
+          15.5,
+          13.5
+        ],
+        "chest": [
+          15.0,
+          15.75
+        ],
+        "pelvis": [
+          14.75,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          12,
+          20.5
+        ],
+        "backShoulder": [
+          19,
+          15.5
+        ],
+        "backElbow": [
+          19.0,
+          17.25
+        ],
+        "backHand": [
+          18.5,
+          19
+        ],
+        "nearHip": [
+          13.15,
+          22.9
+        ],
+        "nearKnee": [
+          13.2421,
+          23
+        ],
+        "nearAnkle": [
+          14,
+          24
+        ],
+        "nearToe": [
+          15.4,
+          25
+        ],
+        "farHip": [
+          16.55,
+          22.9
+        ],
+        "farKnee": [
+          15.8356,
+          24.25
+        ],
+        "farAnkle": [
+          14.5,
+          26
+        ],
+        "farToe": [
+          15.899999999999999,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          14.5,
+          28
+        ]
+      }
+    },
+    "weaver_idle_right_00": {
+      "joints": {
+        "head": [
+          14.5,
+          8.5
+        ],
+        "neck": [
+          16.5,
+          14
+        ],
+        "chest": [
+          16.0,
+          16.5
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          12.5,
+          16
+        ],
+        "foreElbow": [
+          12.25,
+          18.75
+        ],
+        "foreHand": [
+          13,
+          21.5
+        ],
+        "backShoulder": [
+          19,
+          16.5
+        ],
+        "backElbow": [
+          18.75,
+          18.75
+        ],
+        "backHand": [
+          18,
+          21
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          12.57,
+          24.5
+        ],
+        "nearAnkle": [
+          12,
+          26
+        ],
+        "nearToe": [
+          13.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          17.02,
+          24.5
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          12,
+          28
+        ],
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "weaver_walk_right_00": {
+      "joints": {
+        "head": [
+          14.5,
+          8.5
+        ],
+        "neck": [
+          16.5,
+          14
+        ],
+        "chest": [
+          16.0,
+          16.5
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          12.5,
+          16
+        ],
+        "foreElbow": [
+          12.25,
+          18.75
+        ],
+        "foreHand": [
+          12,
+          21.5
+        ],
+        "backShoulder": [
+          19,
+          16.5
+        ],
+        "backElbow": [
+          18.75,
+          18.75
+        ],
+        "backHand": [
+          19,
+          21
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          13.7121,
+          24.5
+        ],
+        "nearAnkle": [
+          15,
+          26
+        ],
+        "nearToe": [
+          16.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          15.3656,
+          24
+        ],
+        "farAnkle": [
+          13.5,
+          25
+        ],
+        "farToe": [
+          14.899999999999999,
+          26
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          15,
+          28
+        ]
+      }
+    },
+    "weaver_walk_right_01": {
+      "joints": {
+        "head": [
+          14.5,
+          9.5
+        ],
+        "neck": [
+          16.5,
+          15
+        ],
+        "chest": [
+          16.0,
+          17.5
+        ],
+        "pelvis": [
+          14.75,
+          24
+        ],
+        "foreShoulder": [
+          12.5,
+          17
+        ],
+        "foreElbow": [
+          12.25,
+          19.75
+        ],
+        "foreHand": [
+          12,
+          22.5
+        ],
+        "backShoulder": [
+          19,
+          17.5
+        ],
+        "backElbow": [
+          18.75,
+          19.75
+        ],
+        "backHand": [
+          19,
+          22
+        ],
+        "nearHip": [
+          13.15,
+          24.4
+        ],
+        "nearKnee": [
+          13.2421,
+          25
+        ],
+        "nearAnkle": [
+          14,
+          26
+        ],
+        "nearToe": [
+          15.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          24.4
+        ],
+        "farKnee": [
+          14.8956,
+          23
+        ],
+        "farAnkle": [
+          12.5,
+          24
+        ],
+        "farToe": [
+          13.899999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          14,
+          28
+        ]
+      }
+    },
+    "weaver_walk_right_02": {
+      "joints": {
+        "head": [
+          14.5,
+          8.5
+        ],
+        "neck": [
+          16.5,
+          14
+        ],
+        "chest": [
+          16.0,
+          16.5
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          12.5,
+          16
+        ],
+        "foreElbow": [
+          12.25,
+          18.75
+        ],
+        "foreHand": [
+          13,
+          21.5
+        ],
+        "backShoulder": [
+          19,
+          16.5
+        ],
+        "backElbow": [
+          18.75,
+          18.75
+        ],
+        "backHand": [
+          18,
+          21
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          12.7721,
+          24.5
+        ],
+        "nearAnkle": [
+          13,
+          26
+        ],
+        "nearToe": [
+          14.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          16.3056,
+          23
+        ],
+        "farAnkle": [
+          15.5,
+          24
+        ],
+        "farToe": [
+          16.9,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          13,
+          28
+        ]
+      }
+    },
+    "weaver_walk_right_03": {
+      "joints": {
+        "head": [
+          14.5,
+          8.5
+        ],
+        "neck": [
+          16.5,
+          14
+        ],
+        "chest": [
+          16.0,
+          16.5
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          12.5,
+          16
+        ],
+        "foreElbow": [
+          12.25,
+          18.75
+        ],
+        "foreHand": [
+          14,
+          21.5
+        ],
+        "backShoulder": [
+          19,
+          16.5
+        ],
+        "backElbow": [
+          18.75,
+          18.75
+        ],
+        "backHand": [
+          17,
+          21
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          11.8321,
+          24
+        ],
+        "nearAnkle": [
+          11,
+          25
+        ],
+        "nearToe": [
+          12.4,
+          26
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          17.2456,
+          24.5
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "weaver_walk_right_04": {
+      "joints": {
+        "head": [
+          14.5,
+          9.5
+        ],
+        "neck": [
+          16.5,
+          15
+        ],
+        "chest": [
+          16.0,
+          17.5
+        ],
+        "pelvis": [
+          14.75,
+          24
+        ],
+        "foreShoulder": [
+          12.5,
+          17
+        ],
+        "foreElbow": [
+          12.25,
+          19.75
+        ],
+        "foreHand": [
+          14,
+          22.5
+        ],
+        "backShoulder": [
+          19,
+          17.5
+        ],
+        "backElbow": [
+          18.75,
+          19.75
+        ],
+        "backHand": [
+          17,
+          22
+        ],
+        "nearHip": [
+          13.15,
+          24.4
+        ],
+        "nearKnee": [
+          11.8321,
+          23
+        ],
+        "nearAnkle": [
+          11,
+          24
+        ],
+        "nearToe": [
+          12.4,
+          25
+        ],
+        "farHip": [
+          16.55,
+          24.4
+        ],
+        "farKnee": [
+          16.7756,
+          25
+        ],
+        "farAnkle": [
+          16.5,
+          26
+        ],
+        "farToe": [
+          17.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          16.5,
+          28
+        ]
+      }
+    },
+    "weaver_walk_right_05": {
+      "joints": {
+        "head": [
+          14.5,
+          8.5
+        ],
+        "neck": [
+          16.5,
+          14
+        ],
+        "chest": [
+          16.0,
+          16.5
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          12.5,
+          16
+        ],
+        "foreElbow": [
+          12.25,
+          18.75
+        ],
+        "foreHand": [
+          13,
+          21.5
+        ],
+        "backShoulder": [
+          19,
+          16.5
+        ],
+        "backElbow": [
+          18.75,
+          18.75
+        ],
+        "backHand": [
+          18,
+          21
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          12.7721,
+          23
+        ],
+        "nearAnkle": [
+          13,
+          24
+        ],
+        "nearToe": [
+          14.4,
+          25
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          16.3056,
+          24.5
+        ],
+        "farAnkle": [
+          15.5,
+          26
+        ],
+        "farToe": [
+          16.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          15.5,
+          28
+        ]
+      }
+    },
+    "herbalist_idle_right_00": {
+      "joints": {
+        "head": [
+          14.5,
+          8
+        ],
+        "neck": [
+          15,
+          13.5
+        ],
+        "chest": [
+          14.5,
+          15.75
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          12,
+          20.5
+        ],
+        "backShoulder": [
+          17.5,
+          15.5
+        ],
+        "backElbow": [
+          18.0,
+          18.25
+        ],
+        "backHand": [
+          18,
+          21
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          12.57,
+          24.5
+        ],
+        "nearAnkle": [
+          12,
+          26
+        ],
+        "nearToe": [
+          13.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          17.02,
+          24.5
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          12,
+          28
+        ],
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "herbalist_walk_right_00": {
+      "joints": {
+        "head": [
+          14.5,
+          8
+        ],
+        "neck": [
+          15,
+          13.5
+        ],
+        "chest": [
+          14.5,
+          15.75
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          11,
+          20.5
+        ],
+        "backShoulder": [
+          17.5,
+          15.5
+        ],
+        "backElbow": [
+          18.0,
+          18.25
+        ],
+        "backHand": [
+          19,
+          21
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          13.7121,
+          24.5
+        ],
+        "nearAnkle": [
+          15,
+          26
+        ],
+        "nearToe": [
+          16.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          15.3656,
+          24
+        ],
+        "farAnkle": [
+          13.5,
+          25
+        ],
+        "farToe": [
+          14.899999999999999,
+          26
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          15,
+          28
+        ]
+      }
+    },
+    "herbalist_walk_right_01": {
+      "joints": {
+        "head": [
+          14.5,
+          9
+        ],
+        "neck": [
+          15,
+          14.5
+        ],
+        "chest": [
+          14.5,
+          16.75
+        ],
+        "pelvis": [
+          14.75,
+          24
+        ],
+        "foreShoulder": [
+          11.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.25,
+          19.0
+        ],
+        "foreHand": [
+          11,
+          21.5
+        ],
+        "backShoulder": [
+          17.5,
+          16.5
+        ],
+        "backElbow": [
+          18.0,
+          19.25
+        ],
+        "backHand": [
+          19,
+          22
+        ],
+        "nearHip": [
+          13.15,
+          24.4
+        ],
+        "nearKnee": [
+          13.2421,
+          25
+        ],
+        "nearAnkle": [
+          14,
+          26
+        ],
+        "nearToe": [
+          15.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          24.4
+        ],
+        "farKnee": [
+          14.8956,
+          23
+        ],
+        "farAnkle": [
+          12.5,
+          24
+        ],
+        "farToe": [
+          13.899999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          14,
+          28
+        ]
+      }
+    },
+    "herbalist_walk_right_02": {
+      "joints": {
+        "head": [
+          14.5,
+          8
+        ],
+        "neck": [
+          15,
+          13.5
+        ],
+        "chest": [
+          14.5,
+          15.75
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          12,
+          20.5
+        ],
+        "backShoulder": [
+          17.5,
+          15.5
+        ],
+        "backElbow": [
+          18.0,
+          18.25
+        ],
+        "backHand": [
+          18,
+          21
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          12.7721,
+          24.5
+        ],
+        "nearAnkle": [
+          13,
+          26
+        ],
+        "nearToe": [
+          14.4,
+          27
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          16.3056,
+          23
+        ],
+        "farAnkle": [
+          15.5,
+          24
+        ],
+        "farToe": [
+          16.9,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          13,
+          28
+        ]
+      }
+    },
+    "herbalist_walk_right_03": {
+      "joints": {
+        "head": [
+          14.5,
+          8
+        ],
+        "neck": [
+          15,
+          13.5
+        ],
+        "chest": [
+          14.5,
+          15.75
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          13,
+          20.5
+        ],
+        "backShoulder": [
+          17.5,
+          15.5
+        ],
+        "backElbow": [
+          18.0,
+          18.25
+        ],
+        "backHand": [
+          17,
+          21
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          11.8321,
+          24
+        ],
+        "nearAnkle": [
+          11,
+          25
+        ],
+        "nearToe": [
+          12.4,
+          26
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          17.2456,
+          24.5
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "herbalist_walk_right_04": {
+      "joints": {
+        "head": [
+          14.5,
+          9
+        ],
+        "neck": [
+          15,
+          14.5
+        ],
+        "chest": [
+          14.5,
+          16.75
+        ],
+        "pelvis": [
+          14.75,
+          24
+        ],
+        "foreShoulder": [
+          11.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.25,
+          19.0
+        ],
+        "foreHand": [
+          13,
+          21.5
+        ],
+        "backShoulder": [
+          17.5,
+          16.5
+        ],
+        "backElbow": [
+          18.0,
+          19.25
+        ],
+        "backHand": [
+          17,
+          22
+        ],
+        "nearHip": [
+          13.15,
+          24.4
+        ],
+        "nearKnee": [
+          11.8321,
+          23
+        ],
+        "nearAnkle": [
+          11,
+          24
+        ],
+        "nearToe": [
+          12.4,
+          25
+        ],
+        "farHip": [
+          16.55,
+          24.4
+        ],
+        "farKnee": [
+          16.7756,
+          25
+        ],
+        "farAnkle": [
+          16.5,
+          26
+        ],
+        "farToe": [
+          17.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          16.5,
+          28
+        ]
+      }
+    },
+    "herbalist_walk_right_05": {
+      "joints": {
+        "head": [
+          14.5,
+          8
+        ],
+        "neck": [
+          15,
+          13.5
+        ],
+        "chest": [
+          14.5,
+          15.75
+        ],
+        "pelvis": [
+          14.75,
+          23
+        ],
+        "foreShoulder": [
+          11.5,
+          15.5
+        ],
+        "foreElbow": [
+          11.25,
+          18.0
+        ],
+        "foreHand": [
+          12,
+          20.5
+        ],
+        "backShoulder": [
+          17.5,
+          15.5
+        ],
+        "backElbow": [
+          18.0,
+          18.25
+        ],
+        "backHand": [
+          18,
+          21
+        ],
+        "nearHip": [
+          13.15,
+          23.4
+        ],
+        "nearKnee": [
+          12.7721,
+          23
+        ],
+        "nearAnkle": [
+          13,
+          24
+        ],
+        "nearToe": [
+          14.4,
+          25
+        ],
+        "farHip": [
+          16.55,
+          23.4
+        ],
+        "farKnee": [
+          16.3056,
+          24.5
+        ],
+        "farAnkle": [
+          15.5,
+          26
+        ],
+        "farToe": [
+          16.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          15.5,
+          28
+        ]
+      }
+    },
+    "lamplighter_idle_right_00": {
+      "joints": {
+        "head": [
+          13.5,
+          8.5
+        ],
+        "neck": [
+          15,
+          14.5
+        ],
+        "chest": [
+          14.5,
+          16.75
+        ],
+        "pelvis": [
+          14.25,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.25,
+          19.0
+        ],
+        "foreHand": [
+          12,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.75,
+          18.25
+        ],
+        "backHand": [
+          19,
+          20
+        ],
+        "nearHip": [
+          12.65,
+          22.9
+        ],
+        "nearKnee": [
+          11.82,
+          24.25
+        ],
+        "nearAnkle": [
+          11,
+          26
+        ],
+        "nearToe": [
+          12.4,
+          27
+        ],
+        "farHip": [
+          16.05,
+          22.9
+        ],
+        "farKnee": [
+          16.77,
+          24.25
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          11,
+          28
+        ],
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "lamplighter_walk_right_00": {
+      "joints": {
+        "head": [
+          13.5,
+          8.5
+        ],
+        "neck": [
+          15,
+          14.5
+        ],
+        "chest": [
+          14.5,
+          16.75
+        ],
+        "pelvis": [
+          14.25,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.25,
+          19.0
+        ],
+        "foreHand": [
+          11,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.75,
+          18.25
+        ],
+        "backHand": [
+          20,
+          20
+        ],
+        "nearHip": [
+          12.65,
+          22.9
+        ],
+        "nearKnee": [
+          12.8446,
+          24.25
+        ],
+        "nearAnkle": [
+          14,
+          26
+        ],
+        "nearToe": [
+          15.4,
+          27
+        ],
+        "farHip": [
+          16.05,
+          22.9
+        ],
+        "farKnee": [
+          15.2331,
+          23.9
+        ],
+        "farAnkle": [
+          13.5,
+          25
+        ],
+        "farToe": [
+          14.899999999999999,
+          26
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          14,
+          28
+        ]
+      }
+    },
+    "lamplighter_walk_right_01": {
+      "joints": {
+        "head": [
+          13.5,
+          9.5
+        ],
+        "neck": [
+          15,
+          15.5
+        ],
+        "chest": [
+          14.5,
+          17.75
+        ],
+        "pelvis": [
+          14.25,
+          23.5
+        ],
+        "foreShoulder": [
+          11.5,
+          17.5
+        ],
+        "foreElbow": [
+          11.25,
+          20.0
+        ],
+        "foreHand": [
+          11,
+          22.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.75,
+          19.25
+        ],
+        "backHand": [
+          20,
+          21
+        ],
+        "nearHip": [
+          12.65,
+          23.9
+        ],
+        "nearKnee": [
+          12.374600000000001,
+          25
+        ],
+        "nearAnkle": [
+          13,
+          26
+        ],
+        "nearToe": [
+          14.4,
+          27
+        ],
+        "farHip": [
+          16.05,
+          23.9
+        ],
+        "farKnee": [
+          14.7631,
+          23
+        ],
+        "farAnkle": [
+          12.5,
+          24
+        ],
+        "farToe": [
+          13.899999999999999,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          13,
+          28
+        ]
+      }
+    },
+    "lamplighter_walk_right_02": {
+      "joints": {
+        "head": [
+          13.5,
+          8.5
+        ],
+        "neck": [
+          15,
+          14.5
+        ],
+        "chest": [
+          14.5,
+          16.75
+        ],
+        "pelvis": [
+          14.25,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.25,
+          19.0
+        ],
+        "foreHand": [
+          12,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.75,
+          18.25
+        ],
+        "backHand": [
+          19,
+          20
+        ],
+        "nearHip": [
+          12.65,
+          22.9
+        ],
+        "nearKnee": [
+          11.9046,
+          24.25
+        ],
+        "nearAnkle": [
+          12,
+          26
+        ],
+        "nearToe": [
+          13.4,
+          27
+        ],
+        "farHip": [
+          16.05,
+          22.9
+        ],
+        "farKnee": [
+          16.173099999999998,
+          23
+        ],
+        "farAnkle": [
+          15.5,
+          24
+        ],
+        "farToe": [
+          16.9,
+          25
+        ]
+      },
+      "contacts": {
+        "nearFoot": [
+          12,
+          28
+        ]
+      }
+    },
+    "lamplighter_walk_right_03": {
+      "joints": {
+        "head": [
+          13.5,
+          8.5
+        ],
+        "neck": [
+          15,
+          14.5
+        ],
+        "chest": [
+          14.5,
+          16.75
+        ],
+        "pelvis": [
+          14.25,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.25,
+          19.0
+        ],
+        "foreHand": [
+          13,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.75,
+          18.25
+        ],
+        "backHand": [
+          18,
+          20
+        ],
+        "nearHip": [
+          12.65,
+          22.9
+        ],
+        "nearKnee": [
+          10.9646,
+          23.9
+        ],
+        "nearAnkle": [
+          10,
+          25
+        ],
+        "nearToe": [
+          11.4,
+          26
+        ],
+        "farHip": [
+          16.05,
+          22.9
+        ],
+        "farKnee": [
+          17.1131,
+          24.25
+        ],
+        "farAnkle": [
+          17.5,
+          26
+        ],
+        "farToe": [
+          18.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          17.5,
+          28
+        ]
+      }
+    },
+    "lamplighter_walk_right_04": {
+      "joints": {
+        "head": [
+          13.5,
+          9.5
+        ],
+        "neck": [
+          15,
+          15.5
+        ],
+        "chest": [
+          14.5,
+          17.75
+        ],
+        "pelvis": [
+          14.25,
+          23.5
+        ],
+        "foreShoulder": [
+          11.5,
+          17.5
+        ],
+        "foreElbow": [
+          11.25,
+          20.0
+        ],
+        "foreHand": [
+          13,
+          22.5
+        ],
+        "backShoulder": [
+          18,
+          17.5
+        ],
+        "backElbow": [
+          18.75,
+          19.25
+        ],
+        "backHand": [
+          18,
+          21
+        ],
+        "nearHip": [
+          12.65,
+          23.9
+        ],
+        "nearKnee": [
+          10.9646,
+          23
+        ],
+        "nearAnkle": [
+          10,
+          24
+        ],
+        "nearToe": [
+          11.4,
+          25
+        ],
+        "farHip": [
+          16.05,
+          23.9
+        ],
+        "farKnee": [
+          16.6431,
+          25
+        ],
+        "farAnkle": [
+          16.5,
+          26
+        ],
+        "farToe": [
+          17.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          16.5,
+          28
+        ]
+      }
+    },
+    "lamplighter_walk_right_05": {
+      "joints": {
+        "head": [
+          13.5,
+          8.5
+        ],
+        "neck": [
+          15,
+          14.5
+        ],
+        "chest": [
+          14.5,
+          16.75
+        ],
+        "pelvis": [
+          14.25,
+          22.5
+        ],
+        "foreShoulder": [
+          11.5,
+          16.5
+        ],
+        "foreElbow": [
+          11.25,
+          19.0
+        ],
+        "foreHand": [
+          12,
+          21.5
+        ],
+        "backShoulder": [
+          18,
+          16.5
+        ],
+        "backElbow": [
+          18.75,
+          18.25
+        ],
+        "backHand": [
+          19,
+          20
+        ],
+        "nearHip": [
+          12.65,
+          22.9
+        ],
+        "nearKnee": [
+          11.9046,
+          23
+        ],
+        "nearAnkle": [
+          12,
+          24
+        ],
+        "nearToe": [
+          13.4,
+          25
+        ],
+        "farHip": [
+          16.05,
+          22.9
+        ],
+        "farKnee": [
+          16.173099999999998,
+          24.25
+        ],
+        "farAnkle": [
+          15.5,
+          26
+        ],
+        "farToe": [
+          16.9,
+          27
+        ]
+      },
+      "contacts": {
+        "farFoot": [
+          15.5,
+          28
+        ]
+      }
+    }
+  }
+}

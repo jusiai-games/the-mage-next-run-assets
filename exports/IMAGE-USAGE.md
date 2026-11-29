@@ -11,6 +11,7 @@
 | [wizard/body-motion](v1/wizard/body-motion/README.md) · `wizard-body-motion.png`, `wizard-skeleton-frames.png` | 주인공의 대기·걷기·전진·시전·쓰러짐 몸 애니메이션 29장. 골격 시트와 좌표는 같은 프레임의 관절·접지를 보여 주는 제작 가이드다. |
 | wizard/body-motion · `skeleton-comparison.gif`, `skeleton-comparison.png` | 이전 인간형 골격과 현재 마법사 골격의 걷기·시전·쓰러짐을 나란히 보여 주는 검토 자료 |
 | [wizard-title-hero](v1/wizard-title-hero/README.md) · `idle/`, `walk/`, `cast/`, `fall/` PNG | 채택된 마법사의 제작 시트와 비교판. 게임 적용에는 위 wizard 패키지 사용 |
+| [마을과 길의 빈손 NPC](v1/town-npcs/README.md) · `sprites/*.png` | 아동부터 노년까지의 인간형 NPC 12종. 대기 1장과 제자리 걷기 6장, 32×32px 셀과 발 피벗 (16, 28). [프레임과 재생 시간](v1/town-npcs/manifest.json), [프레임별 손 관절과 접지](v1/town-npcs/skeleton-poses.json) |
 | [야생 동물 몬스터](v1/monster-state-sprites/wildlife/README.md) · 멧돼지·늑대·여우의 상태별 PNG | 초원 일반 몬스터 3종의 대기·전진·돌진·공격·피격·사망. 32×32px 셀, 발 피벗 (16, 28). [매니페스트](v1/monster-state-sprites/animation.json)에 상태별 시트와 분할·재생 정보, 공격 접점을 연결한다. |
 | [버섯 몬스터 3종](v1/monster-state-sprites/mushroom-monsters/README.md) · 상태별 몸체와 공격 이펙트 PNG | 32×32px 일반 몬스터. 붉은갓의 돌진 물기, 포자갓의 낮은 독 숨결, 이끼갓의 원형 포자 폭발. [상태와 타이밍](v1/monster-state-sprites/animation.json) |
 | [잿갈기 우두머리](v1/monster-state-sprites/wolf-pack-boss/README.md) · 늑대 보스 상태별 PNG | 초원 단독 보스의 대기·전진·돌진·공격·피격·사망. 64×64px 셀, 발 피벗 (32, 56). 물기 접점은 공격 275ms에 (3, 47)이다. |

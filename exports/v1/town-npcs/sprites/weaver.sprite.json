@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 224,
+  "height": 32,
+  "cell": 32,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "620df1aba87fc9c308db33b37e5a2e9968b0d4438d91da2b164e6acdc0572d5a",
+  "sprites": [
+    {
+      "name": "weaver_idle_right_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "weaver_walk_right_00",
+      "x": 32,
+      "y": 0
+    },
+    {
+      "name": "weaver_walk_right_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "weaver_walk_right_02",
+      "x": 96,
+      "y": 0
+    },
+    {
+      "name": "weaver_walk_right_03",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "weaver_walk_right_04",
+      "x": 160,
+      "y": 0
+    },
+    {
+      "name": "weaver_walk_right_05",
+      "x": 192,
+      "y": 0
+    }
+  ]
+}
