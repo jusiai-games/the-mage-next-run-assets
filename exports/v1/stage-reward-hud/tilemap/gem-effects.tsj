@@ -1,0 +1,241 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "gem-effects",
+  "tilewidth": 24,
+  "tileheight": 24,
+  "tilecount": 15,
+  "columns": 5,
+  "margin": 0,
+  "spacing": 0,
+  "image": "../effects/gem-effects.png",
+  "imagewidth": 120,
+  "imageheight": 72,
+  "tiles": [
+    {
+      "id": 0,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_drop_00"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_drop_01"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_drop_02"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_drop_03"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_drop_04"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_pickup_00"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_pickup_01"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_pickup_02"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_pickup_03"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_pickup_04"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_arrival_00"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_arrival_01"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_arrival_02"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_arrival_03"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "properties": [
+        {
+          "name": "sprite",
+          "type": "string",
+          "value": "gem_arrival_04"
+        },
+        {
+          "name": "duration_ms",
+          "type": "int",
+          "value": 40
+        }
+      ]
+    }
+  ]
+}

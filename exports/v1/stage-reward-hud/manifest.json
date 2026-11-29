@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "viewport_px": [
+    160,
+    352
+  ],
+  "origin": "top-left",
+  "display_value": "stage_earned",
+  "interactive": false,
+  "pixels_per_unit": 32,
+  "filter": "Point",
+  "compression": "None",
+  "panel": {
+    "file": "sprites/panel.png",
+    "origin_px": [
+      6,
+      8
+    ],
+    "size_px": [
+      32,
+      33
+    ]
+  },
+  "map": {
+    "file": "tilemap/stage-reward-hud.tmj",
+    "size_px": [
+      160,
+      48
+    ],
+    "tile_px": [
+      8,
+      8
+    ]
+  },
+  "currency": {
+    "gold": {
+      "icon": "sprites/gold.png",
+      "native_size_px": [
+        16,
+        16
+      ],
+      "display_size_px": [
+        12,
+        12
+      ],
+      "icon_center_px": [
+        14,
+        16
+      ],
+      "text_rect_px": [
+        21,
+        12,
+        14,
+        8
+      ],
+      "text_right_center_px": [
+        35,
+        16
+      ],
+      "text_color": "#FFF1B5"
+    },
+    "gem": {
+      "icon": "sprites/gem.png",
+      "native_size_px": [
+        16,
+        16
+      ],
+      "display_size_px": [
+        12,
+        12
+      ],
+      "icon_center_px": [
+        14,
+        31
+      ],
+      "text_rect_px": [
+        21,
+        27,
+        14,
+        8
+      ],
+      "text_right_center_px": [
+        35,
+        31
+      ],
+      "text_color": "#FAE4FF"
+    }
+  },
+  "motion": {
+    "start": "landed_drop",
+    "target": "matching_currency_icon",
+    "duration_ms": 420,
+    "curve_lift_px": 9,
+    "horizontal_ease_out_exponent": 2.5,
+    "counter_update": "on_arrival"
+  },
+  "effects": {
+    "sheets": {
+      "gold": {
+        "file": "effects/gold-effects.png",
+        "sha256": "8e6109896524673465e1a1a5a144088b29d762f2f69dfc44d60512b31987c8fa"
+      },
+      "gem": {
+        "file": "effects/gem-effects.png",
+        "sha256": "c1dd9016fbf0e8db707e9a2d11236a6d56f6345e15bab28a406dfb63e3bc0223"
+      }
+    },
+    "frame_review_map": "tilemap/reward-effects.tmj",
+    "sheet_size_px": [
+      120,
+      72
+    ],
+    "cell_px": [
+      24,
+      24
+    ],
+    "pivot_top_left_px": [
+      12,
+      12
+    ],
+    "frames_per_phase": 5,
+    "frame_ms": 40,
+    "duration_ms": 200,
+    "loop": false,
+    "hide_after_last_frame": true,
+    "frame_order": "left_to_right",
+    "sprite_name_pattern": "{currency}_{phase}_{frame_zero_based_2_digits}",
+    "phases": {
+      "drop": {
+        "row_zero_based": 0,
+        "anchor": "reward_spawn_world",
+        "trigger": "on_drop_spawn"
+      },
+      "pickup": {
+        "row_zero_based": 1,
+        "anchor": "landed_reward_center_world",
+        "trigger": "on_direct_flight_start"
+      },
+      "arrival": {
+        "row_zero_based": 2,
+        "anchor": "hud_icon_center_ui",
+        "trigger": "on_direct_flight_end"
+      }
+    }
+  }
+}

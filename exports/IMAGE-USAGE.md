@@ -62,6 +62,8 @@
 | [wave-notices/burst-platform](v1/wave-notices/burst-platform/README.md) · `tilemap/burst-platform.tmj`, `sprites/*.png` | 웨이브 준비 중 손패 위의 목표 합계 HUD. 합계가 일치하면 칩이 목표선에 맞물리고, 초과하면 발판이 기울며 칩이 내려간다. |
 | [앤티크 룰렛 외장](v1/hit-roulette/antique-cabinet/README.md) · `antique-cabinet.png` | 웨이브 준비 화면에서 숫자 릴과 레버 뒤에 놓는 130×85px 목재 외장. 룰렛과 함께 내려간다. |
 | [hit-roulette](v1/hit-roulette/README.md) · `tilemap/*.tmj`, `sprites/*.png` | 룰렛을 쓰는 웨이브 준비 화면. 고정 합계 숫자, 이동하는 썸, 숫자·주문 릴, 레버, 웨이브 시작 UI와 전투 중 유지되는 획득 카드 패널 |
+| [스테이지 획득 재화 HUD](v1/stage-reward-hud/README.md) · `tilemap/stage-reward-hud.tmj`, `sprites/{gold,gem,panel}.png` | 전투 왼쪽 상단 (6, 8)의 골드·젬 획득량. 바닥에 착지한 재화가 해당 아이콘에 도착할 때 수치를 갱신한다. [배치와 표시 타이밍](v1/stage-reward-hud/manifest.json) |
+| 스테이지 획득 재화 HUD · `effects/{gold,gem}-effects.png`, `tilemap/reward-effects.tmj` | 골드와 젬이 드롭 생성점에 나타날 때, 착지 후 HUD로 움직이기 시작할 때, HUD 아이콘에 닿을 때 사용하는 1회 재생 이펙트. 행마다 24×24px 셀 5개를 40ms씩 표시한다. |
 
 ## 검토 이미지와 제작 자료
 

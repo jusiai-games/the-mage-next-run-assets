@@ -1,0 +1,14 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "margin": 0,
+  "spacing": 0,
+  "name": "stage-reward-panel",
+  "tilewidth": 8,
+  "tileheight": 8,
+  "tilecount": 20,
+  "columns": 4,
+  "image": "panel-tiles.png",
+  "imagewidth": 32,
+  "imageheight": 40
+}

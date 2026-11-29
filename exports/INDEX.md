@@ -25,6 +25,7 @@
 | [결과와 웨이브 알림](v1/wave-notices/README.md) | 결과 요약형과 버프·패널티 픽셀 소거형 |
 | [웨이브 클리어 두루마리](v1/wave-notices/wave-clear/README.md) | 8×8px Tiled 맵과 160×56px 투명 스프라이트 46프레임. 2.30초 1회 재생 |
 | [웨이브 진행줄](v1/wave-notices/wave-progress/README.md) | 160×48px Tiled 상단 오버레이, 일반 룬과 보스 표식 각 3상태, 런타임 문구 배치 |
+| [스테이지 획득 재화 HUD](v1/stage-reward-hud/README.md) | 골드·젬 각 16×16px, 패널 32×33px, 왼쪽 상단 오버레이와 드롭·습득·도착 이펙트 6종. 이펙트당 24×24px 셀 5장, 200ms |
 | [웨이브 효과 룬 슬롯](v1/wave-notices/rune-slot/README.md) | 8×8px UI 타일, 추첨·버프·패널티 상태, 초원 효과 클래스 14개의 24×24px 아이콘 |
 | [웨이브 목표 버스트 발판](v1/wave-notices/burst-platform/README.md) | 8×8px Tiled 조립 맵, 칩 썸 3상태, 발판 5프레임과 일치·초과 이펙트 |
 | [앤티크 룰렛 외장](v1/hit-roulette/antique-cabinet/README.md) | 다리 없는 목재 룰렛 외장 130×85px, Unity 배치 데이터 |

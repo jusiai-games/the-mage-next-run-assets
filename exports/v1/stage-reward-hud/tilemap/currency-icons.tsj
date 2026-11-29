@@ -1,0 +1,26 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "margin": 0,
+  "spacing": 0,
+  "name": "stage-reward-icons",
+  "tilewidth": 16,
+  "tileheight": 16,
+  "tilecount": 2,
+  "columns": 0,
+  "objectalignment": "topleft",
+  "tiles": [
+    {
+      "id": 0,
+      "image": "../sprites/gold.png",
+      "imagewidth": 16,
+      "imageheight": 16
+    },
+    {
+      "id": 1,
+      "image": "../sprites/gem.png",
+      "imagewidth": 16,
+      "imageheight": 16
+    }
+  ]
+}
