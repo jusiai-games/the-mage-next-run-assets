@@ -28,32 +28,84 @@
       "timing": {
         "castStartOffsetMs": 100,
         "hitOffsetMs": 160,
-        "hitRadiusPx": 48,
-        "projectedRingDepthAtHitPx": 15,
-        "layer": "groundBelowActors",
-        "status": "chill"
+        "layer": "layered",
+        "status": "chill",
+        "hitEllipseRadiusPx": [
+          48,
+          20
+        ],
+        "hitRule": "(dx/48)^2 + (dy/20)^2 <= 1, caster feet to enemy feet in screen px",
+        "additionalVerticalScale": 1
       },
       "clips": {
-        "nova": {
-          "file": "effects/frost-nova-nova.png",
+        "ground": {
+          "file": "effects/frost-nova-ground.png",
           "cell": [
             112,
-            52
+            66
           ],
           "pivotTopLeftPx": [
             56,
-            30
+            39
           ],
           "pivotUnity": [
             0.5,
-            0.42307692307692313
+            0.40909090909090906
           ],
-          "frames": 12,
-          "columns": 12,
+          "frames": 14,
+          "columns": 14,
           "loop": false,
-          "durationMs": 480,
+          "durationMs": 560,
           "lastFrameTransparent": true,
-          "anchor": "casterFeet"
+          "anchor": "casterFeet",
+          "layer": "groundBelowActors",
+          "sortRelativeToCaster": "below"
+        },
+        "rear": {
+          "file": "effects/frost-nova-rear.png",
+          "cell": [
+            112,
+            66
+          ],
+          "pivotTopLeftPx": [
+            56,
+            39
+          ],
+          "pivotUnity": [
+            0.5,
+            0.40909090909090906
+          ],
+          "frames": 14,
+          "columns": 14,
+          "loop": false,
+          "durationMs": 560,
+          "lastFrameTransparent": true,
+          "anchor": "casterFeet",
+          "layer": "actors",
+          "sortRelativeToCaster": "behind"
+        },
+        "front": {
+          "file": "effects/frost-nova-front.png",
+          "cell": [
+            112,
+            66
+          ],
+          "pivotTopLeftPx": [
+            56,
+            39
+          ],
+          "pivotUnity": [
+            0.5,
+            0.40909090909090906
+          ],
+          "frames": 14,
+          "columns": 14,
+          "loop": false,
+          "durationMs": 560,
+          "lastFrameTransparent": true,
+          "anchor": "casterFeet",
+          "layer": "actors",
+          "sortRelativeToCaster": "inFront"
         }
       }
     },
