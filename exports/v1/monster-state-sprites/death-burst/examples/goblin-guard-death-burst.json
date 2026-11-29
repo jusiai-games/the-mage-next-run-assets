@@ -1,0 +1,25 @@
+{
+  "sheet": "goblin-guard-death-burst.png",
+  "cell": [
+    76,
+    76
+  ],
+  "columns": 8,
+  "rows": 2,
+  "pivotTopLeftPx": [
+    38,
+    50
+  ],
+  "pivotUnity": [
+    0.5,
+    0.3421052631578947
+  ],
+  "pixelsPerUnit": 32,
+  "filter": "Point",
+  "frameMs": 30,
+  "frameCount": 12,
+  "frameOrder": "row-major",
+  "loop": false,
+  "flashMs": 90,
+  "durationMs": 360
+}

@@ -27,6 +27,7 @@
     "hide_body": true,
     "hide_shadow": true
   },
+  "death_effect": "death-burst/manifest.json",
   "shadow": {
     "file": "enemy-shadow.png",
     "slicing": "enemy-shadow.sprite.json",

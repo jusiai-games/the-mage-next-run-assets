@@ -1,0 +1,25 @@
+{
+  "sheet": "goblin-elder-death-burst.png",
+  "cell": [
+    142,
+    142
+  ],
+  "columns": 8,
+  "rows": 2,
+  "pivotTopLeftPx": [
+    71,
+    95
+  ],
+  "pivotUnity": [
+    0.5,
+    0.33098591549295775
+  ],
+  "pixelsPerUnit": 32,
+  "filter": "Point",
+  "frameMs": 30,
+  "frameCount": 16,
+  "frameOrder": "row-major",
+  "loop": false,
+  "flashMs": 120,
+  "durationMs": 480
+}

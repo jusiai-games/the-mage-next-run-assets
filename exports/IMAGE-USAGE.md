@@ -13,6 +13,7 @@
 | [wizard-title-hero](v1/wizard-title-hero/README.md) · `idle/`, `walk/`, `cast/`, `fall/` PNG | 채택된 마법사의 제작 시트와 비교판. 게임 적용에는 위 wizard 패키지 사용 |
 | [야생 동물 몬스터](v1/monster-state-sprites/wildlife/README.md) · 멧돼지·늑대·여우의 상태별 PNG | 초원 일반 몬스터 3종의 대기·전진·돌진·공격·피격·사망. 32×32px 셀, 발 피벗 (16, 28). [매니페스트](v1/monster-state-sprites/animation.json)에 상태별 시트와 분할·재생 정보, 공격 접점을 연결한다. |
 | [meadow-slime](v1/meadow-slime/README.md) · `advance/`, `idle/`, `attack/`, `hurt/`, `death/` PNG, `meadow_slime_shadow.png` | 초원 슬라임의 다섯 상태와 발밑 그림자 |
+| [몬스터 공용 사망 이펙트](v1/monster-state-sprites/death-burst/README.md) · `death_burst.py`, `examples/` | 일반 몬스터와 보스의 사망 직전 실루엣을 흰색으로 한 번 표시한 뒤 픽셀 파편으로 흩어지게 한다. [재생 타이밍과 배치](v1/monster-state-sprites/death-burst/manifest.json) |
 | [monster-state-sprites](v1/monster-state-sprites/README.md) · 몬스터별 `*_advance.png`, `*_charge.png`, `*_attack.png`, `*_dead.png`, `*_idle.png`, `*_hurt.png` | 고블린 정찰병·방패병(32px)과 왕관 슬라임(64px)의 전진·돌진·공격·사망 및 대기·피격. [매니페스트](v1/monster-state-sprites/animation.json)에 피벗, 팔레트, 고블린 골격·접지 프레임과 방패병의 곤봉 타격점을 연결한다 |
 | [meadow-terrain](v1/meadow-terrain/meadow/layout.json) · `meadow/terrain.png`, `atlas/hood_staff_meadow.png`, `wizard-shadow.png` | 초원 지형 배치용 이미지, 해당 맵용 지형 타일 아틀라스, 마법사 발밑 그림자 |
 | [meadow-tilemap](v1/meadow-tilemap/README.md) · `game-title-*.png` | 타이틀의 원경·구름·전경 레이어 |

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "scope": "monsters",
+  "trigger": "death",
+  "source": "current_visible_sprite_alpha",
+  "placement": "preserve_world_position_pivot_flip_and_scale",
+  "oneShot": true,
+  "hideBodyAndShadowAtBurst": true,
+  "palette": ["#FFFFFF", "#FFF4D4", "#D1EDF0", "#A0C1BC", "#718783"],
+  "profiles": {
+    "normal": {"flashMs": 90, "burstMs": 270, "durationMs": 360},
+    "boss": {"flashMs": 120, "burstMs": 360, "durationMs": 480}
+  },
+  "generator": "death_burst.py",
+  "preview": "preview.gif",
+  "examples": {
+    "goblin-guard": {"profile": "normal", "slicing": "examples/goblin-guard-death-burst.json"},
+    "slime-crown": {"profile": "boss", "slicing": "examples/slime-crown-death-burst.json"},
+    "goblin-elder": {"profile": "boss", "slicing": "examples/goblin-elder-death-burst.json"}
+  }
+}

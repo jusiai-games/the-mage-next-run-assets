@@ -1,0 +1,25 @@
+{
+  "sheet": "slime-crown-death-burst.png",
+  "cell": [
+    146,
+    146
+  ],
+  "columns": 8,
+  "rows": 2,
+  "pivotTopLeftPx": [
+    73,
+    97
+  ],
+  "pivotUnity": [
+    0.5,
+    0.3356164383561644
+  ],
+  "pixelsPerUnit": 32,
+  "filter": "Point",
+  "frameMs": 30,
+  "frameCount": 16,
+  "frameOrder": "row-major",
+  "loop": false,
+  "flashMs": 120,
+  "durationMs": 480
+}
