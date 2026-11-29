@@ -92,6 +92,16 @@
     "visible_on": "stage-start",
     "hide_on": "battle-entry"
   },
+  "inventory_button": {
+    "file": "button-inventory.png",
+    "disabled_file": "button-inventory-disabled.png",
+    "size_px": [31, 25],
+    "top_left_px": [0, 163],
+    "anchor": "left",
+    "scroll_with_background": false,
+    "visible_on": "stage-start",
+    "hide_on": "battle-entry"
+  },
   "shop_button": {
     "file": "button-shop.png",
     "size_px": [
