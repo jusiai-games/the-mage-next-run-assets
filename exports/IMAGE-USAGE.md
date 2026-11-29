@@ -21,6 +21,7 @@
 | [챕터 1 홈 화면](v1/meadow-tilemap/chapter-01-home/README.md) · `background.png`, `button-game-start.png` | 마법사가 포함된 홈 배경과 투명 게임 시작 버튼 |
 | [meadow-tilemap/stages](v1/meadow-tilemap/stages/README.md) · `stage-{01,02,03}/stage-*.png`, `stage-start.tmj`, `terrain.tmj` | 스테이지 시작 화면의 산·언덕·지면, 빈 명판 전경과 화면·지형 맵 |
 | meadow-tilemap/stages · `button-battle-start.png`, `stage-*/stage-start-title.png` | 문구 없는 공통 전투 시작 버튼과 버튼을 분리한 빈 명판 전경 |
+| meadow-tilemap/stages · `stage-arrow-*.png` | 전투 시작 화면의 19×19px 이전·다음 스테이지 화살표. 스테이지 1에서는 왼쪽을 숨기고, 마지막 스테이지에서는 오른쪽 비활성 이미지를 표시한다. |
 | meadow-tilemap/stages · `button-shop.png` | 전투 시작 전 물약·스킬 스크롤 상점을 여는 31×25px 탭. 스테이지 1~3 화면의 오른쪽 가장자리 (129, 163)에 고정한다. |
 | meadow-tilemap · `tilemap/stage-slime-hop.png` | 스테이지 시작 화면 공통 슬라임 점프 |
 | meadow-tilemap · `meadow-ui-tiles.png`, `sprites/*-face.png`, `sprites/*-cooldown-edge.png`, `sprites/ready-rim.png`, `sprites/slot-frame.png` | 타일맵용 UI 시트, 주문별 슬롯 앞면·재사용 대기 테두리, 준비 상태 테두리, 슬롯 프레임 |
