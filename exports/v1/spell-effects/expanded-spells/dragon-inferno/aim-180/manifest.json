@@ -1,0 +1,646 @@
+{
+  "ppu": 32,
+  "frameMs": 40,
+  "shaftHeadHeightPx": 20,
+  "headFrameOrder": [
+    "closed",
+    "opening",
+    "breath",
+    "ember"
+  ],
+  "aimAngleLimitsScreenClockwiseDeg": [
+    -90,
+    90
+  ],
+  "poses": {
+    "-90": {
+      "mouthOffsetPx": [
+        0,
+        -8
+      ],
+      "flameLayer": "behindHead",
+      "head": {
+        "file": "head-up-90.png",
+        "cell": [
+          48,
+          42
+        ],
+        "pivotTopLeftPx": [
+          22,
+          21
+        ],
+        "frames": 4,
+        "lastFrameTransparent": false,
+        "columns": 4,
+        "pivotUnity": [
+          0.4583333333333333,
+          0.5
+        ]
+      },
+      "flame": {
+        "start": {
+          "file": "flame-up-90-start.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 4,
+          "lastFrameTransparent": false,
+          "columns": 4,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "stream": {
+          "file": "flame-up-90-stream.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 8,
+          "lastFrameTransparent": false,
+          "columns": 8,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "end": {
+          "file": "flame-up-90-end.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 6,
+          "lastFrameTransparent": true,
+          "columns": 6,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "-60": {
+      "mouthOffsetPx": [
+        7,
+        -8
+      ],
+      "flameLayer": "behindHead",
+      "head": {
+        "file": "head-up-60.png",
+        "cell": [
+          48,
+          42
+        ],
+        "pivotTopLeftPx": [
+          22,
+          21
+        ],
+        "frames": 4,
+        "lastFrameTransparent": false,
+        "columns": 4,
+        "pivotUnity": [
+          0.4583333333333333,
+          0.5
+        ]
+      },
+      "flame": {
+        "start": {
+          "file": "flame-up-60-start.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 4,
+          "lastFrameTransparent": false,
+          "columns": 4,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "stream": {
+          "file": "flame-up-60-stream.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 8,
+          "lastFrameTransparent": false,
+          "columns": 8,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "end": {
+          "file": "flame-up-60-end.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 6,
+          "lastFrameTransparent": true,
+          "columns": 6,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "-31": {
+      "mouthOffsetPx": [
+        9,
+        -5
+      ],
+      "flameLayer": "behindHead",
+      "head": {
+        "file": "head-up-31.png",
+        "cell": [
+          48,
+          42
+        ],
+        "pivotTopLeftPx": [
+          22,
+          21
+        ],
+        "frames": 4,
+        "lastFrameTransparent": false,
+        "columns": 4,
+        "pivotUnity": [
+          0.4583333333333333,
+          0.5
+        ]
+      },
+      "flame": {
+        "start": {
+          "file": "flame-up-31-start.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 4,
+          "lastFrameTransparent": false,
+          "columns": 4,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "stream": {
+          "file": "flame-up-31-stream.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 8,
+          "lastFrameTransparent": false,
+          "columns": 8,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "end": {
+          "file": "flame-up-31-end.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 6,
+          "lastFrameTransparent": true,
+          "columns": 6,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "0": {
+      "mouthOffsetPx": [
+        12,
+        1
+      ],
+      "flameLayer": "overHead",
+      "head": {
+        "file": "head-right.png",
+        "cell": [
+          48,
+          42
+        ],
+        "pivotTopLeftPx": [
+          22,
+          21
+        ],
+        "frames": 4,
+        "lastFrameTransparent": false,
+        "columns": 4,
+        "pivotUnity": [
+          0.4583333333333333,
+          0.5
+        ]
+      },
+      "flame": {
+        "start": {
+          "file": "flame-right-start.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 4,
+          "lastFrameTransparent": false,
+          "columns": 4,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "stream": {
+          "file": "flame-right-stream.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 8,
+          "lastFrameTransparent": false,
+          "columns": 8,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "end": {
+          "file": "flame-right-end.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 6,
+          "lastFrameTransparent": true,
+          "columns": 6,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "31": {
+      "mouthOffsetPx": [
+        10,
+        7
+      ],
+      "flameLayer": "overHead",
+      "head": {
+        "file": "head-down-31.png",
+        "cell": [
+          48,
+          42
+        ],
+        "pivotTopLeftPx": [
+          22,
+          21
+        ],
+        "frames": 4,
+        "lastFrameTransparent": false,
+        "columns": 4,
+        "pivotUnity": [
+          0.4583333333333333,
+          0.5
+        ]
+      },
+      "flame": {
+        "start": {
+          "file": "flame-down-31-start.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 4,
+          "lastFrameTransparent": false,
+          "columns": 4,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "stream": {
+          "file": "flame-down-31-stream.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 8,
+          "lastFrameTransparent": false,
+          "columns": 8,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "end": {
+          "file": "flame-down-31-end.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 6,
+          "lastFrameTransparent": true,
+          "columns": 6,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "60": {
+      "mouthOffsetPx": [
+        7,
+        9
+      ],
+      "flameLayer": "overHead",
+      "head": {
+        "file": "head-down-60.png",
+        "cell": [
+          48,
+          42
+        ],
+        "pivotTopLeftPx": [
+          22,
+          21
+        ],
+        "frames": 4,
+        "lastFrameTransparent": false,
+        "columns": 4,
+        "pivotUnity": [
+          0.4583333333333333,
+          0.5
+        ]
+      },
+      "flame": {
+        "start": {
+          "file": "flame-down-60-start.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 4,
+          "lastFrameTransparent": false,
+          "columns": 4,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "stream": {
+          "file": "flame-down-60-stream.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 8,
+          "lastFrameTransparent": false,
+          "columns": 8,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "end": {
+          "file": "flame-down-60-end.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 6,
+          "lastFrameTransparent": true,
+          "columns": 6,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    },
+    "90": {
+      "mouthOffsetPx": [
+        0,
+        6
+      ],
+      "flameLayer": "overHead",
+      "head": {
+        "file": "head-down-90.png",
+        "cell": [
+          48,
+          42
+        ],
+        "pivotTopLeftPx": [
+          22,
+          21
+        ],
+        "frames": 4,
+        "lastFrameTransparent": false,
+        "columns": 4,
+        "pivotUnity": [
+          0.4583333333333333,
+          0.5
+        ]
+      },
+      "flame": {
+        "start": {
+          "file": "flame-down-90-start.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 4,
+          "lastFrameTransparent": false,
+          "columns": 4,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "stream": {
+          "file": "flame-down-90-stream.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 8,
+          "lastFrameTransparent": false,
+          "columns": 8,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        },
+        "end": {
+          "file": "flame-down-90-end.png",
+          "cell": [
+            160,
+            160
+          ],
+          "pivotTopLeftPx": [
+            80,
+            80
+          ],
+          "frames": 6,
+          "lastFrameTransparent": true,
+          "columns": 6,
+          "pivotUnity": [
+            0.5,
+            0.5
+          ]
+        }
+      }
+    }
+  },
+  "status": "approved",
+  "design": "ironJaw",
+  "filterMode": "Point",
+  "preview": "preview.gif",
+  "headSelection": "nearestPose",
+  "flameDirection": "targetAngle",
+  "flameSource": {
+    "start": {
+      "file": "../dragon-inferno-right-start.png",
+      "cell": [
+        84,
+        86
+      ],
+      "pivotTopLeftPx": [
+        10,
+        43
+      ],
+      "frames": 4,
+      "lastFrameTransparent": false,
+      "pivotUnity": [
+        0.11904761904761904,
+        0.5
+      ],
+      "columns": 4
+    },
+    "stream": {
+      "file": "../dragon-inferno-right-stream.png",
+      "cell": [
+        84,
+        86
+      ],
+      "pivotTopLeftPx": [
+        10,
+        43
+      ],
+      "frames": 8,
+      "lastFrameTransparent": false,
+      "pivotUnity": [
+        0.11904761904761904,
+        0.5
+      ],
+      "columns": 8
+    },
+    "end": {
+      "file": "../dragon-inferno-right-end.png",
+      "cell": [
+        84,
+        86
+      ],
+      "pivotTopLeftPx": [
+        10,
+        43
+      ],
+      "frames": 6,
+      "lastFrameTransparent": true,
+      "pivotUnity": [
+        0.11904761904761904,
+        0.5
+      ],
+      "columns": 6
+    }
+  }
+}

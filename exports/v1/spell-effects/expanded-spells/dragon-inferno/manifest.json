@@ -46,6 +46,7 @@
     ],
     "columns": 6
   },
+  "aimManifest": "aim-180/manifest.json",
   "headFrameOrder": [
     "closed",
     "opening",
