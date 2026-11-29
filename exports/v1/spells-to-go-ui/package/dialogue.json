@@ -1,0 +1,38 @@
+{
+  "origin": "top-left",
+  "viewport_px": [160, 352],
+  "frame": {
+    "sprite": "Assets/SpellsToGo/UI/Sprites/dialogue.png",
+    "source_size_px": [36, 36],
+    "border_px": [12, 12, 12, 12],
+    "position_px": [8, 165],
+    "display_size_px": [144, 57]
+  },
+  "nameplate": {
+    "sprite": "Assets/SpellsToGo/UI/Sprites/speaker-scroll.png",
+    "source_size_px": [36, 36],
+    "border_px": [12, 12, 12, 12],
+    "position_px": [33, 142],
+    "display_size_px": [76, 34],
+    "text_center_px": [71, 158],
+    "font_px": 12,
+    "text_color": "#4F3333"
+  },
+  "body": {
+    "text_area_px": [21, 179, 116, 28],
+    "font_px": 11,
+    "line_step_px": 15,
+    "text_color": "#4F3333"
+  },
+  "continue_indicator": {
+    "sprite": "Assets/SpellsToGo/UI/Sprites/dialogue-next.png",
+    "position_px": [132, 208],
+    "size_px": [7, 5],
+    "show_when": "current dialogue text has finished revealing",
+    "hide_when": ["the next dialogue text begins revealing", "the dialogue closes"]
+  },
+  "visibility": {
+    "show_when": "dialogue opens",
+    "hide_when": "dialogue closes"
+  }
+}

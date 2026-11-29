@@ -10,7 +10,6 @@ from PIL import Image, ImageColor, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
 GAME = HERE.parents[2]
-PROTOTYPES = GAME / "prototypes"
 PACK = HERE / "package"
 SPRITES = PACK / "Assets/SpellsToGo/UI/Sprites"
 TILE = 12
@@ -25,11 +24,14 @@ PARCHMENT = "#F8CFAB"
 SLATE = "#505276"
 STONE = "#393B5B"
 LICHEN = "#D3DAA5"
+CREAM = "#FFDBAD"
+SCROLL_EDGE = "#F1B087"
+SCROLL_SHADOW = "#906047"
+WHITE = "#F0FCFF"
 
 # Top highlight, rim, inset rule and field.
 FRAMES = {
     "panel": (COPPER, BRONZE, BRONZE, WOOD),
-    "dialogue": (COPPER, BRONZE, COPPER, PARCHMENT),
     "nameplate": (COPPER, BRONZE, STONE, NAVY),
     "button-normal": (COPPER, WOOD, WOOD, BRONZE),
     "button-highlighted": (PARCHMENT, GOLD, WOOD, BRONZE),
@@ -114,6 +116,49 @@ def frame(colors, *, corner_stones):
     return image
 
 
+def chamfer(draw, box, cut, color):
+    x0, y0, x1, y1 = box
+    draw.polygon([
+        (x0 + cut, y0), (x1 - cut, y0), (x1, y0 + cut),
+        (x1, y1 - cut), (x1 - cut, y1), (x0 + cut, y1),
+        (x0, y1 - cut), (x0, y0 + cut),
+    ], fill=color)
+
+
+def dialogue_frame():
+    image = Image.new("RGBA", (36, 36))
+    draw = ImageDraw.Draw(image)
+    chamfer(draw, (0, 0, 35, 35), 5, INK)
+    chamfer(draw, (1, 1, 34, 33), 5, WOOD)
+    draw.line((7, 1, 28, 1), fill=BRONZE)
+    draw.line((9, 2, 26, 2), fill=COPPER)
+    draw.line((1, 8, 1, 26), fill=BRONZE)
+    draw.line((7, 32, 28, 32), fill=BRONZE)
+    chamfer(draw, (3, 3, 32, 31), 4, BRONZE)
+    chamfer(draw, (4, 4, 31, 30), 3, COPPER)
+    chamfer(draw, (5, 5, 30, 29), 3, PARCHMENT)
+    for right, bottom in ((False, False), (True, False), (False, True), (True, True)):
+        x, y = (30 if right else 5), (29 if bottom else 5)
+        draw.polygon([(x-2, y-3), (x+1, y-3), (x+3, y-1),
+                      (x+3, y+1), (x+1, y+3), (x-1, y+3),
+                      (x-3, y+1), (x-3, y-1)], fill=INK)
+        draw.polygon([(x-1, y-2), (x+1, y-2), (x+2, y-1),
+                      (x+2, y+1), (x, y+2), (x-2, y)], fill=STONE)
+        draw.line((x-1, y-1, x+1, y-1), fill=SLATE)
+        draw.point((x-1, y-1), fill=LICHEN if not bottom else COPPER)
+        draw.point((x+1, y+1), fill=BRONZE)
+    return image
+
+
+def dialogue_next():
+    image = Image.new("RGBA", (7, 5))
+    draw = ImageDraw.Draw(image)
+    draw.polygon([(0, 0), (6, 0), (6, 1), (3, 4), (0, 1)], fill=WOOD)
+    draw.line((2, 1, 4, 1), fill=GOLD)
+    draw.point((3, 2), fill=GOLD)
+    return image
+
+
 def dialogue_tail():
     image = Image.new("RGBA", (24, 12))
     draw = ImageDraw.Draw(image)
@@ -126,37 +171,22 @@ def dialogue_tail():
 def speaker_scroll():
     image = Image.new("RGBA", (36, 36))
     draw = ImageDraw.Draw(image)
-    # The reverse side is drawn first so the visible paper overlaps the rolls.
-    draw.polygon([(3, 9), (3, 6), (5, 3), (8, 3), (11, 5), (11, 9),
-                  (8, 13), (5, 13), (3, 11)], fill=BRONZE)
-    draw.polygon([(4, 7), (6, 4), (8, 4), (10, 6), (10, 8),
-                  (7, 10), (4, 11)], fill=COPPER)
-    draw.line([(5, 8), (6, 6), (8, 6), (9, 7)], fill=WOOD)
-    draw.line([(5, 5), (6, 4), (8, 4)], fill=PARCHMENT)
-
-    draw.polygon([(26, 24), (31, 23), (34, 25), (34, 30), (32, 33),
-                  (27, 33), (25, 31), (25, 27)], fill=BRONZE)
-    draw.polygon([(28, 26), (33, 25), (33, 29), (31, 32), (28, 32),
-                  (26, 30)], fill=COPPER)
-    draw.line([(27, 30), (29, 29), (32, 29), (32, 30), (30, 31),
-               (28, 31)], fill=WOOD)
-    draw.line([(28, 32), (31, 32), (33, 30)], fill=PARCHMENT)
-
-    # The straight front strip turns across the ends without a raised frame.
-    draw.polygon([(4, 10), (8, 8), (30, 8), (32, 10), (33, 24),
-                  (31, 27), (27, 28), (8, 28), (6, 26)], fill=PARCHMENT)
-    draw.polygon([(4, 10), (6, 9), (6, 14), (7, 23), (9, 27),
-                  (7, 27), (6, 26)], fill=COPPER)
-    draw.polygon([(30, 8), (32, 10), (33, 24), (31, 27),
-                  (28, 27), (30, 24), (31, 19), (31, 12)], fill=COPPER)
-    draw.line([(4, 10), (8, 8), (30, 8), (32, 10)], fill=COPPER)
-    draw.line([(6, 26), (8, 28), (27, 28), (31, 27), (33, 24)], fill=BRONZE)
-    draw.line([(4, 10), (5, 13), (6, 23), (6, 26)], fill=COPPER)
-    draw.line([(32, 11), (32, 20), (33, 24)], fill=COPPER)
-
-    strip = image.crop((TILE, 0, TILE * 2, image.height))
-    if strip.crop((0, 0, 1, image.height)).resize(strip.size, NEAREST).tobytes() != strip.tobytes():
-        raise ValueError("The scroll centre must stay straight while stretched")
+    draw.polygon([(2, 7), (5, 3), (11, 3), (14, 7), (28, 7), (33, 10),
+               (34, 26), (34, 30), (32, 33), (27, 33), (24, 30), (7, 30),
+               (4, 28), (4, 15), (2, 12)], fill=WOOD)
+    draw.polygon([(3, 8), (6, 4), (10, 4), (12, 6), (10, 10), (5, 12), (3, 11)],
+              fill=SCROLL_SHADOW)
+    draw.line([(4, 8), (7, 5), (10, 5)], fill=COPPER)
+    draw.polygon([(5, 10), (9, 7), (28, 7), (32, 10), (33, 28), (29, 31),
+               (25, 30), (8, 30), (5, 27)], fill=SCROLL_EDGE)
+    draw.polygon([(7, 11), (10, 8), (27, 8), (30, 11), (31, 26), (27, 28),
+               (9, 28), (7, 26)], fill=CREAM)
+    draw.line([(8, 11), (10, 9), (27, 9), (29, 11)], fill=WHITE)
+    draw.line([(7, 26), (9, 28), (25, 28)], fill=SCROLL_SHADOW)
+    draw.polygon([(27, 28), (30, 26), (33, 26), (33, 30), (31, 32), (28, 32)],
+              fill=SCROLL_SHADOW)
+    draw.line([(28, 30), (30, 28), (32, 28)], fill=PARCHMENT)
+    draw.point((31, 30), fill=WOOD)
     return image
 
 
@@ -220,9 +250,9 @@ def preview(sprites, ornaments):
     def label(x, y, value, font=body, fill=cream):
         draw.text((x, y), value, font=font, fill=fill)
 
-    meadow = PROTOTYPES / "meadow-visual/assets/title-meadow.png"
+    meadow = GAME / "exports/v1/meadow-wave-mobile/detailed/stage-01/mountains.png"
     with Image.open(meadow) as background:
-        backdrop = background.convert("RGB").crop((0, 35, 320, 156)).resize((960, 363), NEAREST)
+        backdrop = background.convert("RGB").crop((0, 10, 160, 71)).resize((960, 366), NEAREST)
     image.paste(Image.blend(backdrop, Image.new("RGB", backdrop.size, INK), 0.56), (12, 101))
     label(38, 26, "주문 넣고 갑니다", heading)
     label(39, 71, "Unity UI · 12×12px 타일 · 9슬라이스", small, LICHEN)
@@ -231,8 +261,8 @@ def preview(sprites, ornaments):
     place(sliced(sprites["panel"], 144, 76), 38, 158)
     place(ornaments["panel-crest"], 200, 143)
     place(sliced(sprites["dialogue"], 144, 76), 514, 158)
-    place(sliced(sprites["speaker-scroll"], 84, 28), 536, 125)
-    draw.text((662, 168), "초원 마법 상인", font=body, fill=WOOD, anchor="mm")
+    place(sliced(sprites["speaker-scroll"], 76, 34), 536, 112)
+    draw.text((650, 160), "초원 마법 상인", font=body, fill=WOOD, anchor="mm")
     label(71, 196, "보유 주문", body)
     draw.line((72, 232, 433, 232), fill=BRONZE, width=2)
     for index, (spell, name) in enumerate((("fire-bolt", "파이어 볼트"), ("charged-bolt", "차지드 볼트"), ("magic-bolt", "매직 볼트"))):
@@ -267,11 +297,15 @@ def build():
     reference.mkdir(exist_ok=True)
     palette = set(json.loads((GAME / "palettes/project.json").read_text(encoding="utf-8")))
     allowed = {ImageColor.getrgb(color) for color in palette}
-    sprites = {name: frame(colors, corner_stones=name == "panel")
-               for name, colors in FRAMES.items()}
-    sprites["speaker-scroll"] = speaker_scroll()
-    for width in (48, 84, 101):
-        sliced(sprites["speaker-scroll"], width, 28)
+    allowed.update(ImageColor.getrgb(color) for color in (CREAM, SCROLL_EDGE, SCROLL_SHADOW))
+    sprites = {
+        "panel": frame(FRAMES["panel"], corner_stones=True),
+        "dialogue": dialogue_frame(),
+        **{name: frame(colors, corner_stones=False) for name, colors in FRAMES.items() if name != "panel"},
+        "speaker-scroll": speaker_scroll(),
+    }
+    for width in (48, 76, 112):
+        sliced(sprites["speaker-scroll"], width, 34)
     ornaments = {"dialogue-tail": dialogue_tail(), "spell-clasp": spell_clasp(),
                  "panel-crest": panel_crest()}
     atlas = Image.new("RGBA", (TILE * 12, TILE * 9))
@@ -294,6 +328,11 @@ def build():
         cell = mapping[name]
         x, y = cell["col"] * TILE, cell["row"] * TILE
         assert atlas.crop((x, y, x + sprite.width, y + sprite.height)).tobytes() == sprite.tobytes()
+    next_marker = dialogue_next()
+    assert next_marker.size == (7, 5)
+    assert {pixel[3] for pixel in next_marker.get_flattened_data()} == {0, 255}
+    assert {pixel[:3] for pixel in next_marker.get_flattened_data() if pixel[3]} <= allowed
+    save_sprite("dialogue-next", next_marker, 0)
     atlas.save(reference / "ui-tiles-12px.png", optimize=True)
     (reference / "ui-tiles-12px.json").write_text(
         json.dumps({"tileSize": TILE, "origin": "top-left", "sprites": mapping}, indent=2) + "\n",
@@ -302,12 +341,15 @@ def build():
     preview(sprites, ornaments).save(HERE / "spells-to-go-ui-preview.png", optimize=True)
     archive = HERE / "spells-to-go-unity-ui.zip"
     with ZipFile(archive, "w", ZIP_DEFLATED) as output:
-        paths = [SPRITES / f"{name}.png" for name in (*mapping, "player-power-icon", "wave-power-icon")]
+        paths = [SPRITES / f"{name}.png" for name in (*mapping, "dialogue-next", "player-power-icon", "wave-power-icon")]
         paths += [path.with_suffix(".png.meta") for path in paths]
         paths += [reference / f"ui-tiles-12px.{ext}" for ext in ("png", "json")]
         for path in sorted(paths):
             output.write(path, path.relative_to(PACK).as_posix())
-        for name in ("README.md", "spells-to-go-ui-preview.png"):
+        readme = (HERE / "README.md").read_text(encoding="utf-8")
+        output.writestr("README.md", readme.replace("(package/", "("))
+        output.write(PACK / "dialogue.json", "dialogue.json")
+        for name in ("dialogue-preview.png", "spells-to-go-ui-preview.png"):
             output.write(HERE / name, name)
     with ZipFile(archive) as output:
         assert output.testzip() is None

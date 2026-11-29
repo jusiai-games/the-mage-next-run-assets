@@ -39,7 +39,8 @@
 | [spells-to-go-ui](v1/spells-to-go-ui/README.md) · `button-{normal,highlighted,pressed,disabled}.png` | 기본·강조/선택·눌림·비활성 버튼 상태 |
 | spells-to-go-ui · `player-power-icon.png`, `wave-power-icon.png` | 작전과 전투의 상단 화력 표시. 내 화력에는 교차검, 웨이브 필요 화력에는 해골과 교차검을 숫자 왼쪽에 배치한다. 두 아이콘과 `shield-icon.png`는 24×24px 캔버스의 같은 22×22px 영역을 채운다. |
 | spells-to-go-ui · `NoticeParchment.png` | 웨이브 예고, 선택 안내, 희생 확인, 스테이지 결과 등 공용 알림의 나무틀 양피지 |
-| spells-to-go-ui · `panel.png`, `dialogue.png`, `dialogue-tail.png`, `speaker-scroll.png`, `nameplate.png` | 인벤토리·보상용 패널, 캐릭터 대화 본체와 꼬리, 화자 이름용 양피지, 남색 보조 이름판 |
+| spells-to-go-ui · `dialogue.png`, `speaker-scroll.png`, `dialogue-next.png` | 캐릭터 대화의 나무틀 양피지 본체와 높이 34px 화자 이름표. 대사 표시가 끝나면 본체 오른쪽 아래에 다음 표시를 켠다. [배치와 표시 시점](v1/spells-to-go-ui/package/dialogue.json) |
+| spells-to-go-ui · `panel.png`, `dialogue-tail.png`, `nameplate.png` | 인벤토리·보상용 패널, 말풍선 형태로 배치할 때 붙이는 대화 꼬리, 남색 보조 이름판 |
 | spells-to-go-ui · `spell-clasp.png`, `panel-crest.png` | 이름판의 주문 문양과 패널 상단 장식 |
 | spells-to-go-ui · `inventory-slot-*.png`, `inventory-{potion,rune,scroll}.png` | 인벤토리 기본·선택·잠금 슬롯과 그 위에 놓는 아이템 아이콘 |
 | spells-to-go-ui · `shield-icon.png` | 방어 관련 표시의 숫자나 라벨 왼쪽에 놓는 24×24px 파란 방패 단독 아이콘. 화력 아이콘과 같은 22×22px 영역을 채운다. |
