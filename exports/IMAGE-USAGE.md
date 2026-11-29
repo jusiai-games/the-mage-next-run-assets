@@ -53,6 +53,7 @@
 | wood-spell-cards · `number-change/scan-{mask,overlay}.png` | 희생 후 다른 카드의 이전 숫자만 스캔해 지우는 마스크와 불티 |
 | [health-bars](v1/health-bars/README.md) · `hp-frame.png`, `hp-{fill,chip}.png`, `wizard-fill.png`, `shield-{fill,chip}.png` | 머리 위 24×6px 공용 프레임. 적색 몬스터 체력, 청록색 마법사 체력, 마법사 체력바 2px 위에 표시하는 연보라색 매직 실드 흡수량 |
 | [health-bars/damage-numbers](v1/health-bars/damage-numbers/README.md) · `manifest.json` | 마법사 피격 시 게임 UI가 0~9와 마이너스 기호를 조합한다. 코랄색 피해량은 머리 위에서 600ms 동안 위로 떠오른다. |
+| [health-bars/boss-health-bar](v1/health-bars/boss-health-bar/README.md) · `tilemap/boss-health-bar.tmj`, `sprites/boss-hp-*.png` | 보스 전투 상단의 136×32px 체력바. 여백을 둔 빈 이름판, 붉은 체력과 금빛 피격 잔상을 사용한다. |
 | [wave-notices](v1/wave-notices/README.md) · `{victory,defeat}-rule.png` | 결과 요약형 결과창에서 승리/패배에 맞춰 쓰는 장식선 |
 | wave-notices · `{buff,penalty}-card.png`, `erase-mask.png`, `{buff,penalty}-erase.png` | 웨이브 효과 알림 카드와 퇴장용 픽셀 소거 마스크·파티클 |
 | [wave-notices/wave-clear](v1/wave-notices/wave-clear/README.md) · `tilemap/wave-clear.tmj`, `sprites/wave-clear-scroll.png` | 웨이브 클리어 시 한 번 재생하는 빈 양피지 두루마리. Unity용 투명 시트와 런타임 문구 좌표·타이밍 |

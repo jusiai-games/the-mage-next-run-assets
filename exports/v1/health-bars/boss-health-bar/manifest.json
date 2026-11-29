@@ -1,0 +1,86 @@
+{
+  "viewportPx": [
+    160,
+    352
+  ],
+  "origin": "top-left",
+  "role": "bossBattleHud",
+  "barOriginPx": [
+    12,
+    45
+  ],
+  "barSizePx": [
+    136,
+    32
+  ],
+  "fillRectLocalPx": [
+    10,
+    22,
+    116,
+    6
+  ],
+  "files": {
+    "frame": "sprites/boss-hp-frame.png",
+    "fill": "sprites/boss-hp-fill.png",
+    "chip": "sprites/boss-hp-chip.png"
+  },
+  "drawOrder": [
+    "frame",
+    "chip",
+    "fill"
+  ],
+  "fillDirection": "left-to-right",
+  "nonZeroMinFillPx": 1,
+  "timing": {
+    "showOnBossBattleStart": true,
+    "showAtFullHealth": true,
+    "hpUpdateMs": 0,
+    "chipHoldMs": 350,
+    "chipDrainMs": 250,
+    "hideAfterDeathMs": 0
+  },
+  "pixelsPerUnit": 32,
+  "filter": "Point",
+  "mesh": "FullRect",
+  "compression": "None",
+  "mipmaps": false,
+  "interactive": false,
+  "version": 1,
+  "nameplate": {
+    "renderName": false,
+    "innerFaceRectLocalPx": [
+      33,
+      3,
+      70,
+      13
+    ],
+    "contentRectLocalPx": [
+      39,
+      5,
+      58,
+      9
+    ],
+    "paddingLeftTopRightBottomPx": [
+      6,
+      2,
+      6,
+      2
+    ]
+  },
+  "map": {
+    "file": "tilemap/boss-health-bar.tmj",
+    "tileset": "tilemap/boss-health-bar.tsj",
+    "sizePx": [
+      160,
+      80
+    ],
+    "tilePx": [
+      8,
+      8
+    ],
+    "originPx": [
+      0,
+      0
+    ]
+  }
+}

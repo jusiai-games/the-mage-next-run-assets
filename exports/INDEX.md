@@ -21,6 +21,7 @@
 | [Spells to Go UI](v1/spells-to-go-ui/README.md) | Unity 9슬라이스 버튼과 패널, 인벤토리 슬롯 상태와 아이템 아이콘 |
 | [나무 명판 주문 카드](v1/wood-spell-cards/README.md) | v1 초안. 기본 주문 삽화 5종, 빈 슬롯, 발동 테두리, 충전 게이지 |
 | [머리 위 체력바](v1/health-bars/README.md) | 24×6px A안 공용 프레임. 몬스터 체력, 마법사 체력, 매직 실드 흡수량 |
+| [보스 체력바](v1/health-bars/boss-health-bar/README.md) | 8×8px 타일로 조립한 전투 상단 HUD와 136×32px 빈 이름판 프레임, 체력 및 피격 잔상 |
 | [결과와 웨이브 알림](v1/wave-notices/README.md) | 결과 요약형과 버프·패널티 픽셀 소거형 |
 | [웨이브 클리어 두루마리](v1/wave-notices/wave-clear/README.md) | 8×8px Tiled 맵과 160×56px 투명 스프라이트 46프레임. 2.30초 1회 재생 |
 | [웨이브 진행줄](v1/wave-notices/wave-progress/README.md) | 160×48px Tiled 상단 오버레이, 일반 룬과 보스 표식 각 3상태, 런타임 문구 배치 |
