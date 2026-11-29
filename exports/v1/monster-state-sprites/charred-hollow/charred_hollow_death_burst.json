@@ -1,0 +1,25 @@
+{
+  "sheet": "charred_hollow_death_burst.png",
+  "cell": [
+    190,
+    158
+  ],
+  "columns": 8,
+  "rows": 2,
+  "pivotTopLeftPx": [
+    111,
+    103
+  ],
+  "pivotUnity": [
+    0.5842105263157895,
+    0.3481012658227848
+  ],
+  "pixelsPerUnit": 32,
+  "filter": "Point",
+  "frameMs": 30,
+  "frameCount": 16,
+  "frameOrder": "row-major",
+  "loop": false,
+  "flashMs": 120,
+  "durationMs": 480
+}

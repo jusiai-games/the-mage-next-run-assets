@@ -556,6 +556,185 @@
         }
       }
     },
+    "charred-hollow": {
+      "label": "검게 탄 빈 고목",
+      "frame_size": [
+        64,
+        64
+      ],
+      "pivot_top_left": [
+        32,
+        56
+      ],
+      "body_scale_baked": 2,
+      "shadow_display_scale": 2,
+      "palette": {
+        "outline_hex": "#29232A",
+        "allowed_hex": [
+          "#29232A",
+          "#2C2830",
+          "#393929",
+          "#3E293E",
+          "#403639",
+          "#4E2930",
+          "#514543",
+          "#565832",
+          "#57334F",
+          "#63514D",
+          "#6C713E",
+          "#76496E",
+          "#80665A",
+          "#838B4C",
+          "#923B3D",
+          "#935E85",
+          "#9D4C48",
+          "#B27A9C",
+          "#B34D49",
+          "#BB9370",
+          "#CC6054",
+          "#CF6F5D",
+          "#D2AA81",
+          "#E99A79"
+        ]
+      },
+      "skeleton": "charred-hollow/skeleton-poses.json",
+      "state_flow": "charred-hollow/state-flow.json",
+      "clips": {
+        "idle": {
+          "sheet": "charred-hollow/charred_hollow_idle.png",
+          "slicing": "charred-hollow/charred_hollow_idle.sprite.json",
+          "duration_ms": [
+            200,
+            120,
+            150,
+            120,
+            130
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "charred-hollow/charred_hollow_advance.png",
+          "slicing": "charred-hollow/charred_hollow_advance.sprite.json",
+          "duration_ms": [
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56,
+            56
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "charred-hollow/charred_hollow_charge.png",
+          "slicing": "charred-hollow/charred_hollow_charge.sprite.json",
+          "duration_ms": [
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        },
+        "attack": {
+          "sheet": "charred-hollow/charred_hollow_attack.png",
+          "slicing": "charred-hollow/charred_hollow_attack.sprite.json",
+          "duration_ms": [
+            40,
+            50,
+            200,
+            30,
+            40,
+            90,
+            70,
+            100,
+            60
+          ],
+          "loop": false,
+          "arm_extension": {
+            "sheet": "charred-hollow/charred_hollow_attack_arm_extension.png",
+            "slicing": "charred-hollow/charred_hollow_attack_arm_extension.json",
+            "cell": [
+              112,
+              80
+            ],
+            "columns": 8,
+            "frames": 9,
+            "pivot_top_left": [
+              72,
+              64
+            ],
+            "anchor": "current_body_world_pivot"
+          },
+          "interpolation": "hold",
+          "visual_impact": {
+            "zero_based_frame": 4,
+            "time_ms": 320
+          },
+          "attack_contact_from_pivot_px": [
+            -50,
+            -24
+          ],
+          "attack_contact_on_arm_px": [
+            22,
+            40
+          ]
+        },
+        "hurt": {
+          "sheet": "charred-hollow/charred_hollow_hurt.png",
+          "slicing": "charred-hollow/charred_hollow_hurt.sprite.json",
+          "duration_ms": [
+            40,
+            40,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "charred-hollow/charred_hollow_death_burst.png",
+          "slicing": "charred-hollow/charred_hollow_death_burst.json",
+          "duration_ms": [
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30
+          ],
+          "loop": false,
+          "kind": "death_burst_preview",
+          "runtime_effect": "death-burst/manifest.json",
+          "runtime_profile": "boss",
+          "flash_ms": 120
+        }
+      }
+    },
     "wolf-pack-boss": {
       "label": "잿갈기 우두머리",
       "frame_size": [

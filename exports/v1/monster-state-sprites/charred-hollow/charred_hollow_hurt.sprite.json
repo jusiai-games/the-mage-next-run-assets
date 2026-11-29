@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 320,
+  "height": 64,
+  "cell": 64,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "56a84607f90f15e024f271f8cf62f5c0c9c79a99dc32c48ef00144ab3a0edf2d",
+  "sprites": [
+    {
+      "name": "charred_hollow_hurt_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_hurt_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_hurt_02",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_hurt_03",
+      "x": 192,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_hurt_04",
+      "x": 256,
+      "y": 0
+    }
+  ]
+}

@@ -14,6 +14,7 @@
 | [마을과 길의 빈손 NPC](v1/town-npcs/README.md) · `sprites/*.png` | 아동부터 노년까지의 인간형 NPC 12종. 대기 1장과 제자리 걷기 6장, 32×32px 셀과 발 피벗 (16, 28). [프레임과 재생 시간](v1/town-npcs/manifest.json), [프레임별 손 관절과 접지](v1/town-npcs/skeleton-poses.json) |
 | [야생 동물 몬스터](v1/monster-state-sprites/wildlife/README.md) · 멧돼지·늑대·여우의 상태별 PNG | 초원 일반 몬스터 3종의 대기·전진·돌진·공격·피격·사망. 32×32px 셀, 발 피벗 (16, 28). [매니페스트](v1/monster-state-sprites/animation.json)에 상태별 시트와 분할·재생 정보, 공격 접점을 연결한다. |
 | [버섯 몬스터 3종](v1/monster-state-sprites/mushroom-monsters/README.md) · 상태별 몸체와 공격 이펙트 PNG | 32×32px 일반 몬스터. 붉은갓의 돌진 물기, 포자갓의 낮은 독 숨결, 이끼갓의 원형 포자 폭발. [상태와 타이밍](v1/monster-state-sprites/animation.json) |
+| [검게 탄 빈 고목](v1/monster-state-sprites/charred-hollow/README.md) · 상태별 몸체와 공격 팔 확장 PNG | 64×64px 보스. 320ms에 내려 할퀴고, 팔 확장은 몸체와 같은 발 피벗에 맞춘다. [상태와 타이밍](v1/monster-state-sprites/animation.json) |
 | [잿갈기 우두머리](v1/monster-state-sprites/wolf-pack-boss/README.md) · 늑대 보스 상태별 PNG | 초원 단독 보스의 대기·전진·돌진·공격·피격·사망. 64×64px 셀, 발 피벗 (32, 56). 물기 접점은 공격 275ms에 (3, 47)이다. |
 | [meadow-slime](v1/meadow-slime/README.md) · `advance/`, `idle/`, `attack/`, `hurt/`, `death/` PNG, `meadow_slime_shadow.png` | 초원 슬라임의 다섯 상태와 발밑 그림자 |
 | [몬스터 공용 사망 이펙트](v1/monster-state-sprites/death-burst/README.md) · `death_burst.py`, `examples/` | 일반 몬스터와 보스의 사망 직전 실루엣을 흰색으로 한 번 표시한 뒤 픽셀 파편으로 흩어지게 한다. [재생 타이밍과 배치](v1/monster-state-sprites/death-burst/manifest.json) |

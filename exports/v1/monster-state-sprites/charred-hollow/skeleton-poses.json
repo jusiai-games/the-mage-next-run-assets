@@ -1,0 +1,3048 @@
+{
+  "cellPx": [
+    64,
+    64
+  ],
+  "pivotTopLeftPx": [
+    32,
+    56
+  ],
+  "coordinates": "pixels relative to the ground pivot; +X right, +Y down",
+  "parentJoints": {
+    "ground": null,
+    "trunk": "ground",
+    "chest": "trunk",
+    "crown": "chest",
+    "nearShoulder": "chest",
+    "nearElbow": "nearShoulder",
+    "nearWrist": "nearElbow",
+    "nearTip": "nearWrist",
+    "farShoulder": "chest",
+    "farElbow": "farShoulder",
+    "farTip": "farElbow",
+    "leftRootBase": "trunk",
+    "leftRootTip": "leftRootBase",
+    "rightRootBase": "trunk",
+    "rightRootTip": "rightRootBase"
+  },
+  "bindJoints": {
+    "ground": [
+      0,
+      0
+    ],
+    "trunk": [
+      0,
+      -9
+    ],
+    "chest": [
+      -2,
+      -24
+    ],
+    "crown": [
+      -1,
+      -43
+    ],
+    "nearShoulder": [
+      -6,
+      -25
+    ],
+    "nearElbow": [
+      -13,
+      -19
+    ],
+    "nearWrist": [
+      -15,
+      -15
+    ],
+    "nearTip": [
+      -20,
+      -13
+    ],
+    "farShoulder": [
+      7,
+      -26
+    ],
+    "farElbow": [
+      14,
+      -23
+    ],
+    "farTip": [
+      19,
+      -20
+    ],
+    "leftRootBase": [
+      -4,
+      -9
+    ],
+    "leftRootTip": [
+      -14,
+      -1
+    ],
+    "rightRootBase": [
+      7,
+      -9
+    ],
+    "rightRootTip": [
+      16,
+      -1
+    ]
+  },
+  "clips": {
+    "idle": {
+      "durationMs": [
+        200,
+        120,
+        150,
+        120,
+        130
+      ],
+      "frames": [
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -25
+          ],
+          "crown": [
+            -1,
+            -44
+          ],
+          "nearShoulder": [
+            -6,
+            -26
+          ],
+          "nearElbow": [
+            -13,
+            -20
+          ],
+          "nearWrist": [
+            -15,
+            -16
+          ],
+          "nearTip": [
+            -20,
+            -14
+          ],
+          "farShoulder": [
+            7,
+            -27
+          ],
+          "farElbow": [
+            14,
+            -24
+          ],
+          "farTip": [
+            19,
+            -21
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -23
+          ],
+          "crown": [
+            -1,
+            -42
+          ],
+          "nearShoulder": [
+            -6,
+            -24
+          ],
+          "nearElbow": [
+            -13,
+            -18
+          ],
+          "nearWrist": [
+            -15,
+            -14
+          ],
+          "nearTip": [
+            -20,
+            -12
+          ],
+          "farShoulder": [
+            7,
+            -25
+          ],
+          "farElbow": [
+            14,
+            -22
+          ],
+          "farTip": [
+            19,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        }
+      ]
+    },
+    "advance": {
+      "durationMs": [
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56
+      ],
+      "frames": [
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -15,
+            -2
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -3,
+            -24
+          ],
+          "crown": [
+            -2,
+            -43
+          ],
+          "nearShoulder": [
+            -7,
+            -25
+          ],
+          "nearElbow": [
+            -14,
+            -19
+          ],
+          "nearWrist": [
+            -16,
+            -15
+          ],
+          "nearTip": [
+            -21,
+            -13
+          ],
+          "farShoulder": [
+            6,
+            -26
+          ],
+          "farElbow": [
+            13,
+            -23
+          ],
+          "farTip": [
+            18,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -16,
+            -3
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -3,
+            -23
+          ],
+          "crown": [
+            -2,
+            -42
+          ],
+          "nearShoulder": [
+            -7,
+            -24
+          ],
+          "nearElbow": [
+            -14,
+            -18
+          ],
+          "nearWrist": [
+            -16,
+            -14
+          ],
+          "nearTip": [
+            -21,
+            -12
+          ],
+          "farShoulder": [
+            6,
+            -25
+          ],
+          "farElbow": [
+            13,
+            -22
+          ],
+          "farTip": [
+            18,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -16,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -3,
+            -24
+          ],
+          "crown": [
+            -2,
+            -43
+          ],
+          "nearShoulder": [
+            -7,
+            -25
+          ],
+          "nearElbow": [
+            -14,
+            -19
+          ],
+          "nearWrist": [
+            -16,
+            -15
+          ],
+          "nearTip": [
+            -21,
+            -13
+          ],
+          "farShoulder": [
+            6,
+            -26
+          ],
+          "farElbow": [
+            13,
+            -23
+          ],
+          "farTip": [
+            18,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -15,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            17,
+            -2
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -24
+          ],
+          "crown": [
+            0,
+            -43
+          ],
+          "nearShoulder": [
+            -5,
+            -25
+          ],
+          "nearElbow": [
+            -12,
+            -19
+          ],
+          "nearWrist": [
+            -14,
+            -15
+          ],
+          "nearTip": [
+            -19,
+            -13
+          ],
+          "farShoulder": [
+            8,
+            -26
+          ],
+          "farElbow": [
+            15,
+            -23
+          ],
+          "farTip": [
+            20,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            18,
+            -3
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -23
+          ],
+          "crown": [
+            0,
+            -42
+          ],
+          "nearShoulder": [
+            -5,
+            -24
+          ],
+          "nearElbow": [
+            -12,
+            -18
+          ],
+          "nearWrist": [
+            -14,
+            -14
+          ],
+          "nearTip": [
+            -19,
+            -12
+          ],
+          "farShoulder": [
+            8,
+            -25
+          ],
+          "farElbow": [
+            15,
+            -22
+          ],
+          "farTip": [
+            20,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            18,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -24
+          ],
+          "crown": [
+            0,
+            -43
+          ],
+          "nearShoulder": [
+            -5,
+            -25
+          ],
+          "nearElbow": [
+            -12,
+            -19
+          ],
+          "nearWrist": [
+            -14,
+            -15
+          ],
+          "nearTip": [
+            -19,
+            -13
+          ],
+          "farShoulder": [
+            8,
+            -26
+          ],
+          "farElbow": [
+            15,
+            -23
+          ],
+          "farTip": [
+            20,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            17,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        }
+      ]
+    },
+    "charge": {
+      "durationMs": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "frames": [
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -20
+          ],
+          "nearWrist": [
+            -16,
+            -17
+          ],
+          "nearTip": [
+            -21,
+            -16
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -23
+          ],
+          "crown": [
+            0,
+            -42
+          ],
+          "nearShoulder": [
+            -5,
+            -24
+          ],
+          "nearElbow": [
+            -13,
+            -21
+          ],
+          "nearWrist": [
+            -17,
+            -19
+          ],
+          "nearTip": [
+            -22,
+            -19
+          ],
+          "farShoulder": [
+            8,
+            -25
+          ],
+          "farElbow": [
+            15,
+            -22
+          ],
+          "farTip": [
+            20,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -23
+          ],
+          "crown": [
+            0,
+            -42
+          ],
+          "nearShoulder": [
+            -5,
+            -24
+          ],
+          "nearElbow": [
+            -13,
+            -21
+          ],
+          "nearWrist": [
+            -17,
+            -22
+          ],
+          "nearTip": [
+            -22,
+            -22
+          ],
+          "farShoulder": [
+            8,
+            -25
+          ],
+          "farElbow": [
+            15,
+            -22
+          ],
+          "farTip": [
+            20,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -23
+          ],
+          "crown": [
+            0,
+            -42
+          ],
+          "nearShoulder": [
+            -5,
+            -24
+          ],
+          "nearElbow": [
+            -13,
+            -22
+          ],
+          "nearWrist": [
+            -18,
+            -23
+          ],
+          "nearTip": [
+            -23,
+            -24
+          ],
+          "farShoulder": [
+            8,
+            -25
+          ],
+          "farElbow": [
+            15,
+            -22
+          ],
+          "farTip": [
+            20,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -23
+          ],
+          "crown": [
+            0,
+            -42
+          ],
+          "nearShoulder": [
+            -5,
+            -24
+          ],
+          "nearElbow": [
+            -13,
+            -23
+          ],
+          "nearWrist": [
+            -19,
+            -24
+          ],
+          "nearTip": [
+            -24,
+            -25
+          ],
+          "farShoulder": [
+            8,
+            -25
+          ],
+          "farElbow": [
+            15,
+            -22
+          ],
+          "farTip": [
+            20,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -23
+          ],
+          "crown": [
+            0,
+            -42
+          ],
+          "nearShoulder": [
+            -5,
+            -24
+          ],
+          "nearElbow": [
+            -13,
+            -23
+          ],
+          "nearWrist": [
+            -19,
+            -25
+          ],
+          "nearTip": [
+            -24,
+            -26
+          ],
+          "farShoulder": [
+            8,
+            -25
+          ],
+          "farElbow": [
+            15,
+            -22
+          ],
+          "farTip": [
+            20,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -23
+          ],
+          "crown": [
+            0,
+            -42
+          ],
+          "nearShoulder": [
+            -5,
+            -24
+          ],
+          "nearElbow": [
+            -13,
+            -23
+          ],
+          "nearWrist": [
+            -19,
+            -26
+          ],
+          "nearTip": [
+            -24,
+            -27
+          ],
+          "farShoulder": [
+            8,
+            -25
+          ],
+          "farElbow": [
+            15,
+            -22
+          ],
+          "farTip": [
+            20,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -23
+          ],
+          "crown": [
+            0,
+            -42
+          ],
+          "nearShoulder": [
+            -5,
+            -24
+          ],
+          "nearElbow": [
+            -13,
+            -24
+          ],
+          "nearWrist": [
+            -20,
+            -27
+          ],
+          "nearTip": [
+            -25,
+            -28
+          ],
+          "farShoulder": [
+            8,
+            -25
+          ],
+          "farElbow": [
+            15,
+            -22
+          ],
+          "farTip": [
+            20,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -23
+          ],
+          "crown": [
+            0,
+            -42
+          ],
+          "nearShoulder": [
+            -5,
+            -24
+          ],
+          "nearElbow": [
+            -13,
+            -24
+          ],
+          "nearWrist": [
+            -20,
+            -28
+          ],
+          "nearTip": [
+            -25,
+            -29
+          ],
+          "farShoulder": [
+            8,
+            -25
+          ],
+          "farElbow": [
+            15,
+            -22
+          ],
+          "farTip": [
+            20,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        }
+      ]
+    },
+    "attack": {
+      "durationMs": [
+        40,
+        50,
+        200,
+        30,
+        40,
+        90,
+        70,
+        100,
+        60
+      ],
+      "frames": [
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -23
+          ],
+          "crown": [
+            0,
+            -42
+          ],
+          "nearShoulder": [
+            -5,
+            -24
+          ],
+          "nearElbow": [
+            -13,
+            -24
+          ],
+          "nearWrist": [
+            -20,
+            -28
+          ],
+          "nearTip": [
+            -25,
+            -29
+          ],
+          "farShoulder": [
+            8,
+            -25
+          ],
+          "farElbow": [
+            15,
+            -22
+          ],
+          "farTip": [
+            20,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -24
+          ],
+          "crown": [
+            0,
+            -43
+          ],
+          "nearShoulder": [
+            -5,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -30
+          ],
+          "nearWrist": [
+            -18,
+            -37
+          ],
+          "nearTip": [
+            -21,
+            -43
+          ],
+          "farShoulder": [
+            8,
+            -26
+          ],
+          "farElbow": [
+            15,
+            -23
+          ],
+          "farTip": [
+            20,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            0,
+            -25
+          ],
+          "crown": [
+            1,
+            -44
+          ],
+          "nearShoulder": [
+            -4,
+            -26
+          ],
+          "nearElbow": [
+            -14,
+            -33
+          ],
+          "nearWrist": [
+            -18,
+            -44
+          ],
+          "nearTip": [
+            -23,
+            -52
+          ],
+          "farShoulder": [
+            9,
+            -27
+          ],
+          "farElbow": [
+            16,
+            -24
+          ],
+          "farTip": [
+            20,
+            -21
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -25
+          ],
+          "crown": [
+            -1,
+            -44
+          ],
+          "nearShoulder": [
+            -6,
+            -26
+          ],
+          "nearElbow": [
+            -19,
+            -35
+          ],
+          "nearWrist": [
+            -36,
+            -45
+          ],
+          "nearTip": [
+            -49,
+            -47
+          ],
+          "farShoulder": [
+            7,
+            -27
+          ],
+          "farElbow": [
+            14,
+            -24
+          ],
+          "farTip": [
+            19,
+            -21
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -5,
+            -23
+          ],
+          "crown": [
+            -4,
+            -42
+          ],
+          "nearShoulder": [
+            -9,
+            -24
+          ],
+          "nearElbow": [
+            -22,
+            -31
+          ],
+          "nearWrist": [
+            -40,
+            -30
+          ],
+          "nearTip": [
+            -50,
+            -24
+          ],
+          "farShoulder": [
+            4,
+            -25
+          ],
+          "farElbow": [
+            11,
+            -22
+          ],
+          "farTip": [
+            17,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -5,
+            -22
+          ],
+          "crown": [
+            -4,
+            -41
+          ],
+          "nearShoulder": [
+            -9,
+            -23
+          ],
+          "nearElbow": [
+            -23,
+            -24
+          ],
+          "nearWrist": [
+            -40,
+            -16
+          ],
+          "nearTip": [
+            -52,
+            -10
+          ],
+          "farShoulder": [
+            4,
+            -24
+          ],
+          "farElbow": [
+            11,
+            -21
+          ],
+          "farTip": [
+            17,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -4,
+            -22
+          ],
+          "crown": [
+            -3,
+            -41
+          ],
+          "nearShoulder": [
+            -8,
+            -23
+          ],
+          "nearElbow": [
+            -18,
+            -19
+          ],
+          "nearWrist": [
+            -28,
+            -13
+          ],
+          "nearTip": [
+            -36,
+            -9
+          ],
+          "farShoulder": [
+            5,
+            -24
+          ],
+          "farElbow": [
+            12,
+            -21
+          ],
+          "farTip": [
+            18,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -23
+          ],
+          "crown": [
+            -1,
+            -42
+          ],
+          "nearShoulder": [
+            -6,
+            -24
+          ],
+          "nearElbow": [
+            -14,
+            -19
+          ],
+          "nearWrist": [
+            -19,
+            -16
+          ],
+          "nearTip": [
+            -24,
+            -14
+          ],
+          "farShoulder": [
+            7,
+            -25
+          ],
+          "farElbow": [
+            14,
+            -22
+          ],
+          "farTip": [
+            19,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        }
+      ],
+      "poseKeys": [
+        [
+          0,
+          "ready"
+        ],
+        [
+          40,
+          [
+            [
+              1,
+              0
+            ],
+            [
+              -13,
+              -30
+            ],
+            [
+              -18,
+              -37
+            ],
+            [
+              -21,
+              -43
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          90,
+          [
+            [
+              2,
+              -1
+            ],
+            [
+              -14,
+              -33
+            ],
+            [
+              -18,
+              -44
+            ],
+            [
+              -23,
+              -52
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          290,
+          [
+            [
+              0,
+              -1
+            ],
+            [
+              -19,
+              -35
+            ],
+            [
+              -36,
+              -45
+            ],
+            [
+              -49,
+              -47
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          320,
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -22,
+              -31
+            ],
+            [
+              -40,
+              -30
+            ],
+            [
+              -50,
+              -24
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          360,
+          [
+            [
+              -3,
+              2
+            ],
+            [
+              -23,
+              -24
+            ],
+            [
+              -40,
+              -16
+            ],
+            [
+              -52,
+              -10
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          450,
+          [
+            [
+              -2,
+              2
+            ],
+            [
+              -18,
+              -19
+            ],
+            [
+              -28,
+              -13
+            ],
+            [
+              -36,
+              -9
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          520,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              -14,
+              -19
+            ],
+            [
+              -19,
+              -16
+            ],
+            [
+              -24,
+              -14
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          620,
+          "rest"
+        ]
+      ],
+      "attackContactFromPivotPx": [
+        -50,
+        -24
+      ]
+    },
+    "hurt": {
+      "durationMs": [
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "frames": [
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -24
+          ],
+          "crown": [
+            0,
+            -43
+          ],
+          "nearShoulder": [
+            -5,
+            -25
+          ],
+          "nearElbow": [
+            -12,
+            -19
+          ],
+          "nearWrist": [
+            -14,
+            -15
+          ],
+          "nearTip": [
+            -19,
+            -13
+          ],
+          "farShoulder": [
+            8,
+            -26
+          ],
+          "farElbow": [
+            15,
+            -23
+          ],
+          "farTip": [
+            20,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            0,
+            -23
+          ],
+          "crown": [
+            1,
+            -42
+          ],
+          "nearShoulder": [
+            -4,
+            -24
+          ],
+          "nearElbow": [
+            -11,
+            -18
+          ],
+          "nearWrist": [
+            -13,
+            -14
+          ],
+          "nearTip": [
+            -18,
+            -12
+          ],
+          "farShoulder": [
+            9,
+            -25
+          ],
+          "farElbow": [
+            16,
+            -22
+          ],
+          "farTip": [
+            20,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -1,
+            -23
+          ],
+          "crown": [
+            0,
+            -42
+          ],
+          "nearShoulder": [
+            -5,
+            -24
+          ],
+          "nearElbow": [
+            -12,
+            -18
+          ],
+          "nearWrist": [
+            -14,
+            -14
+          ],
+          "nearTip": [
+            -19,
+            -12
+          ],
+          "farShoulder": [
+            8,
+            -25
+          ],
+          "farElbow": [
+            15,
+            -22
+          ],
+          "farTip": [
+            20,
+            -19
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        },
+        {
+          "ground": [
+            0,
+            0
+          ],
+          "trunk": [
+            0,
+            -9
+          ],
+          "chest": [
+            -2,
+            -24
+          ],
+          "crown": [
+            -1,
+            -43
+          ],
+          "nearShoulder": [
+            -6,
+            -25
+          ],
+          "nearElbow": [
+            -13,
+            -19
+          ],
+          "nearWrist": [
+            -15,
+            -15
+          ],
+          "nearTip": [
+            -20,
+            -13
+          ],
+          "farShoulder": [
+            7,
+            -26
+          ],
+          "farElbow": [
+            14,
+            -23
+          ],
+          "farTip": [
+            19,
+            -20
+          ],
+          "leftRootBase": [
+            -4,
+            -9
+          ],
+          "leftRootTip": [
+            -14,
+            -1
+          ],
+          "rightRootBase": [
+            7,
+            -9
+          ],
+          "rightRootTip": [
+            16,
+            -1
+          ]
+        }
+      ]
+    }
+  }
+}

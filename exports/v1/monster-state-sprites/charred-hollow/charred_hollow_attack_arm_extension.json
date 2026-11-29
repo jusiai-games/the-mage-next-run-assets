@@ -1,0 +1,21 @@
+{
+  "sheet": "charred_hollow_attack_arm_extension.png",
+  "cell": [
+    112,
+    80
+  ],
+  "columns": 8,
+  "rows": 2,
+  "frameCount": 9,
+  "frameOrder": "row-major",
+  "pivotTopLeftPx": [
+    72,
+    64
+  ],
+  "pivotUnity": [
+    0.6428571428571429,
+    0.19999999999999996
+  ],
+  "pixelsPerUnit": 32,
+  "filter": "Point"
+}

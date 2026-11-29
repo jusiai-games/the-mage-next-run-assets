@@ -42,6 +42,10 @@
 
 [붉은갓·포자갓·이끼갓](mushroom-monsters/README.md)은 32×32px 일반 몬스터다. 돌진 물기, 낮은 독 숨결, 원형 포자 폭발을 각각 재생한다. 공격 자세와 앞·뒤 이펙트는 상태 매니페스트의 `redcap`, `sporecap`, `mosscap` 항목에 연결했다.
 
+## 검게 탄 빈 고목
+
+[검게 탄 빈 고목](charred-hollow/README.md)은 64×64px 보스다. 팔을 치켜들고 가지를 길게 뻗어 320ms에 내려 할퀸다. 몸체 시트, 팔 확장 시트와 프레임별 접점은 `charred-hollow` 항목에 있다.
+
 ## Unity 연결
 
 - PNG와 `.sprite.json`을 같은 이름으로 `Assets/Art/` 아래에 복사하면 게임의 `PixelArtImporter`가 분할, 피벗, 32 PPU, Point 필터를 설정한다. 현재 `EnemyController`는 텍스처 픽셀을 읽어 상태 이펙트 위치를 정하므로 몸체 텍스처에 **Read/Write Enabled**를 켠다.

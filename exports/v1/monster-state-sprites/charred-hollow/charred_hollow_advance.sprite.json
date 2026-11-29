@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 640,
+  "height": 64,
+  "cell": 64,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "4556b20e7d6559b724a5873f9691555f08fc38f682ebdbc27453ea46fdb6da00",
+  "sprites": [
+    {
+      "name": "charred_hollow_advance_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_advance_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_advance_02",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_advance_03",
+      "x": 192,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_advance_04",
+      "x": 256,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_advance_05",
+      "x": 320,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_advance_06",
+      "x": 384,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_advance_07",
+      "x": 448,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_advance_08",
+      "x": 512,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_advance_09",
+      "x": 576,
+      "y": 0
+    }
+  ]
+}

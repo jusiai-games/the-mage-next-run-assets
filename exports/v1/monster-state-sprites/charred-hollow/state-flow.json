@@ -1,0 +1,27 @@
+{
+  "idle": {
+    "target_seen": "advance",
+    "hit": "hurt",
+    "hp_zero": "dead"
+  },
+  "advance": {
+    "in_range": "charge",
+    "hit": "hurt",
+    "hp_zero": "dead"
+  },
+  "charge": {
+    "clip_done": "attack",
+    "hit": "hurt",
+    "hp_zero": "dead"
+  },
+  "attack": {
+    "clip_done": "advance",
+    "hit": "hurt",
+    "hp_zero": "dead"
+  },
+  "hurt": {
+    "clip_done": "advance",
+    "hp_zero": "dead"
+  },
+  "dead": {}
+}

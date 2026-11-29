@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 320,
+  "height": 64,
+  "cell": 64,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "dbb12dfab9ae701a44cb1ca8ffa3e8afd05c420b934f65a4ccdec50589b0dc63",
+  "sprites": [
+    {
+      "name": "charred_hollow_idle_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_idle_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_idle_02",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_idle_03",
+      "x": 192,
+      "y": 0
+    },
+    {
+      "name": "charred_hollow_idle_04",
+      "x": 256,
+      "y": 0
+    }
+  ]
+}
