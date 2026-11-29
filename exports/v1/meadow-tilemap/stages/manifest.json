@@ -104,6 +104,7 @@
   },
   "shop_button": {
     "file": "button-shop.png",
+    "disabled_file": "button-shop-disabled.png",
     "size_px": [
       31,
       25
@@ -117,6 +118,23 @@
     "visible_on": "stage-start",
     "hide_on": "battle-entry"
   },
+  "skill_shop_button": {
+    "file": "button-skill-shop.png",
+    "disabled_file": "button-skill-shop-disabled.png",
+    "size_px": [
+      31,
+      25
+    ],
+    "top_left_px": [
+      129,
+      193
+    ],
+    "anchor": "right",
+    "scroll_with_background": false,
+    "visible_on": "stage-start",
+    "hide_on": "battle-entry"
+  },
+  "shop_buttons_tiled_map": "shop-buttons.tmj",
   "runtime_text_anchors_px": {
     "stage_number": [
       80,

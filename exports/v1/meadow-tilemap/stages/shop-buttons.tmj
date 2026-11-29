@@ -1,0 +1,133 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "width": 10,
+  "height": 22,
+  "tilewidth": 16,
+  "tileheight": 16,
+  "infinite": false,
+  "nextlayerid": 5,
+  "nextobjectid": 5,
+  "tilesets": [
+    {
+      "firstgid": 1,
+      "source": "shop-buttons.tsj"
+    }
+  ],
+  "layers": [
+    {
+      "id": 1,
+      "type": "objectgroup",
+      "name": "일반 상점 · 기본",
+      "draworder": "topdown",
+      "opacity": 1,
+      "visible": true,
+      "objects": [
+        {
+          "id": 1,
+          "gid": 1,
+          "name": "일반 상점",
+          "x": 129,
+          "y": 163,
+          "width": 31,
+          "height": 25,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "interactable",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "objectgroup",
+      "name": "일반 상점 · 비활성",
+      "draworder": "topdown",
+      "opacity": 1,
+      "visible": false,
+      "objects": [
+        {
+          "id": 2,
+          "gid": 2,
+          "name": "일반 상점",
+          "x": 129,
+          "y": 163,
+          "width": 31,
+          "height": 25,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "interactable",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "objectgroup",
+      "name": "스킬 상점 · 기본",
+      "draworder": "topdown",
+      "opacity": 1,
+      "visible": true,
+      "objects": [
+        {
+          "id": 3,
+          "gid": 3,
+          "name": "스킬 상점",
+          "x": 129,
+          "y": 193,
+          "width": 31,
+          "height": 25,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "interactable",
+              "type": "bool",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "objectgroup",
+      "name": "스킬 상점 · 비활성",
+      "draworder": "topdown",
+      "opacity": 1,
+      "visible": false,
+      "objects": [
+        {
+          "id": 4,
+          "gid": 4,
+          "name": "스킬 상점",
+          "x": 129,
+          "y": 193,
+          "width": 31,
+          "height": 25,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            {
+              "name": "interactable",
+              "type": "bool",
+              "value": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

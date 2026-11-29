@@ -1,0 +1,38 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "name": "shop-buttons",
+  "tilewidth": 31,
+  "tileheight": 25,
+  "tilecount": 4,
+  "columns": 0,
+  "margin": 0,
+  "spacing": 0,
+  "objectalignment": "topleft",
+  "tiles": [
+    {
+      "id": 0,
+      "image": "button-shop.png",
+      "imagewidth": 31,
+      "imageheight": 25
+    },
+    {
+      "id": 1,
+      "image": "button-shop-disabled.png",
+      "imagewidth": 31,
+      "imageheight": 25
+    },
+    {
+      "id": 2,
+      "image": "button-skill-shop.png",
+      "imagewidth": 31,
+      "imageheight": 25
+    },
+    {
+      "id": 3,
+      "image": "button-skill-shop-disabled.png",
+      "imagewidth": 31,
+      "imageheight": 25
+    }
+  ]
+}

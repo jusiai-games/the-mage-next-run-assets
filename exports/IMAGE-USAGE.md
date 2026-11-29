@@ -26,7 +26,7 @@
 | meadow-tilemap/stages · `button-battle-start.png`, `stage-*/stage-start-title.png` | 문구 없는 공통 전투 시작 버튼과 버튼을 분리한 빈 명판 전경 |
 | meadow-tilemap/stages · `stage-arrow-*.png` | 전투 시작 화면의 19×19px 이전·다음 스테이지 화살표. 스테이지 1에서는 왼쪽을 숨기고, 마지막 스테이지에서는 오른쪽 비활성 이미지를 표시한다. |
 | meadow-tilemap/stages · `button-inventory*.png` | 전투 시작 화면의 31×25px 가죽 배낭 인벤토리 탭. 왼쪽 가장자리 (0, 163)에 고정하고, 인벤토리를 열 수 없을 때는 비활성 이미지를 표시한다. |
-| meadow-tilemap/stages · `button-shop.png` | 전투 시작 전 물약·스킬 스크롤 상점을 여는 31×25px 탭. 스테이지 1~3 화면의 오른쪽 가장자리 (129, 163)에 고정한다. |
+| meadow-tilemap/stages · `button-shop*.png`, `button-skill-shop*.png`, `shop-buttons.tmj` | 스테이지 1~3의 일반 상점과 마법책 스킬 상점 탭. 오른쪽 가장자리의 (129, 163)과 (129, 193)에 각각 31×25px로 고정한다. 전투 시작 전에는 상점별 이용 가능 여부에 따라 기본 또는 비활성 이미지를 표시한다. |
 | meadow-tilemap · `tilemap/stage-slime-hop.png` | 스테이지 시작 화면 공통 슬라임 점프 |
 | meadow-tilemap · `meadow-ui-tiles.png`, `sprites/*-face.png`, `sprites/*-cooldown-edge.png`, `sprites/ready-rim.png`, `sprites/slot-frame.png` | 타일맵용 UI 시트, 주문별 슬롯 앞면·재사용 대기 테두리, 준비 상태 테두리, 슬롯 프레임 |
 | [meadow-wave-mobile](v1/meadow-wave-mobile/README.md) · `distant-meadow.png`, `meadow-terrain.png`, `meadow-hedge.png`, `atlas/meadow_wave.png`, `wizard-idle.png` | 세로형 초원의 원경·전투 지형·덤불, 타일 조립용 아틀라스, 전투 위치의 마법사 대기 이미지 |
