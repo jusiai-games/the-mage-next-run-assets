@@ -1,0 +1,39 @@
+{
+  "glyphSizePx": [5, 7],
+  "advancePx": 6,
+  "glyphs": {
+    "0": [14, 27, 27, 27, 27, 27, 14],
+    "1": [6, 14, 6, 6, 6, 6, 15],
+    "2": [14, 27, 3, 6, 12, 24, 31],
+    "3": [30, 3, 3, 14, 3, 3, 30],
+    "4": [6, 14, 22, 22, 31, 6, 6],
+    "5": [31, 24, 24, 30, 3, 3, 30],
+    "6": [14, 24, 24, 30, 27, 27, 14],
+    "7": [31, 3, 6, 6, 12, 12, 12],
+    "8": [14, 27, 27, 14, 27, 27, 14],
+    "9": [14, 27, 27, 15, 3, 3, 14],
+    "−": [0, 0, 0, 31, 0, 0, 0]
+  },
+  "outline": {
+    "color": "#211E2F",
+    "offsetsPx": [[-1, 0], [0, -1], [1, 0], [0, 1], [0, 2]]
+  },
+  "fillColorsByRow": ["#FFD3B9", "#FFD3B9", "#FB9781", "#FB9781", "#FB9781", "#EB706B", "#EB706B"],
+  "placement": {
+    "anchor": "topCenterOfHighestVisibleWizardBar",
+    "textVisibleBoundsCenterOffsetPx": [0, -13],
+    "snapToLogicalPixels": true
+  },
+  "timing": {
+    "durationMs": 600,
+    "fadeStartMs": 350,
+    "riseKeysMsPx": [[0, 0], [90, 5], [350, 11], [600, 17]]
+  },
+  "sparks": {
+    "color": "#FB9781",
+    "frameStartMs": [0, 60, 120],
+    "endMs": 170,
+    "leftOffsetsPx": [[-3, -1], [-4, -2], [-5, -3]],
+    "rightOffsetsPx": [[[2, 3], [2, -4]], [[3, 3], [2, -5]], [[4, 3], [2, -6]]]
+  }
+}
