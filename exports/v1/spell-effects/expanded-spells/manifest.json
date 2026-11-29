@@ -62,6 +62,10 @@
       "nameKo": "인페르노",
       "icon": "icons/inferno.png",
       "frameFromExportsV1": "wood-spell-cards/skill-art/fire/frame.png",
+      "presentation": {
+        "type": "dragonStaff",
+        "manifest": "dragon-inferno/manifest.json"
+      },
       "timing": {
         "castStartOffsetMs": 100,
         "sustainMs": 640,

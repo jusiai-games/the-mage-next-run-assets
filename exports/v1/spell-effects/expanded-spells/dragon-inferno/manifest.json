@@ -1,0 +1,324 @@
+{
+  "ppu": 32,
+  "frameMs": 40,
+  "casterAnchor": "casterFeet",
+  "staffOffsetPx": [
+    24,
+    0
+  ],
+  "headRelativeToStaffGroundPx": [
+    0,
+    -20
+  ],
+  "shaft": {
+    "file": "dragon-staff-shaft.png",
+    "cell": [
+      16,
+      32
+    ],
+    "pivotTopLeftPx": [
+      8,
+      29
+    ],
+    "frames": 2,
+    "lastFrameTransparent": false,
+    "pivotUnity": [
+      0.5,
+      0.09375
+    ],
+    "columns": 2
+  },
+  "plantBurst": {
+    "file": "dragon-staff-plant-burst.png",
+    "cell": [
+      42,
+      24
+    ],
+    "pivotTopLeftPx": [
+      21,
+      16
+    ],
+    "frames": 6,
+    "lastFrameTransparent": true,
+    "pivotUnity": [
+      0.5,
+      0.33333333333333337
+    ],
+    "columns": 6
+  },
+  "headFrameOrder": [
+    "closed",
+    "opening",
+    "breath",
+    "ember"
+  ],
+  "directions": {
+    "up": {
+      "mouthOffsetFromHeadPivotPx": [
+        11,
+        -5
+      ],
+      "dragonHead": {
+        "file": "dragon-staff-head-up.png",
+        "cell": [
+          48,
+          42
+        ],
+        "pivotTopLeftPx": [
+          22,
+          21
+        ],
+        "frames": 4,
+        "lastFrameTransparent": false,
+        "pivotUnity": [
+          0.4583333333333333,
+          0.5
+        ],
+        "columns": 4
+      },
+      "fire": {
+        "start": {
+          "file": "dragon-inferno-up-start.png",
+          "cell": [
+            84,
+            86
+          ],
+          "pivotTopLeftPx": [
+            10,
+            43
+          ],
+          "frames": 4,
+          "lastFrameTransparent": false,
+          "pivotUnity": [
+            0.11904761904761904,
+            0.5
+          ],
+          "columns": 4
+        },
+        "stream": {
+          "file": "dragon-inferno-up-stream.png",
+          "cell": [
+            84,
+            86
+          ],
+          "pivotTopLeftPx": [
+            10,
+            43
+          ],
+          "frames": 8,
+          "lastFrameTransparent": false,
+          "pivotUnity": [
+            0.11904761904761904,
+            0.5
+          ],
+          "columns": 8
+        },
+        "end": {
+          "file": "dragon-inferno-up-end.png",
+          "cell": [
+            84,
+            86
+          ],
+          "pivotTopLeftPx": [
+            10,
+            43
+          ],
+          "frames": 6,
+          "lastFrameTransparent": true,
+          "pivotUnity": [
+            0.11904761904761904,
+            0.5
+          ],
+          "columns": 6
+        }
+      },
+      "angleScreenClockwiseDeg": -31
+    },
+    "right": {
+      "mouthOffsetFromHeadPivotPx": [
+        12,
+        1
+      ],
+      "dragonHead": {
+        "file": "dragon-staff-head-right.png",
+        "cell": [
+          48,
+          42
+        ],
+        "pivotTopLeftPx": [
+          22,
+          21
+        ],
+        "frames": 4,
+        "lastFrameTransparent": false,
+        "pivotUnity": [
+          0.4583333333333333,
+          0.5
+        ],
+        "columns": 4
+      },
+      "fire": {
+        "start": {
+          "file": "dragon-inferno-right-start.png",
+          "cell": [
+            84,
+            86
+          ],
+          "pivotTopLeftPx": [
+            10,
+            43
+          ],
+          "frames": 4,
+          "lastFrameTransparent": false,
+          "pivotUnity": [
+            0.11904761904761904,
+            0.5
+          ],
+          "columns": 4
+        },
+        "stream": {
+          "file": "dragon-inferno-right-stream.png",
+          "cell": [
+            84,
+            86
+          ],
+          "pivotTopLeftPx": [
+            10,
+            43
+          ],
+          "frames": 8,
+          "lastFrameTransparent": false,
+          "pivotUnity": [
+            0.11904761904761904,
+            0.5
+          ],
+          "columns": 8
+        },
+        "end": {
+          "file": "dragon-inferno-right-end.png",
+          "cell": [
+            84,
+            86
+          ],
+          "pivotTopLeftPx": [
+            10,
+            43
+          ],
+          "frames": 6,
+          "lastFrameTransparent": true,
+          "pivotUnity": [
+            0.11904761904761904,
+            0.5
+          ],
+          "columns": 6
+        }
+      },
+      "angleScreenClockwiseDeg": 0
+    },
+    "down": {
+      "mouthOffsetFromHeadPivotPx": [
+        10,
+        7
+      ],
+      "dragonHead": {
+        "file": "dragon-staff-head-down.png",
+        "cell": [
+          48,
+          42
+        ],
+        "pivotTopLeftPx": [
+          22,
+          21
+        ],
+        "frames": 4,
+        "lastFrameTransparent": false,
+        "pivotUnity": [
+          0.4583333333333333,
+          0.5
+        ],
+        "columns": 4
+      },
+      "fire": {
+        "start": {
+          "file": "dragon-inferno-down-start.png",
+          "cell": [
+            84,
+            86
+          ],
+          "pivotTopLeftPx": [
+            10,
+            43
+          ],
+          "frames": 4,
+          "lastFrameTransparent": false,
+          "pivotUnity": [
+            0.11904761904761904,
+            0.5
+          ],
+          "columns": 4
+        },
+        "stream": {
+          "file": "dragon-inferno-down-stream.png",
+          "cell": [
+            84,
+            86
+          ],
+          "pivotTopLeftPx": [
+            10,
+            43
+          ],
+          "frames": 8,
+          "lastFrameTransparent": false,
+          "pivotUnity": [
+            0.11904761904761904,
+            0.5
+          ],
+          "columns": 8
+        },
+        "end": {
+          "file": "dragon-inferno-down-end.png",
+          "cell": [
+            84,
+            86
+          ],
+          "pivotTopLeftPx": [
+            10,
+            43
+          ],
+          "frames": 6,
+          "lastFrameTransparent": true,
+          "pivotUnity": [
+            0.11904761904761904,
+            0.5
+          ],
+          "columns": 6
+        }
+      },
+      "angleScreenClockwiseDeg": 31
+    }
+  },
+  "status": "approved",
+  "design": "ironJaw",
+  "filterMode": "Point",
+  "preview": "preview.gif",
+  "previewTimingMs": {
+    "dropStarts": 100,
+    "planted": 220,
+    "firstBreath": 260,
+    "retargetStarts": 740,
+    "secondBreath": 820,
+    "emberStarts": 1300,
+    "staffCleared": 1540
+  },
+  "dropOffsetsYPx": [
+    -34,
+    -18,
+    -6,
+    1,
+    0
+  ],
+  "shaftFrameOrder": [
+    "idle",
+    "breath"
+  ]
+}

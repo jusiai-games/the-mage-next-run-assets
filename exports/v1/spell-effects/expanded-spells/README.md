@@ -5,9 +5,15 @@
 | 주문 | 카드 아이콘 | 전투 이펙트 | 배치와 판정 |
 | --- | --- | --- | --- |
 | Frost Nova | [얼음 고리와 빙정](icons/frost-nova.png) | [팽창하는 냉기 파문](effects/frost-nova-nova.png) | 마법사 발 피벗에 고정해 인물 아래에서 480ms 재생합니다. 시작 160ms에 반경 48px에 냉기를 적용합니다. 타격 프레임의 지면 타원 반지름은 가로 48px, 세로 15px입니다. |
-| Inferno | [전방 화염 줄기](icons/inferno.png) | [분출](effects/inferno-start.png) · [지속](effects/inferno-stream.png) · [잔불](effects/inferno-end.png) | 지팡이 끝에서 +X 방향으로 전방 60px, 최대 폭 26px까지 분사합니다. 분출 160ms, 지속 640ms, 잔불 240ms 순서입니다. 지속 구간에는 160ms마다 범위 안의 모든 적을 타격합니다. |
+| Inferno | [전방 화염 줄기](icons/inferno.png) | [용머리 불지팡이 전투 재생](dragon-inferno/preview.gif) | 마법사 발 오른쪽 24px에 불지팡이가 꽂힙니다. 용머리가 적 쪽으로 향하고, 입에서 화염을 뿜습니다. [시트와 배치](dragon-inferno/manifest.json) |
 | Lightning | [갈래가 튀는 전기파](icons/lightning.png) | [직진 전기파](effects/lightning-flight.png) · [적중 스파크](effects/lightning-impact.png) | 지팡이 앞에서 +X 방향으로 발사해 관통한 적마다 한 번씩 타격합니다. 비행은 320ms 단위로 반복하고 적중점에서 스파크를 200ms 재생합니다. |
 | Multi Magic Missile | [가는 푸른 화살 세 발](icons/multi-magic-missile.png) | [구체](effects/multi-magic-missile-cast.png) · [추출 빛줄기](effects/multi-magic-missile-strand.png) · [비행](effects/multi-magic-missile-flight.png) · [잔상](effects/multi-magic-missile-trail.png) · [적중](effects/multi-magic-missile-impact.png) | 마법사 뒤 15px에서 구체를 만들고 120ms부터 40ms 간격으로 기본 3발, 강화 4발을 발사합니다. 구체가 수축하면서 화살의 초기 빛줄기가 늘어납니다. 화살은 높이가 다른 포물선으로 여러 표적을 향합니다. |
+
+## 인페르노 용머리 불지팡이
+
+확정된 강철 턱 디자인은 입을 닫아도 볼에서 아래턱 끝까지 붉은 비늘이 이어집니다. 마법사는 기존 오른쪽 시전 포즈를 사용합니다. 불지팡이 몸체와 착지 불티는 지면에 고정하고, 용머리는 지면 위 20px의 목 피벗에 붙입니다. 위·오른쪽·아래 조준마다 입 닫힘, 열림, 분사, 잔불 네 포즈가 있습니다.
+
+각 방향의 입 좌표에 화염 시트의 피벗을 맞춰 표시합니다. 방향별 화염 시트에 조준 각도가 반영돼 있습니다. 미리보기 타임라인은 위쪽 적을 향해 뿜은 뒤 아래쪽으로 전환하는 순서입니다. 실시간 표적 선택과 타격은 게임에서 연결합니다. 기존 수평 화염 원본은 effects 폴더에 있습니다.
 
 ## Unity 임포트와 표시
 
