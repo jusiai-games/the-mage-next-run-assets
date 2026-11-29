@@ -37,6 +37,7 @@
 | [spell-effects/expanded-spells](v1/spell-effects/expanded-spells/README.md) · `effects/*.png`, `icons/*.png` | Frost Nova 지면 파문과 앞뒤 빙정 3층(48×20 타원 판정), Inferno 용머리 불지팡이의 위아래 90° 조준과 한 줄기 화염, Lightning 관통 전기파, Multi Magic Missile의 구체·유도탄. 카드 아이콘, 배치·타이밍은 [매니페스트](v1/spell-effects/expanded-spells/manifest.json)를 참고한다. |
 | [spell-effects/elemental-status](v1/spell-effects/elemental-status/README.md) · `burn.png`, `shock.png`, `ChilledSprite.shader` | 원소 공격에 적중한 몬스터의 공용 화상 잔불, 감전 스파크, 냉기 착색. 몸통을 따라 표시하며 기본 1.5초 재생한다. [프레임과 타이밍](v1/spell-effects/elemental-status/manifest.json) |
 | [spells-to-go-ui](v1/spells-to-go-ui/README.md) · `button-{normal,highlighted,pressed,disabled}.png` | 기본·강조/선택·눌림·비활성 버튼 상태 |
+| spells-to-go-ui · `sacrifice-icon.png` | 웨이브 준비에서 희생 카드 선택을 시작하는 버튼 위에 겹치는 26×26px 불타는 주문 카드 아이콘 |
 | spells-to-go-ui · `player-power-icon.png`, `wave-power-icon.png` | 작전과 전투의 상단 화력 표시. 내 화력에는 교차검, 웨이브 필요 화력에는 해골과 교차검을 숫자 왼쪽에 배치한다. 두 아이콘과 `shield-icon.png`는 24×24px 캔버스의 같은 22×22px 영역을 채운다. |
 | spells-to-go-ui · `NoticeParchment.png` | 웨이브 예고, 선택 안내, 희생 확인, 스테이지 결과 등 공용 알림의 나무틀 양피지 |
 | spells-to-go-ui · `dialogue.png`, `speaker-scroll.png`, `dialogue-next.png` | 캐릭터 대화의 나무틀 양피지 본체와 높이 34px 화자 이름표. 대사 표시가 끝나면 본체 오른쪽 아래에 다음 표시를 켠다. [배치와 표시 시점](v1/spells-to-go-ui/package/dialogue.json) |

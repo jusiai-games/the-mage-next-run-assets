@@ -10,6 +10,7 @@
 | `nameplate` | 남색 보조 프레임 |
 | `spell-clasp`, `panel-crest` | 이름판용 주문 문양, 패널 중앙 위쪽에 붙이는 장식 |
 | `button-normal`, `button-highlighted`, `button-pressed`, `button-disabled` | 같은 크기의 버튼 상태 4종 |
+| [`sacrifice-icon`](package/Assets/SpellsToGo/UI/Sprites/sacrifice-icon.png) | 웨이브 준비의 희생 버튼 중앙에 겹치는 26×26px 아이콘. `Image Type → Simple`, `Raycast Target → Off` |
 | [`player-power-icon`](package/Assets/SpellsToGo/UI/Sprites/player-power-icon.png) | 상단 내 화력 값 왼쪽에 표시하는 24×24px 교차검 |
 | [`wave-power-icon`](package/Assets/SpellsToGo/UI/Sprites/wave-power-icon.png) | 상단 웨이브 필요 화력 값 왼쪽에 표시하는 24×24px 해골과 교차검 |
 | `inventory-slot-normal`, `inventory-slot-selected`, `inventory-slot-locked` | 24×24px 인벤토리 슬롯 3종 |
