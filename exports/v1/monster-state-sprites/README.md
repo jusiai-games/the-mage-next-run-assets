@@ -36,6 +36,8 @@
 [돌엄니 멧돼지·갈기늑대·붉은꼬리 여우](wildlife/README.md)는 일반 몬스터로 쓰는 32×32px 확정본이다. 종마다 상태별 시트 6개와 골격 시트 6개가 있다. [공통 네 발 골격](wildlife/quadruped-rig.json)에 보행·질주의 발 디딤 순서를 정의했다. 몬스터별 좌표, 타이밍과 시트는 위 매니페스트의 boar, wolf, fox에서 찾는다.
 
 
+[잿갈기 우두머리](wolf-pack-boss/README.md)는 초원 단독 늑대 보스다. 64×64px 셀 안에 대기·전진·돌진·공격·피격·사망 33프레임을 담았다. 공격 시작 275ms의 물기 접점과 분할 정보는 매니페스트의 wolf-pack-boss 항목에 있다.
+
 ## Unity 연결
 
 - PNG와 `.sprite.json`을 같은 이름으로 `Assets/Art/` 아래에 복사하면 게임의 `PixelArtImporter`가 분할, 피벗, 32 PPU, Point 필터를 설정한다. 현재 `EnemyController`는 텍스처 픽셀을 읽어 상태 이펙트 위치를 정하므로 몸체 텍스처에 **Read/Write Enabled**를 켠다.

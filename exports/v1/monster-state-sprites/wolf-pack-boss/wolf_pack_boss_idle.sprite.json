@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 192,
+  "height": 64,
+  "cell": 64,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "dc59d42cb0a326a57734aa0a664f8b66385568b47306ca6e64fb8351353e616a",
+  "sprites": [
+    {
+      "name": "wolf_pack_boss_idle_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "wolf_pack_boss_idle_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "wolf_pack_boss_idle_02",
+      "x": 128,
+      "y": 0
+    }
+  ]
+}

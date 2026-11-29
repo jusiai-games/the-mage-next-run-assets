@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 256,
+  "height": 64,
+  "cell": 64,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "1de5411649a13d03edd4a340abe1208aad6148ad527e3e2c7162ecc9d8358f35",
+  "sprites": [
+    {
+      "name": "wolf_pack_boss_hurt_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "wolf_pack_boss_hurt_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "wolf_pack_boss_hurt_02",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "wolf_pack_boss_hurt_03",
+      "x": 192,
+      "y": 0
+    }
+  ]
+}

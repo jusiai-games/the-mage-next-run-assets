@@ -38,6 +38,116 @@
     "layer": "below body"
   },
   "monsters": {
+    "wolf-pack-boss": {
+      "label": "잿갈기 우두머리",
+      "frame_size": [
+        64,
+        64
+      ],
+      "pivot_top_left": [
+        32,
+        56
+      ],
+      "body_scale_baked": 2,
+      "shadow_display_scale": 2,
+      "palette": {
+        "outline_hex": "#2D2523",
+        "allowed_hex": [
+          "#2D2523",
+          "#403631",
+          "#51463E",
+          "#655A50",
+          "#806F5D",
+          "#928678",
+          "#AA9A84",
+          "#C7B59B",
+          "#D7A455",
+          "#DDC5A4",
+          "#F1C46E"
+        ]
+      },
+      "clips": {
+        "idle": {
+          "sheet": "wolf-pack-boss/wolf_pack_boss_idle.png",
+          "slicing": "wolf-pack-boss/wolf_pack_boss_idle.sprite.json",
+          "duration_ms": [
+            230,
+            240,
+            220
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "wolf-pack-boss/wolf_pack_boss_advance.png",
+          "slicing": "wolf-pack-boss/wolf_pack_boss_advance.sprite.json",
+          "duration_ms": [
+            70,
+            60,
+            70,
+            70,
+            70,
+            60,
+            70,
+            70
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "wolf-pack-boss/wolf_pack_boss_charge.png",
+          "slicing": "wolf-pack-boss/wolf_pack_boss_charge.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25,
+            30,
+            30,
+            30,
+            25
+          ],
+          "loop": true
+        },
+        "attack": {
+          "sheet": "wolf-pack-boss/wolf_pack_boss_attack.png",
+          "slicing": "wolf-pack-boss/wolf_pack_boss_attack.sprite.json",
+          "duration_ms": [
+            65,
+            105,
+            105,
+            80,
+            85,
+            70
+          ],
+          "loop": false,
+          "attack_contact_px": [
+            3,
+            47
+          ]
+        },
+        "hurt": {
+          "sheet": "wolf-pack-boss/wolf_pack_boss_hurt.png",
+          "slicing": "wolf-pack-boss/wolf_pack_boss_hurt.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "wolf-pack-boss/wolf_pack_boss_dead.png",
+          "slicing": "wolf-pack-boss/wolf_pack_boss_dead.sprite.json",
+          "duration_ms": [
+            30,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        }
+      }
+    },
     "boar": {
       "label": "돌엄니 멧돼지",
       "frame_size": [

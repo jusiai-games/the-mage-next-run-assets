@@ -13,6 +13,7 @@
 | [마법사 주인공](v1/wizard/README.md) | 걷기 10, 대기 5, 시전 8, 쓰러짐 6. 시전 시작 100ms에 발사 |
 | [초원 슬라임](v1/meadow-slime/README.md) | 전진 18, 공격 6, 대기 3, 피격 4, 사망 4. 전진 한 주기 540ms, 공격 판정 275ms |
 | [고블린과 왕관 슬라임](v1/monster-state-sprites/README.md) | 3종, 총 101프레임. 전진·돌진·공격·사망 상태와 대기·피격 클립 |
+| [잿갈기 우두머리](v1/monster-state-sprites/wolf-pack-boss/README.md) | 64×64px, 상태별 시트 6개와 총 33프레임. 물기 접점 275ms |
 | [초원 전투 타일맵](v1/meadow-tilemap/README.md) | 타이틀·스테이지 시작·전투용 Tiled 맵 4종과 Unity 스크립트 |
 | [스테이지 시작 화면 3종](v1/meadow-tilemap/stages/README.md) | 들꽃 언덕·솔바람 고개·노을마루의 원경, 지면, 제목 및 Tiled 지형 |
 | [모바일 초원](v1/meadow-wave-mobile/README.md) | 160×352 화면, 16×16 타일, 24×24 주문 슬롯 |

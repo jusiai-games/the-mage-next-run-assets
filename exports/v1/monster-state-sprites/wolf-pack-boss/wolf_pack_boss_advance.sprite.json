@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 512,
+  "height": 64,
+  "cell": 64,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "367f17cef372f8bb13382bfcea744729769c0886763513bd3fc4bd57575179f3",
+  "sprites": [
+    {
+      "name": "wolf_pack_boss_advance_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "wolf_pack_boss_advance_01",
+      "x": 64,
+      "y": 0
+    },
+    {
+      "name": "wolf_pack_boss_advance_02",
+      "x": 128,
+      "y": 0
+    },
+    {
+      "name": "wolf_pack_boss_advance_03",
+      "x": 192,
+      "y": 0
+    },
+    {
+      "name": "wolf_pack_boss_advance_04",
+      "x": 256,
+      "y": 0
+    },
+    {
+      "name": "wolf_pack_boss_advance_05",
+      "x": 320,
+      "y": 0
+    },
+    {
+      "name": "wolf_pack_boss_advance_06",
+      "x": 384,
+      "y": 0
+    },
+    {
+      "name": "wolf_pack_boss_advance_07",
+      "x": 448,
+      "y": 0
+    }
+  ]
+}
