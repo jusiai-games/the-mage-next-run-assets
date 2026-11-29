@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 384,
+  "height": 96,
+  "cell": 96,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "aa4fd15fb0180fbf962d214d73e564cb76fd2879a2b864b931da772cbb7af271",
+  "sprites": [
+    {
+      "name": "red_dragon_hurt_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "red_dragon_hurt_01",
+      "x": 96,
+      "y": 0
+    },
+    {
+      "name": "red_dragon_hurt_02",
+      "x": 192,
+      "y": 0
+    },
+    {
+      "name": "red_dragon_hurt_03",
+      "x": 288,
+      "y": 0
+    }
+  ]
+}

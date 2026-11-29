@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 288,
+  "height": 96,
+  "cell": 96,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "828d049fd81532825b6c85f70532409523941bb384aad9c758d89253d1753b09",
+  "sprites": [
+    {
+      "name": "red_dragon_idle_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "red_dragon_idle_01",
+      "x": 96,
+      "y": 0
+    },
+    {
+      "name": "red_dragon_idle_02",
+      "x": 192,
+      "y": 0
+    }
+  ]
+}

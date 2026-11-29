@@ -845,6 +845,126 @@
         }
       }
     },
+    "red-dragon": {
+      "label": "붉은 용",
+      "frame_size": [
+        96,
+        96
+      ],
+      "pivot_top_left": [
+        48,
+        84
+      ],
+      "body_scale_baked": 3,
+      "shadow_display_scale": 3,
+      "palette": {
+        "outline_hex": "#2A1A1D",
+        "allowed_hex": [
+          "#2A1A1D",
+          "#3A1216",
+          "#4E1A1F",
+          "#5A1D22",
+          "#6B2428",
+          "#7E2D2D",
+          "#842A2B",
+          "#86796A",
+          "#94503A",
+          "#A93A33",
+          "#B86F47",
+          "#BBAA8E",
+          "#CB5640",
+          "#D3935C",
+          "#E2643A",
+          "#E2805A",
+          "#E3D6BA",
+          "#E6B577",
+          "#F1C46E",
+          "#F2A04A",
+          "#F8D27A"
+        ]
+      },
+      "clips": {
+        "idle": {
+          "sheet": "red-dragon/red_dragon_idle.png",
+          "slicing": "red-dragon/red_dragon_idle.sprite.json",
+          "duration_ms": [
+            230,
+            240,
+            220
+          ],
+          "loop": true
+        },
+        "advance": {
+          "sheet": "red-dragon/red_dragon_advance.png",
+          "slicing": "red-dragon/red_dragon_advance.sprite.json",
+          "duration_ms": [
+            70,
+            60,
+            70,
+            70,
+            70,
+            60,
+            70,
+            70
+          ],
+          "loop": true
+        },
+        "charge": {
+          "sheet": "red-dragon/red_dragon_charge.png",
+          "slicing": "red-dragon/red_dragon_charge.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25,
+            30,
+            30,
+            30,
+            25
+          ],
+          "loop": true
+        },
+        "attack": {
+          "sheet": "red-dragon/red_dragon_attack.png",
+          "slicing": "red-dragon/red_dragon_attack.sprite.json",
+          "duration_ms": [
+            65,
+            105,
+            105,
+            80,
+            85,
+            70
+          ],
+          "loop": false,
+          "attack_contact_px": [
+            2,
+            50
+          ]
+        },
+        "hurt": {
+          "sheet": "red-dragon/red_dragon_hurt.png",
+          "slicing": "red-dragon/red_dragon_hurt.sprite.json",
+          "duration_ms": [
+            25,
+            25,
+            25,
+            25
+          ],
+          "loop": false
+        },
+        "dead": {
+          "sheet": "red-dragon/red_dragon_dead.png",
+          "slicing": "red-dragon/red_dragon_dead.sprite.json",
+          "duration_ms": [
+            30,
+            40,
+            40,
+            40
+          ],
+          "loop": false
+        }
+      }
+    },
     "boar": {
       "label": "돌엄니 멧돼지",
       "frame_size": [

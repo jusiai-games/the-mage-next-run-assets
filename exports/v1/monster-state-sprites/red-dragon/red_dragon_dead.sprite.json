@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "kind": "character",
+  "width": 384,
+  "height": 96,
+  "cell": 96,
+  "ppu": 32,
+  "pivotX": 0.5,
+  "pivotY": 0.125,
+  "sha256": "7bdb374c93f92faec8ba7cde65ff58d8a5540ff3349994897517b7f22bb09171",
+  "sprites": [
+    {
+      "name": "red_dragon_dead_00",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "red_dragon_dead_01",
+      "x": 96,
+      "y": 0
+    },
+    {
+      "name": "red_dragon_dead_02",
+      "x": 192,
+      "y": 0
+    },
+    {
+      "name": "red_dragon_dead_03",
+      "x": 288,
+      "y": 0
+    }
+  ]
+}
