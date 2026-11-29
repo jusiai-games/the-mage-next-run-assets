@@ -76,6 +76,21 @@
       28
     ]
   },
+  "shop_button": {
+    "file": "button-shop.png",
+    "size_px": [
+      31,
+      25
+    ],
+    "top_left_px": [
+      129,
+      163
+    ],
+    "anchor": "right",
+    "scroll_with_background": false,
+    "visible_on": "stage-start",
+    "hide_on": "battle-entry"
+  },
   "runtime_text_anchors_px": {
     "stage_number": [
       80,
